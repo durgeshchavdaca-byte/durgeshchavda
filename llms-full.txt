@@ -5381,17 +5381,18 @@ Full profile · LinkedIn · WhatsApp
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/gst-30-november-2026-itc-deadline-gstr-9/
 ------------------------------------------------------------------------
-Deadline · GST · Nov 2026
+Deadline passed · GST · 1 December 2026
 
-# Missed input tax credit for 2025-26? Claim it by 30 November
+# Missed 30 November? What you can still fix before GSTR-9
 
 Every year, GST-registered businesses lose input tax credit simply because they find the missing invoices after the cut-off. For the year April 2025 to March 2026, the cut-off is 30 November 2026. The same date is the last chance to correct errors in GSTR-1 and GSTR-3B and to report credit notes for that year. After that, the GSTR-9 annual return is due on 31 December 2026.
 
-By CA Durgesh Chavda·Last reviewed 19 November 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
 
 Check your GSTR-9 before 31 December
 hello@durgeshchavda.com
 
+Missed 30 November? Input tax credit for FY 2025-26 not claimed by 30 November 2026 can no longer be taken (section 16(4)), and GSTR-1 and GSTR-3B corrections and credit notes for that year are closed too. What still matters: (1) file GSTR-9, and GSTR-9C above ₹5 crore, by 31 December 2026 so it matches your books and returns; (2) if credit was over-claimed or tax under-paid, disclose it and pay with interest through Form DRC-03 before a notice arrives; (3) if a supplier’s late filing cost you credit, recover it from the supplier commercially. WhatsApp us your GSTR-9 position.
 Key takeaways
 - 30 November 2026: last date for FY 2025-26 input tax credit and corrections.
 - Filing GSTR-9 early closes the window on that date.
