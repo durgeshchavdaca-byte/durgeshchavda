@@ -78,6 +78,101 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-ireland/
+------------------------------------------------------------------------
+NRI · Ireland · Updated 30 November 2026
+
+# Living in Ireland? Indian income left in India may stay outside Irish tax
+
+Indians working in Dublin, Cork, Galway and Limerick often keep NRO deposits, mutual funds, shares or a flat in India. India taxes that income, Indian banks deduct more than the treaty allows, and Ireland may not tax it at all unless you bring the money into Ireland. Here is how it works.
+
+By CA Durgesh Chavda·Last reviewed 30 November 2026·6 min read
+
+Sort out your Indian tax from Ireland
+hello@durgeshchavda.com
+
+Key takeaways
+- Living in Ireland and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
+- India-Ireland treaty: Indian tax on interest and dividends capped at 10%; a return recovers excess TDS.
+- Resident but not Irish-domiciled: Indian investment income is taxed in Ireland only if you bring it in.
+- Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
+
+Quick answer: if you live in Ireland and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income (NRO interest, dividends, rent, gains on Indian shares, funds and property). Under the India-Ireland treaty, Indian tax on interest and dividends is capped at 10%; banks usually deduct about 30% on NRO interest, so a return gets the excess back. In Ireland, if you are resident but not domiciled there (the usual position for Indian citizens), Indian investment income is generally taxed in Ireland only to the extent you bring it into Ireland (the remittance basis). Missed Indian years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
+
+## What India taxes while you live in Ireland
+
+Income in India | Indian tax | Irish side (resident, not domiciled) | 
+
+Irish salary | None, if you are non-resident in India | Taxed in Ireland in full | 
+
+NRE account interest | Tax-free in India | Taxed in Ireland only if remitted to Ireland | 
+
+NRO account interest | Bank deducts about 30% plus surcharge and cess; treaty cap 10% | Taxed in Ireland only if remitted, with credit for Indian tax | 
+
+Dividends from Indian shares | Deducted at source; treaty cap 10% | Taxed in Ireland only if remitted | 
+
+Gains on Indian shares, funds, property | Capital gains tax in India; TDS for NRIs | Remittance rules apply to foreign gains too; check with your Irish adviser | 
+
+For the 10% rate up front, give your Indian bank an Irish tax residence certificate and Form 10F. Otherwise the excess comes back only through an Indian income-tax return.
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
+
+## How Ireland treats your Indian income
+
+- Domicile matters. Most Indian citizens living in Ireland are tax resident but not Irish-domiciled. For them, foreign investment income is taxed only to the extent it is brought into Ireland.
+
+- What counts as bringing it in includes transferring money to an Irish account or using Indian funds to pay for things in Ireland. Keeping income in India (or reinvesting it there) generally keeps it outside Irish tax.
+
+- Employment income is different: pay for work done in Ireland is taxed in Ireland in full, wherever it is paid.
+
+- If you are Irish-domiciled, or once you acquire an Irish domicile, Ireland taxes worldwide income with credit for Indian tax. An Irish tax adviser should confirm your position; we prepare the Indian return, the TDS refund and the Indian documents your adviser needs.
+
+## Missed Indian returns? How to catch up
+
+Year | Route | Points to know | 
+
+FY 2025-26 | Belated return | Open until 31 December 2026, with a late fee. Excess TDS can be refunded. | 
+
+FY 2021-22 to FY 2024-25 | Updated return (ITR-U) | Adds income with extra tax of 25% to 70% of the tax and interest; cannot claim a refund. See ITR-U time limits. | 
+
+Older years | No voluntary filing | Update KYC and residential status with banks and fund houses, and keep TDS certificates. | 
+
+## Moving back from Ireland?
+
+In the first years after returning you may be RNOR, and income earned abroad stays outside Indian tax. Once fully resident, Irish bank accounts, pensions and shares must go in Schedule FA. Missed it in a resident year? FAST-DS closes on 31 December 2026: check the cost. All country guides: NRI tax by country.
+
+## Sources
+
+- Income Tax Department: India-Ireland comprehensive agreement
+- Revenue (Ireland): Tax and Duty Manual 05-01-21A, remittance basis
+- Revenue (Ireland): tax residence and domicile
+- Nishith Desai Associates: India enters into a tax treaty with Ireland
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 15-min call
+
+## Frequently asked questions
+What is the India-Ireland DTAA rate on interest and dividends?
+Indian tax on interest and dividends paid to a resident of Ireland is capped at 10% of the gross amount. Give the payer your Irish tax residence certificate and Form 10F, or claim the excess back in your Indian return.
+
+Does Ireland tax my Indian interest and rent?
+If you are resident in Ireland but not domiciled there, which is the usual position for Indian citizens, Ireland taxes foreign investment income only to the extent you bring it into Ireland. If you are Irish-domiciled, Ireland taxes it in full with credit for Indian tax.
+
+Is my Irish salary taxable in India?
+Not if you are a non-resident in India for that year, which is usually the case if you live and work in Ireland and spend fewer than 182 days a year in India.
+
+Should I keep my Indian income in India?
+Under the remittance basis, income kept in India generally stays outside Irish tax, while it is still taxed in India. Plan transfers with your Irish adviser, and claim the 10% treaty rate in India so you are not over-taxed there.
+
+I have not filed Indian returns since moving to Ireland. What now?
+File FY 2025-26 as a belated return by 31 December 2026 to recover excess TDS. Earlier years back to FY 2021-22 can only add income through an updated return, which cannot claim refunds.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/nri-tax-by-country/
 ------------------------------------------------------------------------
 NRI · Country guides · Updated 30 November 2026
@@ -111,6 +206,7 @@ New Zealand | Indian tax guide | FAST-DS | – | – | – |
 Singapore | Indian tax guide | FAST-DS | Selling property | – | – | 
 Japan | Indian tax guide | – | – | – | – | 
 Germany | Indian tax guide | FAST-DS | – | Sending money | – | 
+Ireland | Indian tax guide | FAST-DS | – | Sending money | – | 
 Netherlands | Indian tax guide | FAST-DS | – | Sending money | – | 
 Rest of Europe | Indian tax guide | FAST-DS | – | Sending money | – | 
 Russia | Indian tax guide | FAST-DS | – | – | – | 
@@ -3211,6 +3307,7 @@ We handle the Indian side: returns and TDS refunds, treaty paperwork, lower-TDS 
 - Income Tax Department: withholding tax rates under tax treaties
 - Income Tax Department: guidance for non-residents
 Country detail: Germany · Netherlands.
+Living in Ireland? Indian tax for NRIs in Ireland: the remittance basis and the 10% treaty cap.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 15-min call
 
 ## Frequently asked questions
@@ -4385,6 +4482,7 @@ Went abroad to study? Why your student bank account counted in India, and how to
 - Income Tax Department: FAST-DS FAQs (13 August 2026)
 - TaxGuru: FAST-DS 2026 FAQs
 - Income Tax Department: e-filing portal
+Living in Ireland? Indian tax for NRIs in Ireland: the remittance basis and the 10% treaty cap.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 15-min call
 
 ## Frequently asked questions
