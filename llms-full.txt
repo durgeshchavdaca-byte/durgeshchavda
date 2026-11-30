@@ -78,6 +78,102 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-hong-kong/
+------------------------------------------------------------------------
+NRI · Hong Kong · Updated 30 November 2026
+
+# Living in Hong Kong? Excess Indian TDS is money you only get back from India
+
+Indians in Hong Kong often keep NRO deposits, shares, mutual funds or a flat in India. Hong Kong does not tax that income at all, so whatever India deducts is final. Indian banks and companies usually deduct far more than the treaty allows, and the only way to recover it is an Indian return.
+
+By CA Durgesh Chavda·Last reviewed 30 November 2026·6 min read
+
+Sort out your Indian tax from Hong Kong
+hello@durgeshchavda.com
+
+Key takeaways
+- Living in Hong Kong and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
+- India-Hong Kong treaty: Indian tax capped at 5% on dividends and 10% on interest, royalties and technical fees.
+- Hong Kong does not tax an individual's Indian interest, dividends or gains, so excess Indian TDS is a pure loss unless refunded.
+- Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
+
+Quick answer: if you live in Hong Kong and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income. Under the India-Hong Kong treaty, Indian tax is capped at 5% on dividends and 10% on interest, royalties and technical fees. Hong Kong taxes only Hong Kong-source income, so it does not tax your Indian interest, dividends or gains, and there is no Hong Kong tax to set the Indian TDS against. Any TDS above the treaty rate is lost unless you claim it back in an Indian return. FY 2025-26 can still be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
+
+## What India taxes while you live in Hong Kong
+
+Income in India | Usual Indian deduction | Treaty cap | Hong Kong tax | 
+
+Hong Kong salary | None, if you are non-resident in India | - | Salaries tax in Hong Kong | 
+
+NRE account interest | Tax-free in India | - | None | 
+
+NRO account interest | About 30% plus surcharge and cess | 10% | None | 
+
+Dividends from Indian shares | 20% plus surcharge and cess | 5% | None | 
+
+Gains on Indian shares, funds, property | TDS at Indian capital gains rates | Taxable in India | None | 
+
+Rent from Indian property | Tenant deducts TDS for an NRI landlord | Taxable in India | None on Indian property | 
+
+To get the treaty rate up front, give your Indian bank or registrar a Hong Kong Certificate of Resident Status (issued by the Inland Revenue Department on application) and Form 10F. Without them the higher rate is deducted, and the difference comes back only through an Indian income-tax return.
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+
+## Why this matters more in Hong Kong than in most countries
+
+- In the UK, US or Australia, extra Indian tax can at least reduce the tax you owe there. In Hong Kong there is no tax on your Indian income, so there is nothing to offset it against.
+
+- On a Rs 20 lakh NRO fixed deposit earning 7%, the bank deducts about Rs 43,000 a year. At the 10% treaty rate the tax is Rs 14,000. About Rs 29,000 a year is recoverable, but only through an Indian return.
+
+- Many Hong Kong residents also keep NRO balances that could sit in NRE accounts instead, where interest is tax-free in India. Moving eligible funds is often the simplest fix. See NRO to NRE transfer.
+
+## Missed Indian returns? How to catch up
+
+Year | Route | Points to know | 
+
+FY 2025-26 | Belated return | Open until 31 December 2026, with a late fee. Excess TDS can be refunded. | 
+
+FY 2021-22 to FY 2024-25 | Updated return (ITR-U) | Adds income with extra tax of 25% to 70% of the tax and interest; cannot claim a refund. See ITR-U time limits. | 
+
+Older years | No voluntary filing | Update KYC and residential status with banks and fund houses, and keep TDS certificates. | 
+
+## Moving back from Hong Kong?
+
+In the first years after returning you may be RNOR, and income earned abroad stays outside Indian tax. Once fully resident, Hong Kong bank accounts, MPF balances and shares must go in Schedule FA. Missed it in a resident year? FAST-DS closes on 31 December 2026: check the cost. All country guides: NRI tax by country.
+
+## Sources
+
+- Income Tax Department: India-Hong Kong comprehensive agreement
+- Inland Revenue Department (Hong Kong): treaty tax rates for dividends, interest, royalties and technical fees
+- GovHK: salaries tax and exemption of income
+- EY Global Tax News: Hong Kong-India income tax treaty enters into force (6 December 2018)
+- PwC Worldwide Tax Summaries: Hong Kong SAR individual taxes on personal income
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+
+## Frequently asked questions
+What is the India-Hong Kong DTAA rate on dividends and interest?
+Indian tax on dividends paid to a Hong Kong resident is capped at 5% of the gross amount, and on interest, royalties and fees for technical services at 10%. Give the payer a Hong Kong Certificate of Resident Status and Form 10F, or claim the excess back in your Indian return.
+
+Does Hong Kong tax my Indian interest, dividends or capital gains?
+No. Hong Kong taxes only income that arises in or comes from Hong Kong. An individual's Indian interest, dividends and capital gains are not taxed there, so the Indian tax is the only tax on them.
+
+Is my Hong Kong salary taxable in India?
+Not if you are a non-resident in India for that year, which is usually the case if you live and work in Hong Kong and spend fewer than 182 days a year in India.
+
+Can I claim the Indian TDS as a credit in Hong Kong?
+No, because Hong Kong does not tax the Indian income in the first place. Any Indian TDS above the treaty rate is recovered only by filing an Indian income-tax return.
+
+I have not filed Indian returns since moving to Hong Kong. What now?
+File FY 2025-26 as a belated return by 31 December 2026 to recover excess TDS. Earlier years back to FY 2021-22 can only add income through an updated return, which cannot claim refunds.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-ireland/
 ------------------------------------------------------------------------
 NRI · Ireland · Updated 30 November 2026
@@ -205,6 +301,7 @@ Australia | Indian tax guide | FAST-DS | Selling property | Sending money | – 
 New Zealand | Indian tax guide | FAST-DS | – | – | – | 
 Singapore | Indian tax guide | FAST-DS | Selling property | – | – | 
 Japan | Indian tax guide | – | – | – | – | 
+Hong Kong | Indian tax guide | FAST-DS | – | – | – | 
 Germany | Indian tax guide | FAST-DS | – | Sending money | – | 
 Ireland | Indian tax guide | FAST-DS | – | Sending money | – | 
 Netherlands | Indian tax guide | FAST-DS | – | Sending money | – | 
@@ -3606,6 +3703,7 @@ We handle the Indian side: returns and TDS refunds, treaty paperwork, lower-TDS 
 - IRAS: income received from overseas
 - IRAS: tax residency of individuals
 - Income Tax Department: guidance for non-residents
+Living in Hong Kong? Indian tax for NRIs in Hong Kong: the 5% and 10% treaty caps and TDS refunds.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -12858,6 +12956,7 @@ Also see: FAST-DS for RSUs and ESOPs · FAST-DS for foreign bank accounts.
 
 - Income Tax Department: FAST-DS FAQs
 - TaxGuru: Received an email on FAST-DS 2026?
+Living in Hong Kong? Indian tax for NRIs in Hong Kong: the 5% and 10% treaty caps and TDS refunds.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
