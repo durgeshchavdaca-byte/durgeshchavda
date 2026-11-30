@@ -1318,7 +1318,7 @@ What accounting does a US company need for its Indian subsidiary?
 Indian statutory books under Indian GAAP or Ind AS with a 31 March tax year, a statutory audit, a tax audit and Form 3CEB, plus a monthly US GAAP reporting package in US dollars for the parent's consolidation.
 
 When is the income-tax return due for an Indian subsidiary of a US company?
-If it has transactions with the group, it is a transfer-pricing case and the FY 2025-26 return is due on 30 November 2026. That date was not extended.
+If it has transactions with the group, it is a transfer-pricing case and the FY 2025-26 return was due on 30 November 2026. That date was not extended; a belated return is possible until 31 December 2026.
 
 What happens if the Indian subsidiary misses the 30 November return?
 It can file a belated return by 31 December 2026 with a ₹5,000 fee and interest on unpaid tax, but the year's business loss cannot be carried forward.
@@ -5389,7 +5389,7 @@ Every year, GST-registered businesses lose input tax credit simply because they 
 
 By CA Durgesh Chavda·Last reviewed 19 November 2026·5 min read
 
-Check your GST before 30 November
+Check your GSTR-9 before 31 December
 hello@durgeshchavda.com
 
 Key takeaways
@@ -5411,7 +5411,7 @@ Date | What closes | Law |
 
 31 December 2026 | GSTR-9 annual return and GSTR-9C reconciliation for FY 2025-26 | Section 44 and the CGST Rules | 
 
-“Whichever is earlier” matters: if you file GSTR-9 before 30 November, the credit and amendment window for the year closes when you file.
+“Whichever is earlier” matters: the credit and amendment window closed on 30 November, or earlier for anyone who had already filed GSTR-9.
 
 Missing input tax credit for 2025-26? Get your 2025-26 GSTR-9 checked before the 31 December due date.Book a 20-min call
 
@@ -5568,7 +5568,7 @@ Was the 21 November 2026 due date extended again?
 No further extension had been announced as of 22 November 2026. The 21 November date was itself an extension from 31 October 2026.
 
 Is the ITR for transfer-pricing cases also late?
-No. Where Form 3CEB applies, the ITR is due on 30 November 2026.
+No. Where Form 3CEB applies, the ITR was due on 30 November 2026; if that was also missed, a belated return is possible until 31 December 2026.
 
 Can I still choose the old tax regime if I file late?
 Not if you have business income. Form 10-IEA to opt for the old regime had to be filed by the due date; a belated return stays in the new regime.
