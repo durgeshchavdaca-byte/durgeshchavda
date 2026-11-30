@@ -78,6 +78,85 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/nri-tax-by-country/
+------------------------------------------------------------------------
+NRI · Country guides · Updated 30 November 2026
+
+# Where do you live? Your Indian tax guide by country
+
+The Indian rules are the same wherever you live, but what matters in practice changes by country: the treaty rate on your Indian interest, how your new country taxes Indian funds, and what applies when you sell property or move money. Pick your country below.
+
+By CA Durgesh Chavda·Last reviewed 30 November 2026·4 min read
+
+Get help with your Indian tax from abroad
+hello@durgeshchavda.com
+
+Key takeaways
+- Live abroad and in India under 182 days a year: usually non-resident; India taxes only Indian income.
+- Treaty rates on Indian interest and dividends differ by country; claim them with a TRC and Form 10F.
+- Belated FY 2025-26 returns and FAST-DS both close on 31 December 2026.
+
+Quick answer: if you live abroad and spend fewer than 182 days a year in India, you are usually a non-resident: India taxes only your Indian income (NRO interest, rent, dividends, gains on Indian shares, funds and property). What changes by country is the treaty rate, how your new country taxes the same income, and the paperwork for property sales and transfers. FY 2025-26 belated returns and FAST-DS both close on 31 December 2026. Tell Durgesh where you live on WhatsApp.
+
+## Guides by country
+
+Where you live | Indian tax | FAST-DS | Selling property in India | Sending money from India | Also useful | 
+United Kingdom | Indian tax guide | FAST-DS | Selling property | Sending money | UK inheritance tax on Indian property | 
+United States | Indian tax guide | FAST-DS | Selling property | Sending money | Indian mutual funds and PFIC | 
+UAE | Indian tax guide | FAST-DS | Selling property | – | Dubai property and FAST-DS | 
+Saudi Arabia, Qatar, Kuwait, Oman, Bahrain | Indian tax guide | FAST-DS | Selling property | – | – | 
+Canada | Indian tax guide | FAST-DS | Selling property | Sending money | – | 
+Australia | Indian tax guide | FAST-DS | Selling property | Sending money | – | 
+New Zealand | Indian tax guide | FAST-DS | – | – | – | 
+Singapore | Indian tax guide | FAST-DS | Selling property | – | – | 
+Japan | Indian tax guide | – | – | – | – | 
+Germany | Indian tax guide | FAST-DS | – | Sending money | – | 
+Netherlands | Indian tax guide | FAST-DS | – | Sending money | – | 
+Rest of Europe | Indian tax guide | FAST-DS | – | Sending money | – | 
+Russia | Indian tax guide | FAST-DS | – | – | – | 
+Africa | Indian tax guide | FAST-DS | – | – | – | 
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
+
+## What applies wherever you live
+
+- Residential status first. The 182-day test decides most cases; there are special rules for visitors with Indian income above ₹15 lakh. See NRI, RNOR or resident.
+
+- Excess TDS comes back only through a return. Banks usually deduct about 30% on NRO interest even where the treaty allows less. See NRI income tax return.
+
+- Missed years: FY 2025-26 can be filed late until 31 December 2026; older years only through an updated return. See ITR-U time limits.
+
+- Foreign assets from your resident years: if they were missed in Schedule FA, FAST-DS closes on 31 December 2026.
+
+- Coming back to India? See tax rules for returning NRIs.
+
+## Sources
+
+- Income Tax Department: tax rates under the Income-tax Act and tax treaties
+- Income Tax Department: non-resident individuals, filing
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 15-min call
+
+## Frequently asked questions
+Is my foreign salary taxable in India if I live abroad?
+Not if you are a non-resident in India for that year, which is usually the case if you spend fewer than 182 days a year in India. India then taxes only your Indian income.
+
+Does the tax treaty rate depend on the country I live in?
+Yes. Each tax treaty sets its own cap on Indian tax on interest and dividends. The country guides above give the rate and how to claim it with a tax residence certificate and Form 10F.
+
+Which deadlines matter for NRIs this month?
+Belated returns for FY 2025-26 and FAST-DS declarations both close on 31 December 2026. Revised returns stay open until 31 March 2027.
+
+My country is not listed. What applies to me?
+The Indian rules are the same: residential status, Indian income, TDS and returns. Message Durgesh on WhatsApp with your country and what you hold in India for the treaty position.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-netherlands/
 ------------------------------------------------------------------------
 NRI · Netherlands · Updated 30 November 2026
@@ -117,6 +196,7 @@ Flat or land in India | Rent and sale gains taxable in India; TDS by tenant or b
 
 To get the 10% rate up front, give your Indian bank a Dutch tax residence certificate and Form 10F. The 5% dividend rate some advisers quoted under the treaty’s most-favoured-nation clause is not available without a government notification (Supreme Court, Nestlé, 2023), so plan on 10%.
 
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## How Box 3 treats your Indian assets (2026)
@@ -214,6 +294,7 @@ Rent or sale of a flat in India | Taxable in India; TDS by tenant or buyer | Ren
 
 For the treaty rate up front, give your Indian bank your New Zealand tax residence certificate and Form 10F. Otherwise, the excess comes back only through an Indian income-tax return.
 
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## How New Zealand taxes your Indian income
@@ -313,6 +394,7 @@ Rent or sale of a flat in India | Taxable in India; TDS by tenant or buyer | Imm
 
 To get the 10% rate up front, give your Indian bank your German tax residence certificate (Ansässigkeitsbescheinigung) and Form 10F. Otherwise, the excess comes back only through an Indian income-tax return.
 
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## How Germany taxes your Indian income
@@ -412,6 +494,7 @@ Rent or sale of a flat in India | Yes | Tenant or buyer deducts TDS; a lower-TDS
 
 If tax deducted in India is more than the tax actually due, the difference comes back only through an Indian income-tax return. If you were resident in India in some years, for example before you moved, check your residential status year by year.
 
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## How Japan treats your Indian income
@@ -1202,6 +1285,7 @@ Ghana | No treaty | 30% plus surcharge and cess (NRO) | 20% plus surcharge and c
 NRE and FCNR interest is exempt in India while you are an NRI, whichever country you live in.
 
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## Gains on Indian shares and property
@@ -1295,6 +1379,7 @@ Gains on Indian shares or property | Taxable in India | Still taxable in India |
 NRE and FCNR interest | Exempt while you are an NRI | Exempt | 
 
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## How Russia taxes you
@@ -2647,6 +2732,7 @@ What will India tax you on rent, NRO interest or gains? See the NRI income tax s
 For Indians in the Gulf: Selling property in India from the Gulf
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 
 ## Income by income: what India taxes
 
@@ -3068,6 +3154,7 @@ What will India tax you on rent, NRO interest or gains? See the NRI income tax s
 For Indians in Europe: Moving money between India and Europe · FAST-DS: who must file by 31 December
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 
 ## What India taxes, and what to do
 
@@ -3123,6 +3210,7 @@ We handle the Indian side: returns and TDS refunds, treaty paperwork, lower-TDS 
 
 - Income Tax Department: withholding tax rates under tax treaties
 - Income Tax Department: guidance for non-residents
+Country detail: Germany · Netherlands.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 15-min call
 
 ## Frequently asked questions
@@ -3186,6 +3274,7 @@ For Indians in the UAE: Selling property in India from the UAE · FAST-DS: who m
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved to the UAE partway through a financial year? Read the year-you-leave rule in our moved-to-Dubai checklist before filing that year’s return.
 Own property in Dubai or the UAE? The tax nudge, Schedule FA and FAST-DS.
+All country guides in one place: NRI tax by country.
 
 ## Residency: get this right first
 
@@ -3284,6 +3373,7 @@ What will India tax you on rent, NRO interest or gains? See the NRI income tax s
 For Indians in Australia: Moving money between India and Australia · Selling property in India from Australia · FAST-DS: who must file by 31 December
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 
 ## Residency: get this right first
 
@@ -3382,6 +3472,7 @@ What will India tax you on rent, NRO interest or gains? See the NRI income tax s
 For Indians in Singapore: Selling property in India from Singapore · FAST-DS: who must file by 31 December
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 
 ## Residency: get this right first
 
@@ -16448,6 +16539,7 @@ What will India tax you on rent, NRO interest or gains? See the NRI income tax s
 For Indians in Canada: Moving money between India and Canada · Selling property in India from Canada · FAST-DS: who must file by 31 December
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## Form T1135: reporting Indian assets
@@ -16536,6 +16628,7 @@ For Indians in the UK: Moving money between India and the UK · Selling property
 Investing in listed Indian shares from abroad? See how foreigners and NRIs invest in the Indian stock market.
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
 Lived in the UK 10 of the last 20 years? Your Indian property is now in UK inheritance tax.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## The UK’s FIG regime (from April 2025)
@@ -16634,6 +16727,7 @@ Investing in listed Indian shares from abroad? See how foreigners and NRIs inves
 Moved abroad partway through a financial year? Check that year with the residential status calculator: you may still be resident for it.
 US shares bought through Vested, INDmoney or a US broker while living in India? FAST-DS for US stocks held through Indian apps.
 Living in the US with Indian mutual funds? The PFIC problem and how to exit in India.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## US reporting of Indian accounts
@@ -21654,6 +21748,7 @@ Living in Japan? Indian tax for NRIs in Japan: treaty rates and unfiled years.
 Living in Germany? Indian tax for NRIs in Germany: the 10% treaty cap and TDS refunds.
 Living in New Zealand? Indian tax for NRIs in New Zealand: treaty rates, FIF and unfiled years.
 Living in the Netherlands? Indian tax for NRIs in the Netherlands: the 10% treaty cap and Box 3.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## Selling property in India
@@ -23417,6 +23512,7 @@ Living in Japan? Indian tax for NRIs in Japan: treaty rates and unfiled years.
 Living in Germany? Indian tax for NRIs in Germany: the 10% treaty cap and TDS refunds.
 Living in New Zealand? Indian tax for NRIs in New Zealand: treaty rates, FIF and unfiled years.
 Living in the Netherlands? Indian tax for NRIs in the Netherlands: the 10% treaty cap and Box 3.
+All country guides in one place: NRI tax by country.
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 15-minute call, in your time zone.Book a 15-min call
 
 ## What India taxes
