@@ -78,6 +78,94 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/pharma-api-supplier-due-diligence-india/
+------------------------------------------------------------------------
+Due diligence · Pharma sourcing · 1 December 2026
+
+# Buying APIs or medicines from India? Check these before the first order
+
+India supplies a large share of the world's generic medicines and APIs, and most suppliers are sound. But quality, data integrity and licence gaps do show up, especially at smaller units now catching up with India's revised GMP rules. Here is what a foreign buyer should check, in order, and where to find the evidence.
+
+By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
+
+Get an Indian pharma supplier checked
+hello@durgeshchavda.com
+
+Key takeaways
+- Check the manufacturing licence covers your exact products.
+- Revised Schedule M now applies to all units; small units had until 31 December 2025 and inspections began in 2026.
+- Look up the US FDA Data Dashboard and EudraGMDP for warning letters, import alerts and non-compliance.
+- Back it with company, financial and site checks, and a quality agreement in the contract.
+
+Quick answer: before signing with an Indian pharma or API supplier, check five things. (1) Licences: a valid manufacturing licence from the state drug authority covering your exact products. (2) Revised Schedule M: India's updated GMP rules now apply to all units; smaller units (turnover under ₹250 crore) that filed compliance plans had until 31 December 2025, and risk-based inspections began in 2026, so ask for their status and any inspection outcome. (3) Export-market records: WHO-GMP certificate, and the US FDA and EU GMP databases for inspections, warning letters, import alerts or non-compliance reports. (4) The company: ownership, finances, charges, litigation and GST record from public filings. (5) The site: a visit covering the QC lab, batch records and data integrity. Need this for your case? ask Durgesh on WhatsApp.
+
+## The checklist
+
+Check | What to ask for or look up | Red flags | 
+
+Manufacturing licence | Licence from the state licensing authority, product permissions for your molecules and dosage forms | Products not on the licence; licence in another entity's name; expired or suspended | 
+
+Revised Schedule M (GMP) | Self-assessment or gap closure report, latest state or CDSCO inspection outcome | No compliance plan; open observations; recent suspension orders | 
+
+WHO-GMP / COPP | Certificate and certificate of pharmaceutical product for the specific product | Certificate for a different site or product; lapsed validity | 
+
+US FDA record | FDA Data Dashboard: inspections, Form 483 observations, warning letters, import alerts | Recent warning letter or import alert; repeat data-integrity observations | 
+
+EU GMP record | EudraGMDP: GMP certificates and statements of non-compliance | Non-compliance statement; certificate withdrawn | 
+
+Company and finances | MCA filings, audited accounts, charges, director history, GST returns, court cases | Losses with large related-party dealings; many charges; directors linked to struck-off companies | 
+
+Site and quality system | Visit: QC lab, stability data, batch records, deviation and CAPA logs, audit trails on instruments | Shared or disabled audit trails; missing raw data; sites that won't allow an unannounced visit | 
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+
+## Put it in the contract
+
+- A quality agreement that names the site, the approved process, change control and your audit rights.
+
+- Notification duties for regulatory inspections, observations and recalls.
+
+- Release only against a certificate of analysis, with retained samples and the right to test independently.
+
+- Payment terms that protect you until the first batches pass. See paying Indian suppliers safely.
+
+## How we help
+
+We run the licence, regulatory-database, company and financial checks from India, visit the site with your quality team or on its behalf, and give you a written report before you commit. See supplier verification in India and the general contract manufacturing checklist. For devices, see the medical device supplier check.
+
+## Sources
+
+- Business Standard: Schedule M extension for MSME pharma firms unlikely beyond 31 December 2025
+- KNN India: Schedule M compliance deadline for pharma MSMEs extended to 31 December 2025
+- US FDA: Data Dashboard (inspections, compliance actions)
+- European Medicines Agency: EudraGMDP database
+- CDSCO: Central Drugs Standard Control Organisation
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+
+## Frequently asked questions
+What is revised Schedule M?
+It is India's updated set of Good Manufacturing Practices for drug makers under the Drugs and Cosmetics Rules. It now applies to all units. Smaller units with turnover under Rs 250 crore that filed compliance plans had until 31 December 2025, and risk-based inspections began in 2026.
+
+How do I check an Indian supplier's US FDA history?
+Search the company and site on the US FDA Data Dashboard for inspections and Form 483 observations, and check FDA warning letters and import alerts. A recent warning letter or import alert is a serious red flag.
+
+Where can I check EU GMP status?
+In EudraGMDP, the EU database of GMP certificates and statements of non-compliance. Search by the site name and address.
+
+Is a WHO-GMP certificate enough?
+No. It is one input. Check that it covers the same site and product, and look at the US FDA and EU records, the Indian licence and inspection outcomes, and the site itself.
+
+Can you visit the supplier for us?
+Yes. We combine public-record checks with a site visit, alone or with your quality team, and report before you sign.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/cross-border-payment-aggregator-pa-cb-india/
 ------------------------------------------------------------------------
 Guide · Foreign platforms · Updated 1 December 2026
@@ -14232,6 +14320,7 @@ Related: Indian supplier verification and site visits and due diligence on India
 
 - CDSCO: Regulatory pathway under the Medical Devices Rules, 2017
 - CDSCO: FAQs on medical devices
+Sourcing medicines or APIs? Pharma and API supplier due diligence in India.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
@@ -20805,6 +20894,7 @@ Buying for Europe? CSDDD, LkSG and the EU forced labour ban for Indian suppliers
 Partnering rather than investing? Due diligence on an Indian business partner (JV, distributor, supplier, licensee) · joint venture in India guide.
 Guides: contract manufacturing checklist · appointing a distributor.
 Building an India supply base? Sourcing from India (China+1) guide.
+Sourcing medicines or APIs? Pharma and API supplier due diligence in India.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
