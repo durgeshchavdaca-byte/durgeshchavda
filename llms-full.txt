@@ -78,6 +78,95 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/cross-border-payment-aggregator-pa-cb-india/
+------------------------------------------------------------------------
+Guide · Foreign platforms · Updated 1 December 2026
+
+# Cross-border platform with India? Do you need an RBI licence?
+
+Marketplaces, SaaS tools and fintechs that collect money from India or pay Indian sellers often ask whether they need their own RBI licence. Usually they do not: they work through an authorised cross-border payment aggregator. Here is where the line is, and what the licence demands if you do need one.
+
+By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
+
+Get your cross-border structure checked
+hello@durgeshchavda.com
+
+Key takeaways
+- Collecting or paying out money for other merchants across India's border is payment aggregation and needs RBI PA-CB authorisation.
+- Most foreign platforms partner with an authorised PA-CB or bank instead of applying.
+- Own authorisation: Indian entity, Rs 15 crore net worth at application, Rs 25 crore by year 3, Rs 25 lakh cap per transaction.
+- The test is who holds the funds; software-only roles usually stay outside the licence.
+
+Quick answer: if your platform collects or pays out money on behalf of other merchants across India's border, that is payment aggregation, and it needs RBI authorisation as a cross-border payment aggregator (PA-CB). Most foreign platforms avoid this by partnering with an already authorised PA-CB or a bank, and keep their own role to the technology and the contract. If you do apply yourself, RBI’s 2025 Payment Aggregators Directions require a non-bank applicant to have a net worth of ₹15 crore when applying and ₹25 crore by the end of the third financial year, with a cap of ₹25 lakh per transaction and separate handling of inward and outward funds. Need this for your case? ask Durgesh on WhatsApp.
+
+## Do you need the authorisation?
+
+Your model | Usually needs PA-CB authorisation? | 
+
+You sell your own product or SaaS to Indian customers and get paid into your own account | No. You are the merchant; you use a payment gateway or PA-CB as a customer. | 
+
+Marketplace that collects from buyers and pays third-party sellers across the border | Yes, unless a licensed PA-CB or bank holds and settles the funds for you. | 
+
+Platform that lets Indian exporters get paid by overseas buyers | Yes for the entity that pools and settles the money; most start by partnering. | 
+
+Software only (invoicing, onboarding, reconciliation), with money moved by a licensed partner | Usually no, if the partner holds the funds and the contracts reflect that. | 
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+
+## What the licence involves
+
+- Indian company: the applicant is an Indian entity. If it is foreign-owned, FEMA rules on foreign investment apply as well.
+
+- Net worth: ₹15 crore at application, ₹25 crore by the end of the third financial year after authorisation, maintained afterwards.
+
+- Transaction cap: ₹25 lakh per inward or outward transaction processed as a PA-CB.
+
+- Funds handling: inward and outward funds kept separate, with merchant due diligence and reporting to RBI.
+
+- Who already has it: by mid-2025 the fully authorised PA-CBs included Adyen India, Amazon Pay India, Cashfree Payments, BillDesk, Pay10 and Worldline, with more approvals since. They are the usual partners.
+
+## How foreign platforms usually start
+
+- Map the money flow: who pays whom, in which currency, and who holds the funds in between.
+
+- Pick a licensed PA-CB or bank partner, and make the contracts match who actually holds the money.
+
+- Decide whether you need an Indian entity at all, for the team, for GST, or to avoid a permanent establishment.
+
+- Only once volumes justify it, consider your own authorisation through an Indian subsidiary. See setting up a subsidiary.
+
+## Sources
+
+- RBI: Master Direction on Payment Aggregators (15 September 2025, updated)
+- RBI: consolidated Payment Aggregators Directions (PDF)
+- Cyril Amarchand Mangaldas: RBI introduces consolidated framework for payment aggregators
+- Business Standard: Xflow secures cross-border payment aggregator licence (list of licensees)
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+
+## Frequently asked questions
+Does a foreign marketplace need an RBI licence to pay Indian sellers?
+If it collects money from buyers and pays third-party sellers across the border itself, that is cross-border payment aggregation and needs RBI authorisation as a PA-CB. Most foreign marketplaces avoid holding the funds and work through an authorised PA-CB or bank instead.
+
+What net worth does a PA-CB need?
+Under RBI's Payment Aggregators Directions of 15 September 2025, a non-bank applicant needs a net worth of Rs 15 crore at the time of application and Rs 25 crore by the end of the third financial year after authorisation.
+
+Is there a limit per transaction for cross-border payment aggregators?
+Yes. The 2025 Directions cap each inward or outward transaction processed by a PA-CB at Rs 25 lakh.
+
+Can a foreign company apply directly?
+The authorisation is for an Indian entity. A foreign group would apply through an Indian company, and FEMA rules on foreign investment apply to it.
+
+We only provide software. Do we need authorisation?
+Usually not, if a licensed partner holds and settles the funds and your contracts reflect that. The test is who holds the money, not what the product is called.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-deadline-missed-what-happens/
 ------------------------------------------------------------------------
 FAST-DS · 30 days left · 1 December 2026
@@ -7125,6 +7214,7 @@ We map your residency year by year, check POEM and PE exposure, handle FEMA fili
 
 - PwC Worldwide Tax Summaries: India, corporate residence (POEM)
 - Income Tax Department: residential status
+Moving money for others across the border? Cross-border payment aggregator (PA-CB) rules.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -7546,6 +7636,7 @@ Also see: Selling on Amazon US from India · India–US trade deal 2026.
 - Winvesta: merchanting trade under FEMA 2026, the six-month rule (Aug 2026)
 - TaxGuru: RBI's new FEMA Export and Import Regulations, 2026
 - CGST Act, 2017, Schedule III
+Moving money for others across the border? Cross-border payment aggregator (PA-CB) rules.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -9127,6 +9218,7 @@ Living in India but running a company abroad? Residency, POEM, PE and FEMA expla
 - Income Tax Department: tax treaties (DTAA)
 - CBDT: Significant Economic Presence thresholds (Rule 11UD, 2021)
 Recharging group costs? Management fees from an Indian subsidiary to its parent.
+Moving money for others across the border? Cross-border payment aggregator (PA-CB) rules.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
