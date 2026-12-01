@@ -9347,7 +9347,7 @@ Listed companies · SEBI · FEMA · 2026
 
 Foreign groups are taking strategic stakes in Indian listed companies through preferential allotments, block deals and promoter buy-outs. Two numbers decide most of the structure: 10%, where portfolio investment becomes FDI, and 25%, where SEBI requires an open offer to all shareholders.
 
-By CA Durgesh Chavda·Last reviewed 14 November 2026·6 min read
+By CA Durgesh Chavda·Last reviewed 1 December 2026·6 min read
 
 Plan your stake
 hello@durgeshchavda.com
@@ -9416,9 +9416,11 @@ Combination | Preferential allotment plus SPA plus open offer | Sequencing so th
 - Insider trading rules: information received during diligence can be unpublished price-sensitive information; use proper confidentiality and cleansing.
 
 Related: how foreigners invest in the Indian stock market, acquiring a company in India, deferred payment and earn-outs.
+Recent example (November 2026): as reported by PTI, a Fairfax group entity, FIH Mauritius Investments, took a controlling stake of about 44% in IIFL Capital. It received shares through a preferential issue finalised on 4 November 2026, the open offer to public shareholders closed on 18 November, and it became a promoter from 19 November. That is the usual sequence for a foreign buyer crossing the takeover thresholds: board and shareholder approval for the issue, a public announcement, the open offer, then reclassification as promoter.
 
 ## Sources
 
+- The Week (PTI): Fairfax arm gets controlling 44% stake in IIFL Capital (19 November 2026)
 - SEBI: Substantial Acquisition of Shares and Takeovers Regulations, 2011
 - SEBI: Issue of Capital and Disclosure Requirements Regulations, 2018
 - RBI: Master Direction on Foreign Investment in India
