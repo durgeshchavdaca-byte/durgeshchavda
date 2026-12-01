@@ -78,6 +78,101 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-switzerland/
+------------------------------------------------------------------------
+NRI · Switzerland · Updated 2 December 2026
+
+# Living in Switzerland? Claim the 10% treaty rate in India and the credit at home
+
+Indians in Zurich, Basel, Geneva and Zug often keep NRO deposits, Indian shares, mutual funds or a flat in India. India taxes that income, Indian banks deduct more than the treaty allows, and Switzerland taxes residents on worldwide income. Here is how to avoid paying twice.
+
+By CA Durgesh Chavda·Last reviewed 2 December 2026·6 min read
+
+Sort out your Indian tax from Switzerland
+hello@durgeshchavda.com
+
+Key takeaways
+- Living in Switzerland and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
+- India-Switzerland treaty: Indian tax on dividends and interest capped at 10%; a return recovers excess TDS.
+- Switzerland credits the 10% Indian tax on dividends and interest through form DA-1 (no credit under CHF 100).
+- Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
+
+Quick answer: if you live in Switzerland and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income. Under the India-Switzerland treaty, Indian tax on dividends and interest is capped at 10%, but Indian banks often deduct about 30% on NRO interest; the excess comes back only through an Indian return. Switzerland taxes residents on worldwide income and wealth, and gives a lump-sum credit for the 10% Indian tax on dividends and interest through form DA-1, filed with your Swiss return. Missed Indian years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
+
+## What India taxes while you live in Switzerland
+
+Income in India | Indian tax | Swiss side | 
+
+Swiss salary | None, if you are non-resident in India | Taxed in Switzerland | 
+
+NRE account interest | Tax-free in India | Taxable in Switzerland, with no Indian tax to credit | 
+
+NRO account interest | Bank deducts about 30% plus surcharge and cess; treaty cap 10% | Taxable; the 10% Indian tax can be credited through DA-1 | 
+
+Dividends from Indian shares | Deducted at source; treaty cap 10% | Taxable; the 10% Indian tax can be credited through DA-1 | 
+
+Rent from Indian property | Taxable in India | Generally exempt in Switzerland but counted to set your rate (exemption with progression) | 
+
+Gains on Indian shares and funds | Capital gains tax in India; TDS for NRIs | Check with your Swiss adviser; private capital gains are often tax-free in Switzerland | 
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+
+## Getting the credit in Switzerland
+
+- Claim only what the treaty allows. The Swiss credit is for the treaty rate, 10%, not for whatever the Indian bank deducted. Recover the excess in India through an Indian return, or give your bank a Swiss tax residence certificate and Form 10F so it deducts 10% up front.
+
+- Form DA-1 goes with your Swiss tax return. Declare the income gross. If the total creditable foreign tax for the year is under CHF 100, no credit is given and you report the income net.
+
+- The credit cannot exceed your Swiss income tax on that income.
+
+- Indian assets also count for Swiss wealth tax. Keep year-end values for bank balances, shares and funds; your Swiss adviser will tell you how Indian property is treated in your canton.
+
+## Missed Indian returns? How to catch up
+
+Year | Route | Points to know | 
+
+FY 2025-26 | Belated return | Open until 31 December 2026, with a late fee. Excess TDS can be refunded. | 
+
+FY 2021-22 to FY 2024-25 | Updated return (ITR-U) | Adds income with extra tax of 25% to 70% of the tax and interest; cannot claim a refund. See ITR-U time limits. | 
+
+Older years | No voluntary filing | Update KYC and residential status with banks and fund houses, and keep TDS certificates. | 
+
+## Moving back from Switzerland?
+
+In the first years after returning you may be RNOR, and income earned abroad stays outside Indian tax. Once fully resident, Swiss bank accounts, pillar 2 and pillar 3a balances and shares must go in Schedule FA. Missed it in a resident year? FAST-DS closes on 31 December 2026: check the cost. All country guides: NRI tax by country.
+
+## Sources
+
+- Income Tax Department: India-Switzerland comprehensive agreement
+- Swiss Federal Tax Administration: India, suspension of the MFN clause (residual rate)
+- PwC Worldwide Tax Summaries: Switzerland, foreign tax relief and tax treaties
+- Bucher Tax: crediting of foreign withholding taxes in Switzerland (DA-1)
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+
+## Frequently asked questions
+What is the India-Switzerland DTAA rate on dividends and interest?
+Indian tax on dividends and interest paid to a Swiss resident is capped at 10% of the gross amount. Give the payer your Swiss tax residence certificate and Form 10F, or claim the excess back in your Indian return.
+
+How do I get credit in Switzerland for Indian tax?
+For dividends and interest, file form DA-1 with your Swiss tax return and declare the income gross. Switzerland credits the treaty-rate Indian tax, 10%, up to your Swiss tax on that income. No credit is given if the total is under CHF 100.
+
+Is rent from my Indian flat taxed in Switzerland?
+Generally it is taxed in India and exempt in Switzerland, but it is counted when setting your Swiss tax rate. Confirm the treatment for your canton with your Swiss adviser.
+
+Is my Swiss salary taxable in India?
+Not if you are a non-resident in India for that year, which is usually the case if you live and work in Switzerland and spend fewer than 182 days a year in India.
+
+I have not filed Indian returns since moving to Switzerland. What now?
+File FY 2025-26 as a belated return by 31 December 2026 to recover excess TDS. Earlier years back to FY 2021-22 can only add income through an updated return, which cannot claim refunds.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/pharma-api-supplier-due-diligence-india/
 ------------------------------------------------------------------------
 Due diligence · Pharma sourcing · 1 December 2026
@@ -672,6 +767,7 @@ Malaysia | Indian tax guide | FAST-DS | – | – | – |
 Germany | Indian tax guide | FAST-DS | – | Sending money | – | 
 Ireland | Indian tax guide | FAST-DS | – | Sending money | – | 
 Netherlands | Indian tax guide | FAST-DS | – | Sending money | – | 
+Switzerland | Indian tax guide | FAST-DS | – | Sending money | – | 
 Rest of Europe | Indian tax guide | FAST-DS | – | Sending money | – | 
 Russia | Indian tax guide | FAST-DS | – | – | – | 
 Africa | Indian tax guide | FAST-DS | – | – | – | 
@@ -3773,6 +3869,7 @@ We handle the Indian side: returns and TDS refunds, treaty paperwork, lower-TDS 
 - Income Tax Department: guidance for non-residents
 Country detail: Germany · Netherlands.
 Living in Ireland? Indian tax for NRIs in Ireland: the remittance basis and the 10% treaty cap.
+Living in Switzerland? Indian tax for NRIs in Switzerland: the 10% treaty cap and form DA-1.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -4951,6 +5048,7 @@ Went abroad to study? Why your student bank account counted in India, and how to
 - TaxGuru: FAST-DS 2026 FAQs
 - Income Tax Department: e-filing portal
 Living in Ireland? Indian tax for NRIs in Ireland: the remittance basis and the 10% treaty cap.
+Living in Switzerland? Indian tax for NRIs in Switzerland: the 10% treaty cap and form DA-1.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
