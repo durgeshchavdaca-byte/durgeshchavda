@@ -78,6 +78,100 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-deadline-missed-what-happens/
+------------------------------------------------------------------------
+FAST-DS · 30 days left · 1 December 2026
+
+# FAST-DS closes on 31 December. What does skipping it cost?
+
+FAST-DS is voluntary: nobody is fined for not filing it. The real question is what happens if the Income Tax Department later acts on the foreign account data it already receives under CRS and FATCA. Here is the cost inside the scheme, the cost outside it, and who can safely let 31 December pass.
+
+By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
+
+Check your FAST-DS position before 31 December
+hello@durgeshchavda.com
+
+Key takeaways
+- FAST-DS is voluntary; not filing is not an offence in itself.
+- After 31 December 2026: Black Money Act tax plus penalty of about 120% for undisclosed foreign assets, or a Rs 10 lakh reporting penalty.
+- Inside the scheme: Category B Rs 1 lakh flat; Category A 30% tax plus an equal amount.
+- Safe to skip if everything was reported, you were non-resident in those years, or only FY 2025-26 needs a revised return.
+
+Quick answer: not filing FAST-DS is not an offence in itself. But after 31 December 2026 the scheme’s fixed price and immunity are gone. If the department then finds a foreign asset that was never reported, the Black Money Act applies: for undisclosed foreign income or assets, tax at 30% plus a penalty of three times the tax, about 120% of the value; where only the reporting was missed, a ₹10 lakh penalty; and prosecution is possible. Inside FAST-DS, Category B is a flat ₹1 lakh for all years and assets, and Category A is 30% tax plus an equal amount. If you are not sure which side you fall on, check your number before the window closes.
+
+## Inside the scheme vs outside it
+
+Tap the row that matches you to see your answer and the next step.
+Your position | FAST-DS by 31 December 2026 | Found later, outside the scheme | 
+
+Asset bought from income already taxed in India (RSUs, salary savings, an old foreign account), only Schedule FA missed | Category B: ₹1 lakh flat, all years and assets, up to ₹5 crore | ₹10 lakh penalty for not reporting, and the case stays open | 
+
+Foreign income that was taxable in India but never taxed | Category A: 30% tax plus an equal amount, up to ₹1 crore | Tax at 30% plus a penalty of three times the tax (about 120% of the value), and possible prosecution | 
+
+Small foreign assets other than property, worth ₹20 lakh or less in total | Optional | The ₹10 lakh reporting penalty is not levied for defaults from 1 October 2024, but the asset should still be reported | 
+
+For your case: 
+Want it confirmed for your exact dates and amounts? Send your situation to Durgesh, or book a short call.
+Send my situation on WhatsApp Book a 20-min call
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+
+## Who can safely let 31 December pass
+
+- You reported everything in Schedule FA for every year you were resident in India. Keep the returns and statements ready.
+
+- You were a non-resident in the years you held the asset. Schedule FA applies only to resident years. See FAST-DS email but you were an NRI.
+
+- Only the FY 2025-26 return missed it. A revised return with Schedule FA fixes it: free until 31 December 2026, and with a fee until 31 March 2027.
+
+Everyone else should decide this month. The department already has the data: many people received its FAST-DS email because foreign banks and brokers report to India. See what the FAST-DS email means.
+
+## A 30-day plan
+
+When | What to do | 
+
+This week | List every foreign account, share, RSU, policy and property you held while resident in India. Request old statements now; overseas banks can take weeks. | 
+
+By mid-December | Check each resident-year return against your list and your AIS. Decide: nothing to do, revised return, Category B or Category A. | 
+
+By 20 December | File the declaration, leaving time for portal problems and payment. | 
+
+By 31 December | The last date. Do not plan to file on the final day. | 
+
+More detail: the full FAST-DS guide, FAST-DS vs ITR-U, and the FAST-DS filing service.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs (13 August 2026)
+- Business Today: relief from penalty for small foreign assets (Rs 20 lakh)
+- India Code: Black Money (Undisclosed Foreign Income and Assets) and Imposition of Tax Act, 2015
+- Finance (No. 2) Act, 2024: amendment to sections 42 and 43 of the Black Money Act (Rs 20 lakh threshold)
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+
+## Frequently asked questions
+Is FAST-DS mandatory?
+No. FAST-DS is a voluntary scheme. Not filing it is not an offence. But after 31 December 2026 its fixed cost and immunity are no longer available, and any unreported foreign asset found later falls under the Black Money Act.
+
+What happens if I miss the FAST-DS deadline?
+The scheme closes and you lose its fixed price and immunity. If the department later finds an unreported foreign asset, undisclosed foreign income or assets attract tax at 30% plus a penalty of three times the tax (about 120% of the value), and a reporting-only lapse can attract a Rs 10 lakh penalty. Prosecution is possible.
+
+Will the FAST-DS deadline be extended?
+No extension had been announced as of 1 December 2026. Plan on 31 December 2026 and file before the last week.
+
+My foreign assets are small. Do I still need FAST-DS?
+If your foreign assets other than property total Rs 20 lakh or less, the Rs 10 lakh reporting penalty is not levied for defaults from 1 October 2024. Undisclosed income is still taxable, and the asset should be reported, so check your position first.
+
+I only missed Schedule FA in my FY 2025-26 return. Do I need FAST-DS?
+Usually not. File a revised return with Schedule FA: it is free until 31 December 2026 and possible with a fee until 31 March 2027.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-malaysia/
 ------------------------------------------------------------------------
 NRI · Malaysia · Updated 30 November 2026
@@ -1955,6 +2049,7 @@ Work out the FAST-DS amount with the FAST-DS calculator, and the ITR-U extra tax
 
 - Income Tax Department: FAST-DS FAQs
 - Income Tax Department: Supplementary FAQs on FAST-DS (questions 51 to 93)
+Deciding whether to file at all? What happens if you miss the FAST-DS deadline.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -13716,6 +13811,7 @@ Went abroad to study? Why your student bank account counted in India, and how to
 - Paasa: Income tax email on foreign assets and FAST-DS
 - CAalley (Indian Express): Income Tax Department shares foreign assets info, nudges for disclosure
 - Income Tax Department: FAST-DS FAQs
+Deciding whether to file at all? What happens if you miss the FAST-DS deadline.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -14260,6 +14356,7 @@ That is why the result ends with one button: send your working to Durgesh on Wha
 
 - Income Tax Department: Cost Inflation Index table
 
+Deciding whether to file at all? What happens if you miss the FAST-DS deadline.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -24398,6 +24495,7 @@ UK US UAE Australia Singapore Canada Europe Russia Africa
 - Income Tax Department: FAST-DS 2026 FAQs (PDF)
 - Income-tax e-filing portal (Form 1)
 - CBDT Notification No. 114/2026 dated 14 August 2026 (FAST-DS Rules, 2026)
+Deciding whether to file at all? What happens if you miss the FAST-DS deadline.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
