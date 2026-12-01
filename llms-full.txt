@@ -14493,7 +14493,7 @@ FAST-DS · Employees of foreign companies
 
 If you work in India for a US or European company, you probably hold RSUs or ESPP shares in a brokerage account abroad. The tax on vesting is usually deducted through your Indian payroll, but the shares themselves often never make it into Schedule FA. FAST-DS is the cheapest way to fix that.
 
-By CA Durgesh Chavda·Last reviewed 23 November 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
 
 Fix your RSU reporting
 hello@durgeshchavda.com
@@ -14580,6 +14580,9 @@ Because paying the tax is only half of the requirement. Residents must also repo
 
 My ESPP or RSU shares were only bought in 2025. Do I need FAST-DS?
 Usually not. Shares held at any time in calendar year 2025 belong in Schedule FA of the FY 2025-26 return, even if sold before 31 March 2026. If that is the only year missed, the official FAST-DS FAQs (Q68) say a revised return for FY 2025-26 filed by 31 March 2027 is sufficient. Revising is free until 31 December 2026.
+
+My ESPP only bought fractional shares that were refunded through payroll. Do I still have to report them?
+Schedule FA covers foreign assets held at any time in the calendar year. If the fraction was never credited to your brokerage account and was settled in cash at purchase, there is a reasonable view that no foreign asset was held. The cautious route is to report it: for FY 2025-26, a revised return in ITR-2 with Schedule FA is free until 31 December 2026, and FAST-DS is not needed if that is the only year affected. ITR-1 cannot be used for a year in which a resident held any asset outside India.
 
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
