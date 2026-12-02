@@ -24011,7 +24011,7 @@ Foreign vendor guide
 
 Indian customers withhold tax from many payments to foreign suppliers. These three documents are how you get your treaty rate instead of 20% — here’s what each one is and how to get it right.
 
-By CA Durgesh Chavda·Last reviewed 26 November 2026·6 min read
+By CA Durgesh Chavda·Last reviewed 2 December 2026·6 min read
 
 Get your vendor pack ready
 hello@durgeshchavda.com
@@ -24093,7 +24093,7 @@ We, [legal name of the foreign company], a company incorporated in [country] wit
 
 Signed for and on behalf of [company] — [name], [designation]
 
-Copy the declaration
+Copy the declaration Download in Word (.docx)
 Want the full pack prepared for your company? Form 41, the TRC checklist and a no-PE declaration checked against your treaty, ready to send to your Indian customer.Book a 20-min call
 Prefer email? Send your country, the type of payment and the invoice value to hello@durgeshchavda.com and we reply with what you need and the fee.
 Send it with the TRC and Form 41 (the information the TRC does not show). Only sign it if it is true — see is the no-PE declaration true for you?
@@ -24119,6 +24119,9 @@ People or agents in India? Check your permanent establishment (PE) risk.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
+Is there a no-PE declaration format in Word?
+Yes. This page has the format to copy, and a free Word (.docx) version to download, updated for the Income-tax Act 2025. Put it on your company letterhead, fill in the brackets, and send it with your Tax Residency Certificate and Form 41. Sign it only if every statement is true for your company.
+
 Is there a new no-PE declaration format under the Income-tax Act 2025?
 No new prescribed format. The declaration rests on Article 5 of the tax treaty, which has not changed. For payments from 1 April 2026, refer to the Income-tax Act, 2025 instead of the 1961 Act and keep the same points: tax residence with a TRC, no permanent establishment in India, income not connected with a PE, beneficial ownership, and a promise to report changes.
 
