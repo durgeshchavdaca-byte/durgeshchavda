@@ -25009,7 +25009,7 @@ Investor guide
 
 Until June 2026 a foreign national needed FPI registration to buy Indian shares. Not any more — a 2026 FEMA amendment opened the direct route NRIs use to every individual living outside India. Here are the routes, the limits and the tax.
 
-By CA Durgesh Chavda·Last reviewed 3 November 2026·6 min read
+By CA Durgesh Chavda·Last reviewed 2 December 2026·6 min read
 
 Plan your India investment
 hello@durgeshchavda.com
@@ -25039,6 +25039,18 @@ Foreign investor or OCI setting up to invest in India? Book a 20-minute call on 
 Not sure which route fits you: FPI, foreign individual, OCI or FDI? Get the right route, account set-up and tax in one short call.Book a 20-min call
 Not an Indian citizen? See whether foreigners, NRIs and OCI cardholders can buy property in India.
 
+## Can NRIs, OCIs and foreigners invest? Quick answers
+
+Investor | Listed Indian shares | Indian mutual funds | 
+
+NRI (Indian citizen living abroad) | Yes, through an Indian broker and demat account, using an NRE account (money can go back abroad) or NRO account | Yes. Some fund houses do not accept investors living in the US or Canada, so check first | 
+
+OCI cardholder | Yes, on the same footing as an NRI for listed shares | Yes, as for NRIs, subject to the same fund house limits | 
+
+Foreign national (not NRI or OCI) | Yes, directly since June 2026 (holding below 10% of a company), or through FPI registration | Usually through an FPI or a GIFT City fund; check with the fund house before investing | 
+
+Selling later? Gains on listed shares are taxed in India, with TDS for non-residents; your country of residence may tax them too and give credit. Tax treaty rates can apply with a tax residency certificate.
+
 ## What changed in 2026
 
 - FEMA (Non-Debt Instruments) Third Amendment Rules, 2026 (notified 12 June 2026): the listed-equity route that was open only to NRIs and OCIs now covers any individual resident outside India.
@@ -25065,6 +25077,15 @@ Buying into a listed company? FPI vs FDI, the 25% open offer and preferential al
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
+Can an OCI cardholder invest in the Indian stock market?
+Yes. An OCI cardholder can buy listed Indian shares through an Indian broker and demat account, on the same footing as an NRI, using an NRE account if the money is to be taken back abroad or an NRO account otherwise.
+
+Can NRIs invest in Indian stocks?
+Yes. NRIs invest through an Indian broker and demat account linked to an NRE account (repatriable) or NRO account (non-repatriable). Each NRI's holding must stay below 10% of a listed company.
+
+Can foreigners invest in Indian mutual funds?
+NRIs and OCI cardholders can, though some fund houses do not accept investors living in the US or Canada. Other foreign nationals usually invest through an FPI or a fund in GIFT City; check with the fund house first.
+
 Can a foreigner invest in the Indian stock market?
 Yes. Since 12 June 2026 any individual resident outside India can buy listed Indian shares directly through an Indian broker and demat account, without FPI registration, as long as each holding stays below 10% of the company. Funds and companies use FPI registration or GIFT City funds.
 
