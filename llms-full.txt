@@ -422,7 +422,7 @@ Still unsure what applies to you? Tell Durgesh your situation and get clear next
 
 ## Frequently asked questions
 Has the FAST-DS deadline been extended beyond 31 December 2026?
-No. As of 2 December 2026 no extension has been announced, so Form 1 has to be filed by 31 December 2026. Do not plan on an extension: the window was set by law, and missing it leaves the Black Money Act route open. We will update this page if that changes.
+No. As of 2 December 2026 no extension has been announced, so Form 1 has to be filed by 31 December 2026. Do not plan on an extension: after 31 December the fixed price and immunity are gone, and the Black Money Act applies to any undisclosed foreign asset found later. We will update this page if that changes.
 
 Is FAST-DS mandatory?
 No. FAST-DS is a voluntary scheme. Not filing it is not an offence. But after 31 December 2026 its fixed cost and immunity are no longer available, and any unreported foreign asset found later falls under the Black Money Act.
@@ -24802,7 +24802,7 @@ Still unsure what applies to you? Tell Durgesh your situation and get clear next
 
 ## Frequently asked questions
 Has the FAST-DS deadline been extended beyond 31 December 2026?
-No. As of 2 December 2026 no extension has been announced, so Form 1 has to be filed by 31 December 2026. Do not plan on an extension: the window was set by law, and missing it leaves the Black Money Act route open. We will update this page if that changes.
+No. As of 2 December 2026 no extension has been announced, so Form 1 has to be filed by 31 December 2026. Do not plan on an extension: after 31 December the fixed price and immunity are gone, and the Black Money Act applies to any undisclosed foreign asset found later. We will update this page if that changes.
 
 Who should file FAST-DS 2026?
 People who were resident in India in the year a foreign asset was acquired or foreign income arose, including those who are NRIs now, and who did not file a return for that year, left the foreign asset or income out of it, or did not offer the foreign income to tax. Declarations close on 31 December 2026.
