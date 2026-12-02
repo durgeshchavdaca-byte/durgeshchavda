@@ -1,6 +1,6 @@
 # Durgesh Chavda — Chartered Accountant & Virtual CFO (full text of key pages)
 
-Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-02. Summary: https://www.durgeshchavda.com/llms.txt
+Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-03. Summary: https://www.durgeshchavda.com/llms.txt
 
 
 ------------------------------------------------------------------------
@@ -76,6 +76,112 @@ On this page
 - FAQ
 
 Ask Durgesh
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-appear-in-google-ai-overviews-ai-mode/
+------------------------------------------------------------------------
+AEO · AI search · Updated 3 December 2026
+
+# How to get into Google AI Overviews and AI Mode
+
+More searches now end with an AI-written answer at the top of Google, with a few sources linked under it. Here is what Google says about getting into those answers, what we have seen work on our own site, and how to measure it.
+
+By CA Durgesh Chavda·Last reviewed 3 December 2026·6 min read
+
+Get your firm into AI answers
+hello@durgeshchavda.com
+
+Key takeaways
+- No sign-up or special markup: the page must be indexed and eligible to show with a snippet.
+- Pages that get picked answer the question in the first 2 to 3 lines, are specific, cite sources and stay current.
+- AI feature clicks and impressions are counted in Search Console under the Web search type.
+- No one can guarantee a citation; insist on method and measurement.
+
+Quick answer: there is no separate sign-up or special markup for AI Overviews or AI Mode. Google says a page has to be indexed and eligible to appear in Search with a snippet; after that, the same things that help normal search help here. In practice, pages that get picked answer the exact question in the first two or three lines, are specific (numbers, dates, examples), cite sources, stay up to date and belong to a site that covers the topic in depth. You measure it in Search Console, where AI feature traffic is counted under the Web search type. Want it done for your firm? Start with an AI visibility audit.
+
+## What Google says
+
+- No extra requirements. To be shown as a supporting link in AI Overviews or AI Mode, a page must be indexed and eligible to be shown in Google Search with a snippet. There is nothing special to add.
+
+- Normal SEO still applies: crawlable pages, internal links, text content, a good page experience, and structured data that matches what is visible on the page.
+
+- Snippet controls work here too. nosnippet, data-nosnippet and max-snippet limit what can be shown, so check you have not switched them on by accident.
+
+- Measurement: clicks and impressions from AI features are included in Search Console's Performance report (Web search type).
+
+Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+
+## 10 things that move the needle
+
+- Answer first. Put a 2 to 3 line answer to the question right under the heading. That is the part AI systems quote.
+
+- Write headings as real questions, in your buyers' words, taken from Search Console queries and sales calls.
+
+- Be specific. Numbers, thresholds, dates, worked examples. Generic copy is rarely cited.
+
+- Cite official sources and show a "last reviewed" date.
+
+- Build topical depth. A cluster of linked pages on one theme beats one long page. AI Mode breaks a question into sub-questions, so cover the follow-ups too.
+
+- FAQ sections that answer the next 4 to 6 questions in one or two sentences each.
+
+- Entity consistency. The same name, description and services on your site, LinkedIn, Google Business Profile and directories, with Organization and Person schema linking them.
+
+- Fast indexing. Sitemaps with accurate dates, IndexNow for Bing, and indexing requests for new or changed pages.
+
+- Page experience. Fast, readable on mobile, no pop-ups hiding the answer.
+
+- Make the next step easy. AI answers send fewer but better-informed visitors. Watch session recordings and fix the spots where people tap and nothing happens.
+
+## How to measure AI search visibility
+
+What | Where | 
+
+Clicks and impressions, including AI features | Google Search Console, Performance, Web | 
+
+Visits referred by ChatGPT, Gemini, Perplexity, Copilot | Referrer data in Microsoft Clarity or your analytics | 
+
+Whether assistants name you | A fixed list of buyer questions, asked monthly and recorded | 
+
+Bing and Copilot | Bing Webmaster Tools | 
+
+## What this looked like on our own site
+
+Using these steps, durgeshchavda.com went from 1,248 Google impressions in September 2026 to 52,374 in November, with 89,600 impressions and 1,210 clicks over three months, and visitors arriving from Gemini and Bing as well as Google. Details: SEO and AEO case study.
+
+## What no one can promise
+
+AI answers are generated, change over time and differ by user, so nobody can guarantee a citation. What can be promised is the work, the measurement and honest reporting. Check your own starting point with the free AEO readiness checker, or ask us for the SEO, AEO and GEO service.
+
+## Sources
+
+- Google Search Central: AI features and your website
+- Google Search Central: SEO starter guide
+- Google Search Central: robots meta tag and snippet controls
+Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+
+## Frequently asked questions
+How do I get my website into Google AI Overviews?
+There is no sign-up or special markup. The page must be indexed and eligible to show in Google Search with a snippet. Then answer the exact question in the first two or three lines, be specific, cite sources, keep it current and build depth on the topic.
+
+Is AI Mode optimization different from AI Overview optimization?
+Mostly no. Both draw on Google's index and the same quality signals. AI Mode tends to break a question into several sub-questions, so covering the follow-up questions on linked pages matters more.
+
+Can I see AI Overview traffic in Google Search Console?
+Yes, it is included in the Performance report under the Web search type. Search Console does not show it as a separate line, so track trends together with referral data from AI assistants.
+
+Do I need special schema for AI Overviews?
+No special schema is required. Structured data that matches the visible content, such as Organization, Person, FAQ and Article, helps Google understand the page and your business.
+
+Can anyone guarantee my business appears in AI answers?
+No. AI answers are generated and change over time. Be wary of anyone who guarantees placement; ask for the method and the measurement instead.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-switzerland/
@@ -9593,6 +9699,7 @@ Every prompt re-checked in each AI tool, with screenshots and a short report.
 
 Related: AEO services, AEO audit, what is AEO, free AEO readiness checker.
 
+Google-specific: how to get into Google AI Overviews and AI Mode.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -20078,6 +20185,7 @@ Check where you stand first: AEO readiness checker (free, two minutes).
 
 By industry: AEO for law firms.
 New research: AI Visibility Index 2026 — how 96 B2B websites score for AI readiness.
+Google-specific: how to get into Google AI Overviews and AI Mode.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
@@ -20211,6 +20319,7 @@ Want it done for you? AEO services · see the method on this site: AEO case stud
 - Contently — What is answer engine optimization (Feb 2026)
 New research: AI Visibility Index 2026 — how 96 B2B websites score for AI readiness.
 Related: AEO for accounting & CPA firms · AEO for fintech · AEO for SaaS.
+Google-specific: how to get into Google AI Overviews and AI Mode.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
