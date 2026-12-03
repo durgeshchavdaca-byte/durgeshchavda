@@ -78,6 +78,125 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/rbi-diligence-report-format/
+------------------------------------------------------------------------
+Bank lending · Due diligence · Updated 3 December 2026
+
+# RBI diligence report format: all 21 items and a Word template
+
+If your company borrows from more than one bank, the banks ask for a Diligence Report every half year. Here is what RBI's format covers, who signs it, and a ready Word template updated for the Companies Act, 2013.
+
+By CA Durgesh Chavda·Last reviewed 3 December 2026·5 min read
+
+Get help with bank reports
+hello@durgeshchavda.com
+
+Key takeaways
+- Banks lending under consortium or multiple banking arrangements obtain a half-yearly diligence report on the borrower.
+- Format: Annex III, Part I of RBI circular DBOD.No.BP.BC.94/08.12.001/2008-09 dated 8 December 2008: 21 items.
+- Signed by a Company Secretary in practice (C.P. number); update the 1956 Act references to the 2013 Act.
+- Free Word template on this page; follow your bank's own version if the sanction letter attaches one.
+
+Quick answer: the RBI diligence report is a half-yearly report on a borrower company that banks obtain under consortium or multiple banking arrangements. The format is Annex III, Part I of RBI circular DBOD.No.BP.BC.94/08.12.001/2008-09 dated 8 December 2008. It has 21 items (board, shareholding, borrowings, charges, defaults, statutory dues, insurance, end use of funds and more) and is signed by a Company Secretary in practice (with C.P. number). Download the format in Word (.docx)
+
+## What is the RBI diligence report?
+
+When a company borrows from several banks, no single bank sees the whole picture. RBI therefore asked banks lending under consortium or multiple banking arrangements to obtain a diligence report on the borrower, in a set format, so each bank gets the same independent confirmation of the company's governance, borrowings and compliance. RBI first set the formats in its circular of 19 September 2008 (DBOD.No.BP.BC.46/08.12.001/2008-09) and revised them on 8 December 2008, telling banks to use the revised formats with immediate effect.
+
+It is not the same as buyer or investor due diligence. If you are a foreign company checking an Indian partner, see our sample India due diligence report instead.
+
+## The 21 items in the format
+
+# | Item | What the report confirms | 
+1 | Board of directors | Composition and changes in the half year | 
+2 | Shareholding | Pattern and changes | 
+3 | Charter documents | Alterations to the Memorandum or Articles | 
+4 | Interested transactions | Dealings with firms or companies in which directors are interested | 
+5 | Loans to directors | Loans, guarantees or securities to directors and related persons | 
+6 | Inter-corporate loans | Loans, investments, guarantees or securities to other bodies corporate | 
+7 | Borrowings | Within the limits allowed, with a break-up | 
+8 | Defaults | No default on deposits or unsecured loans; not on RBI defaulter or ECGC caution lists | 
+9 | Charges | Charges created, modified or satisfied (ROC) | 
+10 | Foreign exchange | Forex exposure and overseas borrowings | 
+11 | Securities | Issues, allotments, redemptions, buy-backs | 
+12 | Insurance | All assets insured | 
+13 | Lender terms | Compliance with sanction terms and end use of funds | 
+14 | Dividends | Declared and paid | 
+15 | Statutory dues | Paid on time | 
+16 | Section 372A | Compliance (now Section 186, Companies Act 2013) | 
+17 | Accounting Standards | Complied with | 
+18 | IEPF | Unpaid dividends transferred to the Investor Education and Protection Fund | 
+19 | Prosecutions | Prosecutions and show-cause notices listed | 
+20 | Listing | Listing Agreement compliance, if listed (now SEBI LODR) | 
+21 | Provident Fund | Contributions deposited | 
+
+The format also asks the signing professional to state any qualification or adverse remark against the relevant item.
+
+## Who signs it, and how often?
+
+- Signatory: the RBI format's signature block is for a Company Secretary in practice (name and C.P. number). Part II of the same annex deals with certificates from Chartered Accountants and Company Secretaries on matters such as directors on defaulter lists, litigation, charges, insurance and penalties.
+
+- Frequency: the report is for a half year ("for the half year ended on ..."). Your sanction letter may set the exact due dates.
+
+- Your bank's version: many banks use their own adapted form. If the sanction letter attaches one, use that.
+
+## Updating the 2008 format for the Companies Act, 2013
+
+Original reference | Use today | 
+
+Companies Act, 1956 | Companies Act, 2013 | 
+
+Section 372A (inter-corporate loans and investments) | Section 186 | 
+
+Listing Agreement | SEBI (LODR) Regulations, 2015 | 
+
+Signature with C.P. number | Also add the UDIN that ICSI members now generate | 
+
+Our Word template makes these updates and merges the old Section 372A item into the inter-corporate loans item.
+
+## Common reasons banks send it back
+
+- Charges on the ROC record do not match the bank's sanctioned facilities.
+
+- Statutory dues shown as paid while GST or TDS returns show arrears.
+
+- Borrowings above the Board or shareholder limits.
+
+- Insurance that has lapsed or does not cover the bank's hypothecated stock.
+
+- "Nil" written against items that clearly apply, such as related-party transactions.
+
+Need the supporting records, bank certificates or a finance clean-up before the report is signed? Talk to us.
+
+## Sources
+
+- RBI: Lending under Consortium Arrangement / Multiple Banking Arrangements, 8 December 2008
+- Companies Act, 2013 (Section 186)
+
+## Frequently asked questions
+What is the RBI due diligence report format?
+It is the half-yearly Diligence Report in Annex III, Part I of RBI circular DBOD.No.BP.BC.94/08.12.001/2008-09 dated 8 December 2008, which banks obtain on borrowers under consortium or multiple banking arrangements. It has 21 items covering the board, shareholding, borrowings, charges, defaults, statutory dues, insurance and use of funds.
+
+Is the RBI diligence report format available in Word?
+Yes. This page has a free Word (.docx) template based on the RBI format, with the Companies Act 1956 references updated to the 2013 Act. Check your bank's sanction letter in case the bank uses its own version.
+
+Who signs the diligence report for banks?
+The RBI format is signed by a Company Secretary in practice, with name and C.P. number. Chartered Accountants and Company Secretaries also give the related certificates described in Part II of the same annex.
+
+How often is the diligence report required?
+The format reports on a half year, so it is given every six months. The sanction letter usually sets the exact due dates.
+
+Is this the same as due diligence for buying a company?
+No. The bank diligence report is a lender's compliance check on an existing borrower. Buyer or investor due diligence is a much wider review of a company before a deal.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/seo-services/
 ------------------------------------------------------------------------
 SEO · AEO · GEO
