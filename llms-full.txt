@@ -78,6 +78,91 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/seo-for-ca-firms/
+------------------------------------------------------------------------
+SEO · AEO for CA firms
+
+# SEO for CA firms: get found when clients search
+
+Most CA firm websites list services and a phone number, and get almost no searches. Clients now type, or ask an AI assistant, very specific questions: a due date, a notice, an NRI refund, a company setup. The firm that answers those questions clearly gets the call.
+
+Book an SEO call
+hello@durgeshchavda.com
+
+Proof, from a CA practice's own website (this one): monthly Google impressions went from 1,248 in September 2026 to 52,374 in November, with visitors from 191 countries and enquiries arriving through WhatsApp and paid call bookings. Read the case study.
+
+## Why most CA firm websites get no searches
+
+- Service lists, not answers. "Income tax, GST, audit" matches nothing a client actually types.
+
+- No dates, no numbers. Clients search "belated return last date", "TDS on NRI property sale", "GSTR-9 due date". Generic pages never rank for these.
+
+- Nothing for AI assistants to quote. Google AI Overviews and ChatGPT cite pages that answer in the first two lines, with sources and a review date.
+
+- Technical gaps: slow pages, no sitemap, no structured data, no Search Console set up.
+
+## What works for CA and tax firms
+
+Lever | What it looks like for a CA firm | 
+
+Due-date and update pages | Short, dated pages for each deadline and rule change your clients care about, updated when the rule changes | 
+
+Niche clusters | Ten to thirty linked pages on one niche you want to own: NRIs, startups, exporters, doctors, foreign companies, a specific city | 
+
+Answer-first writing | The answer in two lines, then the detail, a worked example and the source. This is what AI answers lift | 
+
+Free calculators and checkers | Simple tools (tax, TDS, residency, penalties) that people bookmark and share | 
+
+Local and profile signals | A complete Google Business Profile and the same firm name, address and description everywhere | 
+
+Technical basics | Fast pages, sitemap, structured data, Search Console and Bing Webmaster Tools | 
+
+Turning visits into calls | WhatsApp and booking buttons where readers decide, checked with session recordings | 
+
+## A 90-day plan
+
+- Weeks 1 to 2: audit, Search Console and Bing setup, technical fixes, pick one or two niches.
+
+- Weeks 3 to 8: publish the first cluster and the upcoming due-date pages; add FAQs and structured data.
+
+- Weeks 9 to 12: refresh what is getting impressions but few clicks, add a calculator, fix where visitors drop off.
+
+## Staying within ICAI rules
+
+Everything is written as information for readers: rules, dates, examples and how to comply. No claims of being better than other firms and no soliciting. Your firm reviews every page before it goes live.
+
+Wider scope, from technical SEO to AI visibility and conversion: SEO services and AEO for accounting firms.
+
+## Frequently asked questions
+Does SEO work for CA firms in India?
+Yes, when the site answers the specific questions clients search, such as due dates, notices, refunds and NRI rules, rather than only listing services. This CA practice's own site went from 1,248 to 52,374 monthly Google impressions in about 90 days.
+
+Is SEO allowed for chartered accountants under ICAI rules?
+Informational content on a firm's website is the safest approach: explain rules, dates and examples, avoid claims of superiority and avoid soliciting. Each firm should review its content against the current ICAI guidelines.
+
+How do CA firms show up in Google AI Overviews and ChatGPT?
+By publishing pages that answer the exact question in the first two lines, with numbers, a source and a review date, and by covering a niche in depth. See our guide to getting into Google AI Overviews.
+
+How long does SEO take for a CA firm?
+Technical fixes and due-date pages can show impressions within weeks; a niche cluster usually takes two to three months to build momentum.
+
+How much does SEO cost for a CA firm?
+We start with a fixed-scope audit and then quote a monthly plan based on the number of pages and niches, so the cost is clear before you commit.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+On this page
+
+- Proof
+- Why most CA sites get no searches
+- What works
+- 90-day plan
+- ICAI rules
+- FAQ
+
+Ask Durgesh
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-nigeria/
 ------------------------------------------------------------------------
 NRI tax · Nigeria · Updated 3 December 2026
@@ -466,6 +551,8 @@ Search analytics | Google Search Console, Bing Webmaster Tools and Clarity repor
 ## What we do not promise
 
 No honest provider can guarantee a number-one ranking or a mention in ChatGPT. We promise the work, clear measurement and plain reporting. Start with the free AEO readiness checker or read how to get into Google AI Overviews.
+
+Run a CA or tax firm? SEO for CA firms, with the 90-day plan.
 
 ## Frequently asked questions
 What do your SEO services include?
