@@ -78,6 +78,101 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/seo-services/
+------------------------------------------------------------------------
+SEO · AEO · GEO
+
+# SEO services that get you found on Google and named by AI
+
+Most professional firms have a website that looks fine and brings almost nothing. We fix the part buyers never see: how Google and AI assistants understand, trust and recommend you, and what happens after someone lands on your page.
+
+Book an SEO call
+hello@durgeshchavda.com
+
+Proof, from our own site: monthly Google impressions went from 1,248 in September 2026 to 52,374 in November, with 89,600 impressions and 1,210 clicks over three months, from 191 countries, and visitors now also arriving from Gemini and Bing. See the case study.
+
+## Why this works now
+
+Search has two front doors: the classic list of links and the AI answer above it (Google AI Overviews and AI Mode, ChatGPT, Gemini, Perplexity, Copilot). Both reward the same things: a site that is easy to crawl, pages that answer the exact question, real expertise, consistent facts about who you are, and proof. We build all of it, then measure it.
+
+## What we do
+
+Area | What it covers | 
+
+Technical SEO | Crawlability, indexing, sitemaps, canonical URLs, page speed and Core Web Vitals, mobile, robots and AI crawler access, IndexNow | 
+
+On-page SEO | Titles and descriptions that earn the click, headings written as buyer questions, internal links, answer-first page structure | 
+
+Topical authority | Clusters of linked pages built from real Search Console questions, so you own a topic rather than a keyword | 
+
+Entity and semantic SEO | One consistent description of your business across the web; Organization, Person, Service, FAQ and article structured data; llms.txt | 
+
+Featured snippets, voice and FAQs | Short, direct answers and FAQ sections in the format search features and voice assistants lift | 
+
+AI Overviews, AI Mode and LLM visibility (AEO, GEO) | Getting cited in AI answers: specificity, sources, freshness and depth. See AEO services | 
+
+Off-page and brand mentions | Credible mentions and links from industry media, directories and partners that both Google and AI tools trust | 
+
+UX, CRO and engagement | Session recordings and heatmaps to find where visitors get stuck, then fixing calls to action so visits turn into enquiries | 
+
+Search analytics | Google Search Console, Bing Webmaster Tools and Clarity reporting every month, in plain language | 
+
+## How it works
+
+- Audit (fixed scope): technical health, content gaps against what your buyers search, how AI assistants describe you today, and a 90-day plan. See the AI visibility audit.
+
+- Fix and build: technical fixes first, then the pages and clusters that match buying intent.
+
+- Measure and grow: monthly reporting on impressions, clicks, enquiries and AI mentions, and the next set of pages.
+
+## Who it is for
+
+- CA, tax and advisory firms (AEO for accounting firms)
+
+- Law firms (AEO for law firms)
+
+- Fintech and wealth businesses (AEO for fintech)
+
+- B2B SaaS (AEO for B2B SaaS)
+
+- Consultancies and firms serving NRIs and foreign clients in India, the UAE, the UK, the US and Singapore
+
+## What we do not promise
+
+No honest provider can guarantee a number-one ranking or a mention in ChatGPT. We promise the work, clear measurement and plain reporting. Start with the free AEO readiness checker or read how to get into Google AI Overviews.
+
+## Frequently asked questions
+What do your SEO services include?
+Technical SEO, on-page SEO, topical content clusters, entity and structured data, featured snippet and FAQ optimisation, AI Overview and AI citation work (AEO and GEO), brand mentions, and conversion fixes, with monthly reporting from Search Console and Clarity.
+
+How is SEO different from AEO and GEO?
+SEO gets your pages ranked in the list of results. AEO and GEO get your business named or cited in AI answers such as Google AI Overviews, ChatGPT and Gemini. They build on the same foundation, so we do them together.
+
+How long does SEO take to show results?
+Technical fixes and well-targeted pages can show in Search Console within weeks. On our own site, monthly impressions went from 1,248 to 52,374 in about 90 days; results vary by market and starting point.
+
+How much do SEO services cost?
+It depends on the size of the site and the market. We start with a fixed-scope audit and then quote a monthly plan, so you know the cost before committing.
+
+Do you work with firms outside India?
+Yes. We work remotely with firms in India, the UAE, the UK, the US, Singapore and elsewhere, especially those whose buyers search in English.
+
+Can you guarantee first-page rankings?
+No. Rankings and AI answers depend on many factors outside anyone's control. We commit to the work and to transparent measurement.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+On this page
+
+- Proof
+- What we do
+- How it works
+- Who it is for
+- FAQ
+
+Ask Durgesh
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/how-to-appear-in-google-ai-overviews-ai-mode/
 ------------------------------------------------------------------------
 AEO · AI search · Updated 3 December 2026
@@ -9701,6 +9796,7 @@ Related: AEO services, AEO audit, what is AEO, free AEO readiness checker.
 
 Google-specific: how to get into Google AI Overviews and AI Mode.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+Need the full package, from technical SEO to conversion? SEO services (SEO, AEO and GEO).
 
 ## Frequently asked questions
 What is GEO (generative engine optimization)?
@@ -20188,6 +20284,7 @@ By industry: AEO for law firms.
 New research: AI Visibility Index 2026 — how 96 B2B websites score for AI readiness.
 Google-specific: how to get into Google AI Overviews and AI Mode.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+Need the full package, from technical SEO to conversion? SEO services (SEO, AEO and GEO).
 
 ## Frequently asked questions
 What are AEO services?
@@ -20451,6 +20548,7 @@ Want the same for your business? AEO services · check your AEO readiness.
 
 - Google Search Console (site's own data, Oct 2026)
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+Need the full package, from technical SEO to conversion? SEO services (SEO, AEO and GEO).
 
 ## Frequently asked questions
 How long did the SEO and AEO results take?
