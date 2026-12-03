@@ -78,6 +78,115 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-choose-aeo-geo-agency-india/
+------------------------------------------------------------------------
+AI search buyer guide
+
+# How to choose an AEO or GEO agency in India
+
+Hundreds of firms in India now sell AEO (answer engine optimization) and GEO (generative engine optimization). Most rename their SEO package. Here is how to tell who can actually get your brand named in ChatGPT, Gemini, Perplexity, Grok and Google AI Overviews.
+
+By CA Durgesh Chavda·Last reviewed 3 December 2026·7 min read
+
+Book an AEO call
+hello@durgeshchavda.com
+
+Key takeaways
+- Most AEO and GEO offers are renamed SEO packages; ask for dated results and how AI mentions are tracked.
+- Red flags: guaranteed ChatGPT rankings, keyword-only reports, bulk AI-written content, lock-in before an audit.
+- Published Indian mid-market retainers run about Rs 75,000 to Rs 3.5 lakh a month; measurable AI citation change usually takes 8 to 12 weeks.
+
+## What you are actually buying
+
+AEO and GEO work makes your brand easy for AI assistants to find, understand and cite: answer-first pages for the questions buyers ask, plain facts, structured data, a consistent company identity across the web, mentions on sites AI tools already trust, and monthly tracking of whether you are named. A good agency also fixes what happens after the click (SXO), because AI visitors arrive with a narrow question and decide fast.
+
+## Twelve questions to ask before you sign
+
+- Show me your own results. Can they show Search Console and AI-mention data for their own site or a client, with dates?
+
+- Which AI platforms do you track, and how? Expect ChatGPT, Gemini, Perplexity, Google AI Overviews and AI Mode, Copilot and Grok, with a fixed set of buyer prompts run every month.
+
+- What will you change on my site in the first 30 days? Specific pages, not "strategy".
+
+- Who writes the content, and who checks the facts? AI tools quote accurate, specific pages; generic AI-written copy rarely gets cited.
+
+- How do you build mentions off my site? Publications, comparisons, podcasts, Reddit and YouTube, not paid link farms.
+
+- Do you understand my industry's rules? Finance, health and legal content carries compliance risk.
+
+- How do you handle crawler access? They should check robots.txt for OAI-SearchBot, PerplexityBot, Googlebot and Bingbot.
+
+- What structured data will you add? Organization, Person, Product or Service and FAQ markup that matches the page.
+
+- How do you report? Monthly: AI mentions by platform, Google impressions and clicks, leads and calls by source.
+
+- What happens to traffic once it arrives? Ask about session recordings, calls to action and page speed.
+
+- Is it a fixed scope or open-ended? A paid audit first, then a monthly plan with named deliverables, is a good sign.
+
+- Who will I actually work with? A senior person, or a junior team behind a sales lead?
+
+## Red flags
+
+- "Guaranteed #1 in ChatGPT." No one controls AI answers; any guarantee is a sales line.
+
+- Only keyword rankings in the report. That is SEO with a new name.
+
+- Bulk AI-written blog posts. Volume without facts does not get cited and can hurt trust.
+
+- No access to your Search Console, Bing Webmaster Tools or analytics. They cannot measure what they change.
+
+- Long lock-in contracts before any audit.
+
+## What it typically costs in India
+
+Published Indian agency pricing for mid-market AEO and GEO retainers runs roughly Rs 75,000 to Rs 3,50,000 a month, with global agencies quoting USD 1,500 to 25,000 for comparable scope. Most measurable changes in AI citations take 8 to 12 weeks. A fixed-fee audit first lets you judge quality before committing.
+
+## What the first 90 days should deliver
+
+Period | You should see | 
+
+Weeks 1 to 2 | Audit: what each AI platform says about you today, technical and crawler fixes, the prompt list to track | 
+
+Weeks 3 to 8 | New and rewritten answer-first pages, structured data, first off-site mentions | 
+
+Weeks 9 to 12 | First change in AI mentions and impressions, conversion fixes, a plan for the next quarter | 
+
+## Where we fit
+
+Durgesh Chavda runs AEO, GEO and SXO work for SaaS, D2C, fintech, B2B and foreign companies entering India. The method was proven on this site first: 1,248 to 52,374 monthly Google impressions in 90 days (September to November 2026), with a fixed-fee audit before any retainer. See the case study, AEO and GEO services and the AI visibility audit. Use the questions above with us too.
+
+## Sources
+
+- upGrowth: GEO agency India (pricing and timelines)
+- Goodfirms: Generative engine optimization companies in India
+- OpenAI: Overview of OpenAI crawlers
+- Google Search Central: AI features and your website
+
+## Frequently asked questions
+What is the difference between an AEO agency and a GEO agency?
+Mostly naming. AEO (answer engine optimization) and GEO (generative engine optimization) both aim to get your brand found and cited by AI assistants such as ChatGPT, Gemini and Perplexity. Good agencies do both, plus the SEO foundation.
+
+How much does AEO or GEO cost in India?
+Published Indian agency pricing for mid-market retainers runs roughly Rs 75,000 to Rs 3,50,000 a month. Start with a fixed-fee audit so you can judge quality first.
+
+Can an agency guarantee my brand will appear in ChatGPT?
+No. AI answers are generated by systems no agency controls. A credible agency shows how it measures mentions and what it will change, not a guarantee.
+
+How long does GEO take to show results?
+Pages that live search can reach can be cited within weeks of indexing; most agencies report measurable change in AI citations in 8 to 12 weeks.
+
+Should I hire an Indian or a global AEO agency?
+Judge by evidence, industry knowledge and who does the work. Indian agencies often cost 40% to 60% less for similar scope; if you sell into India, local knowledge of Indian search and AI behaviour also helps.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/sxo-services/
 ------------------------------------------------------------------------
 SXO · search experience optimization
