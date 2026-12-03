@@ -78,6 +78,100 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-nigeria/
+------------------------------------------------------------------------
+NRI tax · Nigeria · Updated 3 December 2026
+
+# Indian tax for NRIs in Nigeria
+
+Lagos, Abuja, Port Harcourt: many Indians in Nigeria still have rent, interest or investments in India. Without a tax treaty, Indian banks deduct tax at full rates. Here is what India taxes and how to stop overpaying.
+
+By CA Durgesh Chavda·Last reviewed 3 December 2026·5 min read
+
+Get your Indian tax sorted from Nigeria
+hello@durgeshchavda.com
+
+Key takeaways
+- India has no tax treaty with Nigeria: full Indian TDS applies.
+- NRO interest: 30% plus surcharge and cess; dividends 20% plus; NRE/FCNR interest exempt.
+- Most NRIs in Nigeria are owed a refund; file an Indian return (FY 2025-26 belated by 31 December 2026).
+- Repatriate up to USD 1 million a year from NRO after tax.
+
+Quick answer: India has no tax treaty (DTAA) with Nigeria, so there is no reduced treaty rate. As an NRI you pay Indian tax only on Indian income, but banks deduct 30% plus surcharge and cess on NRO interest and 20% plus surcharge and cess on dividends. NRE and FCNR interest is tax-free in India while you are an NRI. Most people living in Nigeria are owed a refund, which you get by filing an Indian return. For FY 2025-26, the last date for a belated return is 31 December 2026. Need this for your case? ask Durgesh on WhatsApp.
+
+## What India taxes when you live in Nigeria
+
+Indian income | Tax deducted for an NRI in Nigeria | 
+
+Interest on NRO deposits | 30% plus surcharge and cess (no treaty relief) | 
+
+Interest on NRE and FCNR deposits | Exempt | 
+
+Dividends from Indian shares and funds | 20% plus surcharge and cess | 
+
+Rent from Indian property | TDS at 30% plus surcharge and cess by the tenant | 
+
+Sale of Indian property | TDS on the price unless you get a lower-deduction certificate. See TDS on property sale by NRIs | 
+
+Salary earned in Nigeria | Not taxed in India once you are a non-resident | 
+
+## Example: the refund most people miss
+
+NRI in Lagos with ₹5 lakh NRO interest, no other Indian income | Amount | 
+
+TDS deducted by the bank (30% plus 4% cess) | ₹1,56,000 | 
+
+Actual tax under the new regime (5% on ₹4 to ₹5 lakh, plus cess) | ₹5,200 | 
+
+Refund if you file an Indian return | ₹1,50,800 | 
+
+Because there is no treaty, the only way to recover the excess is the return itself (or a lower-deduction certificate before the tax is cut). See the NRI tax slab ready reckoner for other income levels.
+
+## How Nigeria treats your Indian income
+
+Nigerian tax residents are taxed on worldwide income under the Nigeria Tax Act, 2025, at rates up to 25%. With no treaty, any relief for Indian tax paid depends on Nigerian domestic law, so check with your Nigerian adviser how Indian tax on the same income is treated.
+
+## What to do
+
+- Move savings to NRE where you can. NRE interest is tax-free in India, NRO interest is taxed at full rates.
+
+- File an Indian return every year you have Indian income, to claim back excess TDS.
+
+- Selling property? Apply for a lower-deduction certificate before the sale so tax is cut on the gain, not the full price.
+
+- Sending money to Nigeria: you can repatriate up to USD 1 million per financial year from NRO balances once tax is paid, with the CA certificate your bank asks for.
+
+- Moving back to India? Once you become resident again, Nigerian bank accounts and assets must be reported in Schedule FA. If earlier years were missed, see FAST-DS for NRIs in Africa (window closes 31 December 2026).
+
+## Sources
+
+- Income Tax Department: DTAA list
+- RBI: Master Direction on remittance facilities for NRIs
+
+## Frequently asked questions
+Does India have a tax treaty with Nigeria?
+No. India and Nigeria have no comprehensive double tax avoidance agreement in force; India's High Commission described it as under negotiation in March 2025. NRIs in Nigeria pay India's domestic rates.
+
+How much TDS is deducted on NRO interest for an NRI in Nigeria?
+30% plus surcharge and cess, because there is no treaty rate. If your total Indian income is low, most of it comes back as a refund when you file an Indian return.
+
+Is NRE interest taxable for an Indian living in Nigeria?
+No. Interest on NRE and FCNR deposits is exempt in India while you are a non-resident.
+
+Is my salary in Nigeria taxed in India?
+Not once you are a non-resident. In the year you move, check your days in India: 182 days or more in the financial year can make you resident for that year.
+
+Can I send money from my NRO account to Nigeria?
+Yes, up to USD 1 million per financial year after tax, with the CA certificate and bank forms your bank requires.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/india-subsidiary-setup-for-australian-companies/
 ------------------------------------------------------------------------
 India entry · Australia · Updated 3 December 2026
@@ -1206,6 +1300,7 @@ Netherlands | Indian tax guide | FAST-DS | – | Sending money | – |
 Switzerland | Indian tax guide | FAST-DS | – | Sending money | – | 
 Rest of Europe | Indian tax guide | FAST-DS | – | Sending money | – | 
 Russia | Indian tax guide | FAST-DS | – | – | – | 
+Nigeria | Indian tax guide | FAST-DS | – | – | – | 
 Africa | Indian tax guide | FAST-DS | – | – | – | 
 
 Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
@@ -2408,6 +2503,7 @@ Have a question about your own case? Get clear answers and next steps from Durge
 - High Commission of India, Abuja: commercial brief (March 2025)
 - PwC Worldwide Tax Summaries: South Africa, income determination (foreign employment exemption)
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+Living in Nigeria? Indian tax for NRIs in Nigeria, with a refund example.
 
 ## Frequently asked questions
 Does India have a tax treaty with Nigeria?
