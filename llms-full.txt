@@ -78,6 +78,119 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/india-subsidiary-setup-for-australian-companies/
+------------------------------------------------------------------------
+India entry · Australia · Updated 3 December 2026
+
+# Setting up an Indian subsidiary from Australia
+
+Australian companies are building teams, sourcing and sales in India under the India-Australia trade agreement. Here is how the subsidiary is set up, how long it takes, and what the Australian parent has to do from Sydney, Melbourne or Perth.
+
+By CA Durgesh Chavda·Last reviewed 3 December 2026·6 min read
+
+Set up your Indian subsidiary
+hello@durgeshchavda.com
+
+Key takeaways
+- Use an Indian private limited company: two shareholders, two directors, one resident in India.
+- Apostille the parent's documents in Australia; incorporate through SPICe+; file FC-GPR within 30 days of allotment.
+- Allow 6 to 10 weeks end to end; no minimum capital.
+- Treaty caps Indian tax on dividends to Australia at 15%; plan transfer pricing and two different year ends.
+
+Quick answer: most Australian companies use an Indian private limited company (wholly owned subsidiary). You need two shareholders (the Australian parent plus a nominee or affiliate), two directors, one resident in India (182 days in the financial year), the parent's documents apostilled in Australia, incorporation through SPICe+, a bank account, the capital wired in, and Form FC-GPR within 30 days of issuing shares. Allow 6 to 10 weeks end to end. We can handle the whole process and act as your team on the ground in India. See India entry services.
+
+## Subsidiary, LLP, branch or liaison office?
+
+Option | Good for | Watch out for | 
+
+Private limited company (subsidiary) | Hiring a team, selling in India, sourcing, a captive or tech centre | Full annual compliance and audit | 
+
+LLP | Small service businesses | FDI only in sectors fully open under the automatic route; less familiar to Indian banks and customers | 
+
+Branch office | Projects or activities the parent itself carries out | Needs approval through an Indian bank (AD Category-I) under RBI rules; the Australian company is taxed in India at the foreign company rate | 
+
+Liaison office | Market research and representation only | Cannot earn income in India | 
+
+Not sure which fits? Try the free India entry structure chooser.
+
+## Step by step for an Australian parent
+
+- FDI check. Confirm your activity is under the automatic route. Most services, IT, trading and manufacturing are. If any owner up the chain is from a country sharing a land border with India, government approval may be needed: see Press Note 2 (2026) on land-border investors.
+
+- People. Pick two directors, one of whom has been in India for at least 182 days in the financial year. If you have no one in India yet, a professional resident director can fill the role until you hire.
+
+- Documents in Australia. The parent's certificate of registration (ASIC), constitution, board resolution, and directors' passports and address proofs, notarised and apostilled by DFAT (Australia is a Hague Apostille country, so no Indian consulate step is needed).
+
+- Digital signatures and name. Digital signature certificates for directors and the name reserved in SPICe+.
+
+- Incorporation. SPICe+ filing with the memorandum and articles. PAN and TAN come with the certificate; GST can be applied for in the same filing.
+
+- Bank account and capital. Open the account, wire the share capital from Australia through banking channels, and allot shares within 60 days.
+
+- Report to RBI. File FC-GPR on the RBI FIRMS portal within 30 days of allotment.
+
+- Start business. File INC-20A within 180 days of incorporation, and set up payroll, PF and accounting.
+
+## Tax points for Australian groups
+
+- Indian corporate tax: a new subsidiary usually opts for the 22% regime, about 25.17% with surcharge and cess.
+
+- Dividends to Australia: the India-Australia tax treaty caps Indian tax on dividends at 15%, if the parent gives a tax residency certificate and Form 41 (formerly Form 10F).
+
+- Transfer pricing: service fees, cost recharges and intercompany loans between the parent and the Indian subsidiary must be at arm's length and documented. See management fees from an Indian subsidiary.
+
+- Exporting services to the parent: fees paid by the Australian parent for support, sales or tech services can qualify as a GST-free export of services when the conditions are met.
+
+- Trade: the India-Australia Economic Cooperation and Trade Agreement (ECTA), in force since 29 December 2022, cut tariffs on many goods both ways, which helps sourcing subsidiaries.
+
+## Every year after setup
+
+Compliance | When | 
+
+Statutory audit, AGM and ROC filings (AOC-4, MGT-7) | After the 31 March year end; AOC-4 within 30 days and MGT-7 within 60 days of the AGM | 
+
+Income-tax return and transfer pricing report (Form 3CEB) | Each year | 
+
+Foreign Liabilities and Assets (FLA) return to RBI | By 15 July each year | 
+
+GST returns, TDS returns, payroll filings | Monthly or quarterly | 
+
+More detail: Indian subsidiary compliance for foreign companies. Note that India's year ends on 31 March and Australia's on 30 June, so plan group reporting for two different year ends.
+
+## Already working with an Indian partner?
+
+If you are buying from, investing in or teaming up with an Indian company instead of setting up your own, check it first: due diligence in India for Australian and NZ companies.
+
+## Sources
+
+- Income Tax Department: withholding tax rates under DTAAs
+- DFAT: Australia-India ECTA
+- RBI FIRMS portal (FC-GPR)
+
+## Frequently asked questions
+How long does it take an Australian company to set up a subsidiary in India?
+Usually 6 to 10 weeks: 1 to 3 weeks to get documents notarised and apostilled in Australia, 1 to 3 weeks for incorporation through SPICe+, then the bank account, capital and FC-GPR filing.
+
+Does an Australian company need an Indian director?
+The subsidiary needs at least two directors, and one must have been in India for at least 182 days in the financial year. The other directors can be in Australia. A professional resident director can fill the role until you hire locally.
+
+Do Australian documents need an apostille for India?
+Yes. Australia and India are both Hague Apostille countries, so the parent's documents are notarised and apostilled in Australia, with no Indian consulate step.
+
+What tax does India charge on dividends paid to an Australian parent?
+The India-Australia tax treaty caps it at 15%, if the parent provides a tax residency certificate and Form 41. Without them, India's higher domestic rate applies.
+
+Is there a minimum capital to set up a subsidiary in India?
+No minimum capital is required for a private limited company, but the capital should cover the first months of running costs.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/rbi-diligence-report-format/
 ------------------------------------------------------------------------
 Bank lending · Due diligence · Updated 3 December 2026
@@ -10721,6 +10834,7 @@ Choosing an address: place of business in India for a foreign company.
 - Ministry of Corporate Affairs: SPICe+ incorporation
 - RBI: Master Direction, Foreign Investment in India (FC-GPR, FLA)
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
+Australian company? How to set up an Indian subsidiary from Australia.
 
 ## Frequently asked questions
 How long does it take to set up a subsidiary in India?
