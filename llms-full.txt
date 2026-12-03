@@ -15591,7 +15591,7 @@ NRI tax · 2026-27
 
 NRIs pay Indian tax only on income earned or received in India, at the same slab rates as residents, with two big differences: no ₹12 lakh rebate, and TDS that is usually far higher than the tax actually due.
 
-By CA Durgesh Chavda·Last reviewed 12 November 2026·4 min read
+By CA Durgesh Chavda·Last reviewed 3 December 2026·4 min read
 
 Claim your NRI refund
 hello@durgeshchavda.com
@@ -15635,6 +15635,24 @@ Above ₹24 lakh | 30% |
 Plus 4% health and education cess, and surcharge on high incomes (10% above ₹50 lakh, 15% above ₹1 crore, 25% above ₹2 crore under the new regime). The ₹75,000 standard deduction applies if you have Indian salary or pension.
 
 NRI with income in India? Find out in 15 minutes what you owe and what you can claim back.Book a 20-min call
+
+## AY 2026-27 or AY 2027-28: which slab applies?
+Year | Income earned | Slabs | Return deadline | 
+AY 2026-27 | 1 April 2025 to 31 March 2026 (FY 2025-26) | Same new-regime slabs as above | Belated return by 31 December 2026 | 
+Tax year 2026-27 (AY 2027-28) | 1 April 2026 to 31 March 2027 | Same new-regime slabs as above | 31 July 2027 for most NRIs | 
+
+If TDS was cut on your FY 2025-26 income and you have not filed yet, 31 December 2026 is the last date to claim that refund with a belated return. See belated and revised return dates.
+
+## Ready reckoner: tax for an NRI by income (new regime)
+Example: all income is interest on an NRO fixed deposit, with no other Indian income. Figures include 4% cess.
+Indian income | Tax due | TDS the bank cuts (31.2%) | Refund if you file | 
+₹4 lakh | Nil | ₹1,24,800 | ₹1,24,800 | 
+₹8 lakh | ₹20,800 | ₹2,49,600 | ₹2,28,800 | 
+₹15 lakh | ₹1,09,200 | ₹4,68,000 | ₹3,58,800 | 
+₹20 lakh | ₹2,08,000 | ₹6,24,000 | ₹4,16,000 | 
+₹30 lakh | ₹4,99,200 | ₹9,36,000 | ₹4,36,800 | 
+
+A resident with ₹8 lakh pays nil because of the rebate; an NRI pays ₹20,800. Rent, salary and capital gains are worked out differently, so ask us to check your own numbers.
 
 ## No ₹12 lakh rebate for NRIs
 
@@ -15681,6 +15699,15 @@ Living in Russia or Africa? NRIs in Russia · NRIs in Africa (South Africa, Keny
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+How much tax does an NRI pay on ₹8 lakh income in India?
+Under the new regime, ₹20,800 including cess: nil on the first ₹4 lakh and 5% on ₹4 to ₹8 lakh. NRIs do not get the rebate that makes ₹8 lakh tax-free for residents. If the bank cut 31.2% TDS on NRO interest, most of it comes back as a refund when you file.
+
+Are NRI tax slabs for AY 2026-27 different from AY 2027-28?
+No. The same new-regime slabs apply to income of FY 2025-26 (AY 2026-27) and tax year 2026-27 (AY 2027-28). For AY 2026-27, the belated return deadline is 31 December 2026.
+
+Does an NRI with no other income need to pay tax?
+Only if Indian taxable income is above ₹4 lakh under the new regime (₹2.5 lakh under the old regime). Below that, tax is nil, and any TDS deducted can be claimed back by filing a return.
+
 Do NRIs get the ₹12 lakh rebate in FY 2026-27 (AY 2027-28)?
 No. The section 87A rebate of up to ₹60,000, which makes income up to ₹12 lakh tax-free under the new regime, is only for resident individuals. NRIs pay tax once taxable income crosses ₹4 lakh; on ₹12 lakh an NRI pays about ₹62,400 including cess.
 
