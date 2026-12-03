@@ -18057,7 +18057,7 @@ Supplier checks · Sell-side due diligence
 
 “Vendor due diligence” means two different things. A foreign company buying goods or services uses it for the checks on an Indian vendor or supplier before it pays. In a sale or fundraise, it means the seller’s own review before the buyer’s team arrives. This page covers both.
 
-By CA Durgesh Chavda·Last reviewed 21 November 2026·7 min read
+By CA Durgesh Chavda·Last reviewed 3 December 2026·7 min read
 
 Prepare for your deal
 hello@durgeshchavda.com
@@ -18068,6 +18068,8 @@ Key takeaways
 - Prepare a clean data room and a short vendor due diligence report.
 
 Quick answer: if you are buying from an Indian vendor, due diligence means confirming that the company is real, registered, filing its returns and able to deliver, before you pay an advance or share your designs. If you are selling an Indian company or raising money, vendor due diligence is your own review of the financials, tax, FEMA filings and records before the buyer’s team arrives. Need this for your case? ask Durgesh on WhatsApp.
+
+Free template: our India supplier due diligence questionnaire (Word) covers company details, ownership and beneficial owners, financials, GST and ROC compliance, litigation, anti-bribery, labour and subcontractors, and data security. Send it to the vendor, then check the answers against MCA, GST and DGFT records and a site visit. Want the checks done for you? We verify Indian suppliers on the ground.
 
 ## Checking an Indian vendor or supplier
 
@@ -18150,6 +18152,9 @@ Buying for Europe? CSDDD, LkSG and the EU forced labour ban for Indian suppliers
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
+Is there a vendor due diligence questionnaire for Indian suppliers?
+Yes. This page has a free Word questionnaire covering company details, beneficial owners, financials, GST and ROC compliance, litigation, anti-bribery, labour and subcontractors. Treat the answers as claims and verify them against MCA, GST portal and DGFT records, plus a site visit.
+
 What is vendor due diligence on an Indian supplier?
 It is the set of checks a buyer runs before paying or contracting: that the company exists and is active, files its accounts and GST returns, is the size it claims, has bank details in its own legal name, and can deliver. Most of it can be confirmed from Indian government records.
 
