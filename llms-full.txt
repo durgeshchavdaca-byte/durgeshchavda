@@ -78,6 +78,176 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/sxo-services/
+------------------------------------------------------------------------
+SXO · search experience optimization
+
+# SXO services: turn search and AI visits into calls
+
+Getting named by ChatGPT or ranked on Google is half the job. Visitors from AI answers arrive with a specific question; if the page does not answer it fast and show a clear next step, they leave. SXO fixes that.
+
+Book an SXO call
+hello@durgeshchavda.com
+
+## What SXO is
+
+Search experience optimization (SXO) joins search and conversion: the right page for the question, an answer in the first lines, fast loading on a phone, trust signals, and a clear next step such as a call, WhatsApp message or demo. AEO and GEO bring the visitor; SXO decides whether they become a lead.
+
+## Where visits usually leak
+
+- The answer is buried under a long intro, so visitors from AI answers bounce.
+
+- Dead clicks: people tap things that are not links, a sign the page does not work the way they expect.
+
+- Long visits with no action: interested readers who never see a clear call to action.
+
+- Slow mobile pages from heavy images, fonts and scripts.
+
+- No trust signals: no named expert, no proof, no reviewed date.
+
+## What we do
+
+Step | What it involves | 
+
+Behaviour review | Session recordings, heatmaps, scroll depth, dead and rage clicks (Microsoft Clarity or your tool) | 
+
+Landing-page match | Check which queries and AI prompts send visitors to each page, and whether the page answers them first | 
+
+Speed and mobile | Core Web Vitals, image weight, render-blocking fonts and scripts | 
+
+Calls to action | Clear, repeated next steps (call, WhatsApp, demo, form) and tracking of each one | 
+
+Trust | Named author, credentials, proof, sources and reviewed dates on every page | 
+
+Test and report | Monthly report on leads and calls by source, including visits from ChatGPT, Perplexity and Gemini | 
+
+## How we use it on this site
+
+We review Microsoft Clarity on durgeshchavda.com every week and act on what it shows: dead clicks, pages with long visits and no clicks, and slow pages. Recent fixes include answer-first summaries at the top of key pages, clearer call buttons and non-blocking fonts. The same site grew from 1,248 to 52,374 monthly Google impressions in 90 days: case study.
+
+Part of our AEO and GEO services; the foundation is technical SEO.
+
+## Frequently asked questions
+What is SXO?
+Search experience optimization: making sure people who arrive from Google or an AI answer find their answer quickly and take the next step, such as a call, demo or enquiry.
+
+How is SXO different from SEO and CRO?
+SEO gets the visit, CRO improves conversion in general; SXO connects the two, matching each page to the question that brought the visitor and removing what stops them acting.
+
+Does traffic from ChatGPT and Perplexity behave differently?
+Usually yes. These visitors have already read a summary, so they arrive with a narrower question and decide faster. Pages need the specific answer and a clear next step near the top.
+
+What tools do you use?
+Microsoft Clarity or your existing analytics for recordings and heatmaps, Search Console and Bing Webmaster Tools for queries, and page-speed tools for Core Web Vitals.
+
+How quickly can SXO improve leads?
+Many fixes, such as clearer calls to action and answer-first summaries, can be shipped in the first few weeks; we then measure the change in enquiries month by month.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+On this page
+
+- What SXO is
+- Where visits leak
+- What we do
+- How we use it here
+- FAQ
+
+Ask Durgesh
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/get-your-brand-mentioned-in-chatgpt-gemini-perplexity-grok/
+------------------------------------------------------------------------
+AI search guide
+
+# How to get your brand named in ChatGPT, Gemini, Perplexity and Grok
+
+Buyers now ask an AI assistant for a shortlist before they search. Each platform picks sources differently, but the brands that get named share the same basics: crawlable, answer-first pages, consistent facts and mentions on sites the AI already trusts.
+
+By CA Durgesh Chavda·Last reviewed 3 December 2026·7 min read
+
+Book an AEO call
+hello@durgeshchavda.com
+
+Key takeaways
+- Each AI platform uses a different source: ChatGPT (its own search plus training data), Gemini and AI Overviews (Google's index), Perplexity (live web), Grok (live web plus X), Copilot (Bing).
+- The basics are shared: crawler access, answer-first pages, plain facts, a clear entity and mentions on sites the AI already cites.
+- Measure with a fixed set of buyer prompts every month; nobody can guarantee a mention.
+
+## How each platform picks sources
+Platform | Where its answers come from | What moves it | 
+
+ChatGPT | Training data plus live web search when it browses | Allowing OAI-SearchBot, clear answer-first pages, mentions on sites it already cites | 
+
+Google Gemini, AI Overviews, AI Mode | Google's search index | Indexed, snippet-eligible pages; strong Google signals; structured data that matches the page | 
+
+Perplexity | Real-time web search with visible citations | Allowing PerplexityBot; being on, or better than, the pages it already cites for your questions | 
+
+Grok | Real-time web plus posts on X | Fresh content, activity on X, and mentions on community sites such as Reddit and YouTube | 
+
+Microsoft Copilot | Bing's index | Bing indexing (Bing Webmaster Tools, IndexNow) and clear, factual pages | 
+
+## Eight steps that work across all of them
+
+- Let the AI crawlers in. Check robots.txt allows OAI-SearchBot (ChatGPT search), PerplexityBot, Googlebot and Bingbot. Blocking Google-Extended affects Gemini training use, not Google Search.
+
+- Answer first. Put a direct two-to-three-sentence answer under each question heading, then the detail, evidence and an example.
+
+- One page per buyer question. "Best X for Y", "X vs Y", "X price", "X for [industry]" pages are what AI tools quote.
+
+- State facts plainly. What you sell, for whom, where, price range, credentials and dates. Vague marketing copy rarely gets cited.
+
+- Make your entity clear. Same name, description and details on your site, LinkedIn, Google Business Profile, directories and Wikidata where you qualify, plus Organization and Person schema.
+
+- Earn mentions on sites AI already cites. Industry publications, comparison articles, Reddit and YouTube discussions, podcasts. Trackers show brand-owned sites are a small share of what Grok and Perplexity cite.
+
+- Keep it fresh. Date your pages and update them; Grok and Perplexity favour recent content.
+
+- Measure monthly. Run the same 15 to 25 buyer prompts through each platform every month and log whether you are named, cited or missing.
+
+## ChatGPT ads vs being named in the answer
+
+ChatGPT now shows ads to some users, and OpenAI says ads do not change its answers. Ads buy a placement next to the answer; AEO and GEO work is about being named inside it. Most brands will want both, but only the second keeps working when the budget stops.
+
+## For Indian and cross-border brands
+
+Google shows AI Overviews and AI Mode in India, including in Hindi, and Indian buyers use ChatGPT, Gemini and Perplexity to shortlist suppliers. Foreign companies entering India should publish India-specific facts so AI tools describe them correctly: see search for foreign companies entering India.
+
+Want it done for you? AEO and GEO services · SXO services · AI visibility audit.
+
+## Sources
+
+- OpenAI: Overview of OpenAI crawlers (OAI-SearchBot)
+- Google Search Central: AI features and your website
+- Perplexity: Perplexity crawlers
+- xAI: Web search tool documentation
+- Ahrefs: The 50 most-cited websites in Grok (June 2026)
+- DesignRush: ChatGPT turns 4, ads and GEO
+
+## Frequently asked questions
+How do I get my brand mentioned by ChatGPT?
+Allow OAI-SearchBot in robots.txt, publish clear answer-first pages for the questions buyers ask, keep your company facts consistent across the web, and earn mentions on publications and comparison pages ChatGPT already cites. No one can guarantee a mention.
+
+Is getting into Gemini the same as Google SEO?
+Largely. Gemini, AI Overviews and AI Mode draw on Google's index, so pages must be indexed and eligible for snippets. Answer-first structure and matching structured data help them get quoted.
+
+How does Grok choose which sources to cite?
+Grok searches the web and X in real time. xAI has not published its ranking rules, but trackers show it cites X posts, Reddit and YouTube heavily and favours recent content, so fresh posts and community mentions matter.
+
+How long does it take to appear in AI answers?
+Pages that live search can reach (Perplexity, ChatGPT search, Copilot, AI Overviews) can be cited within weeks of being indexed; changing what models say from training data takes longer and depends on wider mentions.
+
+Can I pay to be recommended by ChatGPT?
+You can buy ChatGPT ads where available, which appear alongside answers. OpenAI says ads do not influence the answer itself, so being named in the answer still depends on your content and reputation.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/seo-for-foreign-companies-india/
 ------------------------------------------------------------------------
 SEO · AEO · GEO for India market entry
@@ -668,15 +838,16 @@ Full profile · LinkedIn · WhatsApp
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/seo-services/
 ------------------------------------------------------------------------
-SEO · AEO · GEO
+AEO · GEO · SXO · SEO
 
-# SEO services that get you found on Google and named by AI
+# AI search first: AEO, GEO and SXO, with SEO underneath
 
 Most professional firms have a website that looks fine and brings almost nothing. We fix the part buyers never see: how Google and AI assistants understand, trust and recommend you, and what happens after someone lands on your page.
 
 Book an SEO call
 hello@durgeshchavda.com
 
+Where buyers look now: they ask ChatGPT, Gemini, Perplexity, Grok and Google AI Overviews before they click a link. We start there (AEO and GEO), make every visit count (SXO), and keep classic SEO as the foundation that feeds all of it.
 Proof, from our own site: monthly Google impressions went from 1,248 in September 2026 to 52,374 in November, with 89,600 impressions and 1,210 clicks over three months, from 191 countries, and visitors now also arriving from Gemini and Bing. See the case study.
 
 ## Why this works now
@@ -20806,9 +20977,9 @@ Full profile · LinkedIn · WhatsApp
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/aeo-services/
 ------------------------------------------------------------------------
-AEO · AI search visibility
+AEO · GEO · SXO: AI search first
 
-# AEO services — be the answer when buyers ask AI
+# AEO and GEO services: get your brand named by ChatGPT, Gemini, Perplexity and Grok
 
 Your next client may never see a list of links. They’ll ask ChatGPT, Gemini or Perplexity “who can help me with…” and act on the answer. We make sure that answer can include you — with the same method we used on this website.
 
@@ -20842,6 +21013,22 @@ Have a question about your own case? Get clear answers and next steps from Durge
 - Answers name only a few firms. A results page shows ten links; an AI answer often names two or three providers. Being one of them is worth more than a page-two ranking.
 
 - Accuracy is the moat. In finance, tax, legal and regulated sectors, assistants favour sources that are specific, current and consistent. That’s where a CA-led approach — fact-checked, sourced, dated — wins.
+
+## Every AI platform your buyers use
+Buyers now ask an AI assistant for a shortlist before they visit a single website. Each platform picks sources differently, so we work on all of them:
+Platform | Where its answers come from | What moves it | 
+
+ChatGPT | Training data plus live web search when it browses | Allowing OAI-SearchBot, clear answer-first pages, mentions on sites it already cites | 
+
+Google Gemini, AI Overviews, AI Mode | Google's search index | Indexed, snippet-eligible pages; strong Google signals; structured data that matches the page | 
+
+Perplexity | Real-time web search with visible citations | Allowing PerplexityBot; being on, or better than, the pages it already cites for your questions | 
+
+Grok | Real-time web plus posts on X | Fresh content, activity on X, and mentions on community sites such as Reddit and YouTube | 
+
+Microsoft Copilot | Bing's index | Bing indexing (Bing Webmaster Tools, IndexNow) and clear, factual pages | 
+
+The full method, platform by platform: how to get your brand named in ChatGPT, Gemini, Perplexity and Grok. Turning that traffic into calls: SXO services.
 
 ## What we do
 
@@ -20938,6 +21125,7 @@ On this page
 
 - What AEO is
 - Why it matters for B2B
+- AI platforms covered
 - What we do
 - How engagements work
 - Who it’s for
