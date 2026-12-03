@@ -78,6 +78,90 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/seo-for-d2c-ecommerce/
+------------------------------------------------------------------------
+SEO · AEO · SXO for D2C
+
+# SEO for D2C and ecommerce: own your category search
+
+Paid ads get more expensive every quarter. Organic search and AI shopping answers are where repeat, low-cost demand comes from, if your category and product pages answer what buyers actually ask.
+
+Book an SEO call
+hello@durgeshchavda.com
+
+The method, proven on our own site: monthly Google impressions went from 1,248 to 52,374 in 90 days (September to November 2026) using the same answer-first, cluster and technical approach. See the case study.
+
+## Why most D2C sites stall in search
+
+- Thin category pages with a product grid and no text, so Google has nothing to rank for "best ... for ..." searches.
+
+- Duplicate product descriptions copied from the manufacturer or across variants.
+
+- Slow mobile pages from heavy images and apps, which also hurts conversion.
+
+- No answers to buying questions (size, use, comparison, care, delivery), which is exactly what AI shopping answers quote.
+
+## What we do
+
+Area | For a D2C brand | 
+
+Technical SEO | Crawl and index control for filters and variants, canonical URLs, sitemaps, Core Web Vitals, image weight | 
+
+Category and product pages | Category copy that answers buying questions, unique product descriptions, FAQs, comparison tables | 
+
+Structured data | Product, Offer, Review and FAQ markup that matches what is on the page | 
+
+Content clusters | Guides and "best for" pages that capture research searches and link into categories | 
+
+AI shopping visibility (AEO, GEO) | Making your products easy for ChatGPT, Gemini, Perplexity and Google AI Overviews to describe and recommend | 
+
+SXO and CRO | Session recordings and heatmaps to fix where shoppers hesitate: delivery info, size guides, trust signals, checkout friction | 
+
+Reviews and brand mentions | Genuine reviews and press or creator mentions that both Google and AI tools trust | 
+
+## How AI shopping answers pick products
+
+When someone asks an AI assistant for the best product for a need, it leans on pages that state clear facts (materials, sizes, use cases, price range), on consistent product data across the web and on credible reviews and comparisons. Vague marketing copy rarely gets quoted. Nobody can guarantee a mention; we make your pages the easiest to quote and measure the result.
+
+## A 90-day plan
+
+- Weeks 1 to 2: audit, Search Console and Merchant data review, technical fixes, top categories chosen.
+
+- Weeks 3 to 8: rewrite top category and product pages, add structured data and FAQs, publish the first buying guides.
+
+- Weeks 9 to 12: fix conversion leaks found in recordings, expand to the next categories, monthly reporting.
+
+Full scope: SEO, AEO and GEO services and the AI visibility audit.
+
+## Frequently asked questions
+Does SEO still work for D2C brands with so much paid advertising?
+Yes. Organic search and AI answers bring repeat demand without paying per click; the brands that win have category and product pages that answer buying questions clearly.
+
+How do I get my products recommended by ChatGPT or Google AI Overviews?
+Publish clear product facts (materials, sizes, uses, price range), keep product data consistent everywhere, add matching structured data, and earn genuine reviews and comparisons. No one can guarantee a mention, but this makes your pages the easiest to quote.
+
+Which ecommerce platforms do you work with?
+Shopify, WooCommerce, Magento and custom builds. Most of the work is in content, structure and data, which applies to any platform.
+
+How long until SEO shows results for an online store?
+Technical fixes and improved category pages can show in Search Console within weeks; meaningful revenue impact usually takes three to six months.
+
+How much does ecommerce SEO cost?
+We start with a fixed-scope audit and then quote a monthly plan based on the number of categories and products, so you know the cost first.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+On this page
+
+- Why D2C sites stall
+- What we do
+- AI shopping answers
+- 90-day plan
+- FAQ
+
+Ask Durgesh
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/seo-for-ca-firms/
 ------------------------------------------------------------------------
 SEO · AEO for CA firms
@@ -538,25 +622,27 @@ Search analytics | Google Search Console, Bing Webmaster Tools and Clarity repor
 
 ## Who it is for
 
-- CA, tax and advisory firms (AEO for accounting firms)
-
-- Law firms (AEO for law firms)
-
-- Fintech and wealth businesses (AEO for fintech)
-
-- B2B SaaS (AEO for B2B SaaS)
-
-- Consultancies and firms serving NRIs and foreign clients in India, the UAE, the UK, the US and Singapore
+- B2B SaaS and tech companies (AEO for B2B SaaS)
+- D2C and ecommerce brands (SEO for D2C and ecommerce)
+- Fintech, lending and wealth businesses (AEO for fintech)
+- Startups preparing to raise or launch in new markets
+- Healthcare, clinics and wellness brands
+- Real estate developers and property platforms
+- Edtech and education providers
+- Manufacturers and exporters selling to buyers abroad
+- Foreign companies entering India, and Indian companies selling to the UAE, UK, US and Singapore
+- Law and professional-services firms (AEO for law firms, accounting firms)
 
 ## What we do not promise
 
 No honest provider can guarantee a number-one ranking or a mention in ChatGPT. We promise the work, clear measurement and plain reporting. Start with the free AEO readiness checker or read how to get into Google AI Overviews.
 
-Run a CA or tax firm? SEO for CA firms, with the 90-day plan.
-
 ## Frequently asked questions
 What do your SEO services include?
 Technical SEO, on-page SEO, topical content clusters, entity and structured data, featured snippet and FAQ optimisation, AI Overview and AI citation work (AEO and GEO), brand mentions, and conversion fixes, with monthly reporting from Search Console and Clarity.
+
+Which businesses do you work with?
+Mostly B2B SaaS, D2C and ecommerce brands, fintech, startups, healthcare, real estate, edtech, exporters and foreign companies entering India, plus law and professional-services firms.
 
 How is SEO different from AEO and GEO?
 SEO gets your pages ranked in the list of results. AEO and GEO get your business named or cited in AI answers such as Google AI Overviews, ChatGPT and Gemini. They build on the same foundation, so we do them together.
