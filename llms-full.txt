@@ -78,6 +78,99 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/seo-for-foreign-companies-india/
+------------------------------------------------------------------------
+SEO · AEO · GEO for India market entry
+
+# SEO for foreign companies entering India: be found before your first sale
+
+Indian buyers, distributors and partners check you on Google and, more and more, in AI answers before they reply to an email. If your global site has nothing written for India, a local competitor answers their questions instead.
+
+Book an SEO call
+hello@durgeshchavda.com
+
+Search and set-up under one roof: we also handle the India entity, tax and FEMA side of market entry, so your pages say the right things about GST, pricing, invoicing and data. Our own site went from 1,248 to 52,374 monthly Google impressions in 90 days (September to November 2026): case study.
+
+## Why global sites miss Indian search
+
+- No India pages. Indian buyers search with India words: "price in India", "distributor in India", "GST invoice", city names. A global page rarely answers these.
+
+- Wrong signals. Prices in USD or EUR only, no Indian contact point, no mention of delivery, warranty or support in India.
+
+- Hindi and Hinglish ignored. Many consumer searches in India are in Hindi or mixed Hindi and English, and Google serves results and AI Overviews in Hindi.
+
+- Local competitors own the answers. Indian firms publish comparison and "best for" pages that both Google and AI assistants quote.
+
+## What we do
+
+Area | For a company entering India | 
+
+India keyword and demand research | What Indian buyers, distributors and partners actually search for, by city and language, before you commit budget | 
+
+India site structure | An /in/ section or .in site, hreflang for en-IN (and hi-IN where useful), INR pricing, Indian contact and support details | 
+
+India pages and content | Product, use-case and comparison pages written for Indian buyers, plus pages for distributors and partners | 
+
+Local trust signals | Google Business Profile once you have an Indian address, Indian reviews, press and directory mentions, consistent company details | 
+
+AI search visibility (AEO, GEO) | Making your company easy for Google AI Overviews, ChatGPT, Gemini and Perplexity to describe correctly to Indian users | 
+
+Compliance-aware tracking | Analytics and lead forms set up with notice and consent in mind under India's DPDP Act | 
+
+## India site setup: the choices that matter
+
+- Subfolder or .in domain: a subfolder (example.com/in/) inherits your main site's authority and is usually faster to rank; a .in domain makes sense if India is run as a separate business.
+
+- hreflang: mark India pages as en-IN so Google shows them to Indian users instead of your US or UK pages.
+
+- Pricing and invoicing: show INR prices and say whether GST is included; Indian business buyers look for GST invoices. If you sell before setting up an entity, check the GST and permanent establishment position first.
+
+- Speed on mobile: most Indian users browse on mid-range phones and mobile data, so page weight matters more than on many Western sites.
+
+## AI answers in India
+
+Google shows AI Overviews and AI Mode to users in India, including in Hindi, and Indian professionals use ChatGPT, Gemini and Perplexity to shortlist suppliers. These tools lean on clear facts (what you sell in India, where, at what price range, with what support) and on Indian sources that mention you. Nobody can guarantee a mention; we make your pages the easiest to quote and track how often you appear.
+
+## A 90-day plan
+
+- Weeks 1 to 2: India demand research, competitor review, site structure decision, technical fixes.
+
+- Weeks 3 to 8: India pages live (products, use cases, distributors and partners, FAQs), structured data, first Indian mentions.
+
+- Weeks 9 to 12: Hindi pages where demand supports it, conversion fixes from session recordings, monthly reporting on India impressions, leads and AI mentions.
+
+Full scope: SEO, AEO and GEO services and the AI visibility audit. Planning the business side too? See how to bring a foreign brand to India.
+
+## Frequently asked questions
+Should a foreign company use a .in domain or a subfolder for India?
+Usually a subfolder such as example.com/in/ with en-IN hreflang, because it inherits your main site's authority. A separate .in domain suits companies running India as a separate business with its own team and pricing.
+
+Do we need Hindi pages to rank in India?
+Not always. B2B and professional searches are mostly in English; consumer, local and mass-market searches often use Hindi or Hinglish. We check demand first and add Hindi pages only where it pays.
+
+Can we get a Google Business Profile in India without an Indian office?
+A Google Business Profile needs a real address or service area where you serve customers. Most foreign companies add one once they have an Indian office, subsidiary or partner location.
+
+How do we appear in Google AI Overviews and ChatGPT answers for Indian buyers?
+Publish clear India-specific facts (what you sell, where, price range, support), use structured data, and earn mentions from Indian publications and directories. No one can guarantee a mention, but this makes your pages the easiest to quote.
+
+Can you also help with setting up the Indian company?
+Yes. Durgesh Chavda's team handles subsidiary or branch setup, GST, FEMA reporting and ongoing compliance, so the website and the legal set-up say the same thing.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+On this page
+
+- Why global sites miss India
+- What we do
+- India site setup
+- AI answers in India
+- 90-day plan
+- FAQ
+
+Ask Durgesh
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/seo-for-d2c-ecommerce/
 ------------------------------------------------------------------------
 SEO · AEO · SXO for D2C
@@ -630,7 +723,7 @@ Search analytics | Google Search Console, Bing Webmaster Tools and Clarity repor
 - Real estate developers and property platforms
 - Edtech and education providers
 - Manufacturers and exporters selling to buyers abroad
-- Foreign companies entering India, and Indian companies selling to the UAE, UK, US and Singapore
+- Foreign companies entering India (SEO for foreign companies in India), and Indian companies selling to the UAE, UK, US and Singapore
 - Law and professional-services firms (AEO for law firms, accounting firms)
 
 ## What we do not promise
