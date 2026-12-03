@@ -78,6 +78,95 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/ai-shortlist-whatsapp-marketing-tools-india/
+------------------------------------------------------------------------
+AI search research · 3 December 2026
+
+# Same question, three AIs: who gets on the shortlist?
+
+Buyers now ask an AI assistant for a shortlist before they visit a single website. We asked three of them the same buyer question on the same night. The answers overlapped far less than most marketers assume.
+
+By CA Durgesh Chavda·Last reviewed 4 December 2026·4 min read
+
+Book an AEO call
+hello@durgeshchavda.com
+
+Key takeaways
+- Same question, same night: Google AI Overview, ChatGPT and Gemini named 11 different tools; only 3 appeared in all three.
+- A tool ranked #2 in ChatGPT was absent from Google's AI Overview and Gemini.
+- Google's AI Overview was built from six recent list articles; being on them decided who was named.
+
+## Method
+
+On 3 December 2026 (about 23:20 to 23:55 IST) we asked one question, "What are the best WhatsApp marketing tools for Shopify D2C brands in India?", in Google Search (India, English, AI Overview), ChatGPT (new temporary chat) and Gemini (new chat, no apps connected). We recorded every tool named in each answer, in order. One run per platform; answers vary by user, time and wording, so treat this as a snapshot, not a ranking.
+
+## What each AI named
+
+Tool | Google AI Overview | ChatGPT | Gemini | 
+
+Interakt | Yes | #4 | #1 | 
+
+Zoko | Yes | #5 | #2 | 
+
+AiSensy | Yes | #8 | #3 | 
+
+Kwik Engage (GoKwik) | No | #1 | #6 | 
+
+BIK | No | #7 | #4 | 
+
+WATI | No | #10 | #5 | 
+
+DelightChat | Yes | #9 | No | 
+
+BiteSpeed | No | #2 | No | 
+
+QuickReply.ai | No | #3 | No | 
+
+LimeChat | No | #6 | No | 
+
+Shopify Messaging | Yes | No | No | 
+
+## Three findings
+
+- Only three tools (Interakt, Zoko, AiSensy) appeared in all three answers. Eleven different tools were named in total.
+
+- Being strong in ChatGPT does not carry over to Google. One tool ranked #2 in ChatGPT and was absent from both Google's AI Overview and Gemini, which lean on Google's index.
+
+- Google's answer was built from list articles. The AI Overview cited six "best WhatsApp tools" roundups published in the previous two months. Being in those lists decided who was named.
+
+## What this means for your brand
+
+- Check every platform separately: ChatGPT, Gemini, Google AI Overviews, Perplexity, Grok and Copilot each have their own shortlist.
+
+- For Google and Gemini, find the roundups and comparison pages that are cited for your category and get onto them, and publish your own clear comparison pages.
+
+- Track a fixed set of buyer questions every month, because shortlists move as new articles are published.
+
+Want this test run for your category? See the AI visibility audit, AEO and GEO services and how each AI platform picks sources.
+
+## Sources
+
+- Google Search Central: AI features and your website
+- OpenAI: ChatGPT search
+
+## Frequently asked questions
+Do ChatGPT, Gemini and Google recommend the same tools?
+Not in our test. Asked the same buyer question on the same night, the three named 11 different WhatsApp marketing tools, and only three appeared in all three answers.
+
+Why would a brand rank in ChatGPT but not in Google AI Overviews?
+They draw on different sources. Google AI Overviews and Gemini lean on Google's index and the list articles ranking there; ChatGPT combines its own search with what it learned in training.
+
+How can I check what AI tools say about my brand?
+Ask the same five to ten buyer questions in ChatGPT, Gemini, Google, Perplexity, Grok and Copilot, record who is named and which pages are cited, and repeat monthly.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/how-to-choose-aeo-geo-agency-india/
 ------------------------------------------------------------------------
 AI search buyer guide
