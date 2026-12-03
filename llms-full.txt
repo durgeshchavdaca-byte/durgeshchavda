@@ -1,6 +1,6 @@
 # Durgesh Chavda — Chartered Accountant & Virtual CFO (full text of key pages)
 
-Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-03. Summary: https://www.durgeshchavda.com/llms.txt
+Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-04. Summary: https://www.durgeshchavda.com/llms.txt
 
 
 ------------------------------------------------------------------------
@@ -76,6 +76,105 @@ On this page
 - FAQ
 
 Ask Durgesh
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/onsite-foreign-salary-fast-ds/
+------------------------------------------------------------------------
+FAST-DS · IT professionals abroad
+
+# Worked onsite abroad? Check your foreign salary and accounts before 31 December
+
+Thousands of Indian IT and consulting professionals go onsite to the UK, US or Europe for months at a time, come home between stints, open a local bank account and get paid there. Many never reported that salary or account in their Indian return. FAST-DS, which closes on 31 December 2026, is the cheapest time to fix it.
+
+By CA Durgesh Chavda·Last reviewed 4 December 2026·6 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+Key takeaways
+- In the year you leave India for a job abroad, you are resident only if in India 182 days or more; count every trip home.
+- Resident and ordinarily resident: foreign salary is taxable in India (with foreign tax credit) and the foreign account must be in Schedule FA.
+- Fix it by 31 December 2026: FAST-DS Category B (Rs 1 lakh flat) for accounts funded from taxed income; compare Category A with ITR-U for untaxed salary.
+
+## Does this apply to you?
+
+- You worked abroad on an assignment or onsite project, often with holiday breaks back in India.
+
+- Part of your salary was paid abroad, with local tax deducted, into a bank account you opened there.
+
+- You may have received shares (RSUs or ESPP) from a foreign parent company.
+
+- Your Indian return for that year did not show the foreign salary, or did not list the foreign account in Schedule FA, or was filed with the wrong residential status.
+
+## Step 1: work out your residential status for each year
+
+Count the days you were physically in India in each financial year (April to March). In the year you leave India for employment abroad, an Indian citizen is resident only if in India for 182 days or more; the shorter 60-day test does not apply to that year. Breaks at home add up quickly, so count every trip.
+
+Your status that year | Foreign salary | Foreign bank account in Schedule FA | 
+
+Resident and ordinarily resident | Taxable in India, with credit for foreign tax actually paid (claim it with Form 67) | Must be listed | 
+
+Non-resident or RNOR | Salary for work done abroad is generally not taxable in India | Not required | 
+
+Common mistake: the return was filed as resident by default even though you were abroad most of the year, or filed as non-resident when the day count says resident. Both change what you owe. More on the tests: residential status, NRI and RNOR.
+
+## Step 2: choose how to fix it
+
+What was missed | Usual route | 
+
+Foreign bank account or shares bought from salary that was taxed in India, only missing from Schedule FA | FAST-DS Category B: one flat Rs 1 lakh for all such assets and years | 
+
+Foreign salary that was never offered to tax in India in a resident year | FAST-DS Category A (tax plus additional amount, 60% in total) or an updated return (ITR-U) with foreign tax credit, whichever costs less | 
+
+Wrong residential status in a filed return | Updated return (ITR-U) within its time limit; check the effect on Schedule FA for that year | 
+
+The foreign tax you paid matters: under an updated return you can usually claim credit for foreign tax finally paid (after any refund), which can make ITR-U much cheaper than FAST-DS Category A. Under FAST-DS the amount is fixed by the scheme. Compare both in rupees before you file: FAST-DS vs ITR-U and the FAST-DS calculator.
+
+## Step 3: gather these documents
+
+- Passport stamps or travel history with exact dates in and out of India, for each year
+
+- Foreign payslips and year-end tax statements (for example UK P60 or P45, US W-2)
+
+- Foreign bank statements from opening (FAST-DS values a bank account at the total of deposits, not the balance)
+
+- RSU, ESPP and broker statements, and Indian Form 16 showing whether perquisites were taxed
+
+- Your Indian returns and any intimation for the years involved
+
+## Why act now
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an undisclosed foreign account or asset can attract a penalty of Rs 10 lakh for each asset under the Black Money Act, in addition to tax. Missing bank statements take weeks to obtain, so start with the day count and request statements today.
+
+Want it worked out for you? FAST-DS filing service: we count your days, compare FAST-DS with ITR-U in rupees and file before 31 December.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+
+## Frequently asked questions
+I worked onsite in the UK but came home between assignments. Am I resident?
+Count your days in India for each financial year. In the year you leave India for employment abroad, you are resident only if you were in India for 182 days or more. Breaks at home count, so add up every trip.
+
+Is foreign salary taxable in India?
+If you were resident and ordinarily resident that year, yes, with credit for foreign tax actually paid. If you were non-resident or RNOR, salary for work done abroad is generally not taxable in India.
+
+My onsite salary was taxed in the UK. Do I still need FAST-DS?
+If you were resident and ordinarily resident and did not offer the salary to tax in India or list the UK account in Schedule FA, yes, you need to fix it. Compare FAST-DS with an updated return, where you can claim credit for UK tax finally paid.
+
+What if my return was filed as resident by mistake?
+An updated return (ITR-U) within its time limit can correct it. Check the day count first, because the correct status decides whether the foreign salary and accounts had to be reported at all.
+
+What is the deadline?
+FAST-DS Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/ai-shortlist-whatsapp-marketing-tools-india/
