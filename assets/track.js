@@ -42,6 +42,11 @@
     window.clarity('set', 'source', SRC);
     window.clarity('set', 'landing_page', LAND);
     if (/^(chatgpt|perplexity|gemini|claude|copilot|grok|deepseek|meta_ai|mistral|you|phind)/.test(SRC)) window.clarity('set', 'ai_visit', SRC);
+    // 5 Dec 2026: 86 sessions on /india-company-check/ in 3 days were 100% new, Chrome, no referrer, 14 sec, yet opened the widget: automated.
+    // Tag automation, and tag 'interacted' on the first real pointer/touch/key/wheel input, so Clarity segments can show humans only.
+    try { if (navigator.webdriver || /HeadlessChrome|Lighthouse|PTST|bot|crawl|spider|preview/i.test(navigator.userAgent)) window.clarity('set', 'automation', '1'); } catch (e) {}
+    (function () { var done = false; function hit() { if (done) return; done = true; try { window.clarity('set', 'interacted', '1'); } catch (e) {} ['pointermove', 'touchstart', 'keydown', 'wheel'].forEach(function (t) { window.removeEventListener(t, hit, true); }); }
+      ['pointermove', 'touchstart', 'keydown', 'wheel'].forEach(function (t) { window.addEventListener(t, hit, { capture: true, passive: true }); }); })();
   }
 
   function kind(href) {
