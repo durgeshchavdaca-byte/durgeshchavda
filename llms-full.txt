@@ -96,6 +96,8 @@ Key takeaways
 - NRE and FCNR interest stays tax-free in India; NRO interest carries 30% TDS (cut it with a TRC and Form 41).
 - Floating home-loan EMIs rise: about Rs 1,595 a month more on Rs 50 lakh over 20 years for a 0.5% increase.
 
+Next read: NRI Tax & Investment Services · NRI income tax slab 2026-27
+
 ## What happened
 
 - Repo rate: 5.50% to 6.00% (+50 basis points), after a 25 basis point hike in October 2026.
@@ -180,6 +182,8 @@ Key takeaways
 - In the year you leave India for a job abroad, you are resident only if in India 182 days or more; count every trip home.
 - Resident and ordinarily resident: foreign salary is taxable in India (with foreign tax credit) and the foreign account must be in Schedule FA.
 - Fix it by 31 December 2026: FAST-DS Category B (Rs 1 lakh flat) for accounts funded from taxed income; compare Category A with ITR-U for untaxed salary.
+
+Next read: FAST-DS filing service · FAST-DS for foreign bank accounts
 
 ## Does this apply to you?
 
@@ -280,6 +284,8 @@ Key takeaways
 - A tool ranked #2 in ChatGPT was absent from Google's AI Overview and Gemini.
 - Google's AI Overview was built from six recent list articles; being on them decided who was named.
 
+Next read: AEO services (answer engine optimization) · Get your brand named in ChatGPT, Gemini, Perplexity and Grok
+
 ## Method
 
 On 3 December 2026 (about 23:20 to 23:55 IST) we asked one question, "What are the best WhatsApp marketing tools for Shopify D2C brands in India?", in Google Search (India, English, AI Overview), ChatGPT (new temporary chat) and Gemini (new chat, no apps connected). We recorded every tool named in each answer, in order. One run per platform; answers vary by user, time and wording, so treat this as a snapshot, not a ranking.
@@ -368,6 +374,8 @@ Key takeaways
 - Most AEO and GEO offers are renamed SEO packages; ask for dated results and how AI mentions are tracked.
 - Red flags: guaranteed ChatGPT rankings, keyword-only reports, bulk AI-written content, lock-in before an audit.
 - Published Indian mid-market retainers run about Rs 75,000 to Rs 3.5 lakh a month; measurable AI citation change usually takes 8 to 12 weeks.
+
+Next read: AEO services (answer engine optimization) · Get your brand named in ChatGPT, Gemini, Perplexity and Grok
 
 ## What you are actually buying
 
@@ -556,6 +564,8 @@ Key takeaways
 - The basics are shared: crawler access, answer-first pages, plain facts, a clear entity and mentions on sites the AI already cites.
 - Measure with a fixed set of buyer prompts every month; nobody can guarantee a mention.
 
+Next read: AEO services (answer engine optimization) · SXO services (search experience optimization)
+
 ## How each platform picks sources
 Platform | Where its answers come from | What moves it | 
 
@@ -642,6 +652,7 @@ Book an SEO call
 hello@durgeshchavda.com
 
 Search and set-up under one roof: we also handle the India entity, tax and FEMA side of market entry, so your pages say the right things about GST, pricing, invoicing and data. Our own site went from 1,248 to 52,374 monthly Google impressions in 90 days (September to November 2026): case study.
+Next read: SEO services (with AEO and GEO) · Set Up a Company in India
 
 ## Why global sites miss Indian search
 
@@ -735,6 +746,7 @@ Book an SEO call
 hello@durgeshchavda.com
 
 The method, proven on our own site: monthly Google impressions went from 1,248 to 52,374 in 90 days (September to November 2026) using the same answer-first, cluster and technical approach. See the case study.
+Next read: SEO services (with AEO and GEO) · AEO case study: this website
 
 ## Why most D2C sites stall in search
 
@@ -819,6 +831,7 @@ Book an SEO call
 hello@durgeshchavda.com
 
 Proof, from a CA practice's own website (this one): monthly Google impressions went from 1,248 in September 2026 to 52,374 in November, with visitors from 191 countries and enquiries arriving through WhatsApp and paid call bookings. Read the case study.
+Next read: SEO services (with AEO and GEO) · AEO case study: this website
 
 ## Why most CA firm websites get no searches
 
@@ -911,6 +924,7 @@ Key takeaways
 - Most NRIs in Nigeria are owed a refund; file an Indian return (FY 2025-26 belated by 31 December 2026).
 - Repatriate up to USD 1 million a year from NRO after tax.
 
+Next read: NRIs in Africa: Indian tax by country · NRI income tax return: who files and how
 Quick answer: India has no tax treaty (DTAA) with Nigeria, so there is no reduced treaty rate. As an NRI you pay Indian tax only on Indian income, but banks deduct 30% plus surcharge and cess on NRO interest and 20% plus surcharge and cess on dividends. NRE and FCNR interest is tax-free in India while you are an NRI. Most people living in Nigeria are owed a refund, which you get by filing an Indian return. For FY 2025-26, the last date for a belated return is 31 December 2026. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What India taxes when you live in Nigeria
@@ -1005,6 +1019,7 @@ Key takeaways
 - Allow 6 to 10 weeks end to end; no minimum capital.
 - Treaty caps Indian tax on dividends to Australia at 15%; plan transfer pricing and two different year ends.
 
+Next read: Set Up a Company in India · Setting up a subsidiary in India: step by step
 Quick answer: most Australian companies use an Indian private limited company (wholly owned subsidiary). You need two shareholders (the Australian parent plus a nominee or affiliate), two directors, one resident in India (182 days in the financial year), the parent's documents apostilled in Australia, incorporation through SPICe+, a bank account, the capital wired in, and Form FC-GPR within 30 days of issuing shares. Allow 6 to 10 weeks end to end. We can handle the whole process and act as your team on the ground in India. See India entry services.
 
 ## Subsidiary, LLP, branch or liaison office?
@@ -1118,6 +1133,7 @@ Key takeaways
 - Signed by a Company Secretary in practice (C.P. number); update the 1956 Act references to the 2013 Act.
 - Free Word template on this page; follow your bank's own version if the sanction letter attaches one.
 
+Next read: Sample India due diligence report · Due diligence in India
 Quick answer: the RBI diligence report is a half-yearly report on a borrower company that banks obtain under consortium or multiple banking arrangements. The format is Annex III, Part I of RBI circular DBOD.No.BP.BC.94/08.12.001/2008-09 dated 8 December 2008. It has 21 items (board, shareholding, borrowings, charges, defaults, statutory dues, insurance, end use of funds and more) and is signed by a Company Secretary in practice (with C.P. number). Download the format in Word (.docx)
 
 ## What is the RBI diligence report?
@@ -1230,6 +1246,7 @@ Book an SEO call
 hello@durgeshchavda.com
 
 Where buyers look now: they ask ChatGPT, Gemini, Perplexity, Grok and Google AI Overviews before they click a link. We start there (AEO and GEO), make every visit count (SXO), and keep classic SEO as the foundation that feeds all of it.
+Next read: AEO services (answer engine optimization) · AEO case study: this website
 Proof, from our own site: monthly Google impressions went from 1,248 in September 2026 to 52,374 in November, with 89,600 impressions and 1,210 clicks over three months, from 191 countries, and visitors now also arriving from Gemini and Bing. See the case study.
 
 ## Why this works now
@@ -1337,6 +1354,7 @@ Key takeaways
 - AI feature clicks and impressions are counted in Search Console under the Web search type.
 - No one can guarantee a citation; insist on method and measurement.
 
+Next read: AEO services (answer engine optimization) · AEO case study: this website
 Quick answer: there is no separate sign-up or special markup for AI Overviews or AI Mode. Google says a page has to be indexed and eligible to appear in Search with a snippet; after that, the same things that help normal search help here. In practice, pages that get picked answer the exact question in the first two or three lines, are specific (numbers, dates, examples), cite sources, stay up to date and belong to a site that covers the topic in depth. You measure it in Search Console, where AI feature traffic is counted under the Web search type. Want it done for your firm? Start with an AI visibility audit.
 
 ## What Google says
@@ -1443,6 +1461,7 @@ Key takeaways
 - Switzerland credits the 10% Indian tax on dividends and interest through form DA-1 (no credit under CHF 100).
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in Switzerland and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income. Under the India-Switzerland treaty, Indian tax on dividends and interest is capped at 10%, but Indian banks often deduct about 30% on NRO interest; the excess comes back only through an Indian return. Switzerland taxes residents on worldwide income and wealth, and gives a lump-sum credit for the 10% Indian tax on dividends and interest through form DA-1, filed with your Swiss return. Missed Indian years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in Switzerland
@@ -1538,6 +1557,7 @@ Key takeaways
 - Look up the US FDA Data Dashboard and EudraGMDP for warning letters, import alerts and non-compliance.
 - Back it with company, financial and site checks, and a quality agreement in the contract.
 
+Next read: Is this Indian supplier legit? Red flags and free checks · Contract manufacturing in India: checklist
 Quick answer: before signing with an Indian pharma or API supplier, check five things. (1) Licences: a valid manufacturing licence from the state drug authority covering your exact products. (2) Revised Schedule M: India's updated GMP rules now apply to all units; smaller units (turnover under ₹250 crore) that filed compliance plans had until 31 December 2025, and risk-based inspections began in 2026, so ask for their status and any inspection outcome. (3) Export-market records: WHO-GMP certificate, and the US FDA and EU GMP databases for inspections, warning letters, import alerts or non-compliance reports. (4) The company: ownership, finances, charges, litigation and GST record from public filings. (5) The site: a visit covering the QC lab, batch records and data integrity. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The checklist
@@ -1626,6 +1646,7 @@ Key takeaways
 - Own authorisation: Indian entity, Rs 15 crore net worth at application, Rs 25 crore by year 3, Rs 25 lakh cap per transaction.
 - The test is who holds the funds; software-only roles usually stay outside the licence.
 
+Next read: Setting up a subsidiary in India: step by step · Permanent establishment (PE) risk in India
 Quick answer: if your platform collects or pays out money on behalf of other merchants across India's border, that is payment aggregation, and it needs RBI authorisation as a cross-border payment aggregator (PA-CB). Most foreign platforms avoid this by partnering with an already authorised PA-CB or a bank, and keep their own role to the technology and the contract. If you do apply yourself, RBI’s 2025 Payment Aggregators Directions require a non-bank applicant to have a net worth of ₹15 crore when applying and ₹25 crore by the end of the third financial year, with a cap of ₹25 lakh per transaction and separate handling of inward and outward funds. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Do you need the authorisation?
@@ -1715,6 +1736,7 @@ Key takeaways
 - Inside the scheme: Category B Rs 1 lakh flat; Category A 30% tax plus an equal amount.
 - Safe to skip if everything was reported, you were non-resident in those years, or only FY 2025-26 needs a revised return.
 
+Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · Got the FAST-DS email from Income Tax?
 Quick answer: not filing FAST-DS is not an offence in itself. But after 31 December 2026 the scheme’s fixed price and immunity are gone. If the department then finds a foreign asset that was never reported, the Black Money Act applies: for undisclosed foreign income or assets, tax at 30% plus a penalty of three times the tax, about 120% of the value; where only the reporting was missed, a ₹10 lakh penalty; and prosecution is possible. Inside FAST-DS, Category B is a flat ₹1 lakh for all years and assets, and Category A is 30% tax plus an equal amount. If you are not sure which side you fall on, check your number before the window closes.
 
 ## Inside the scheme vs outside it
@@ -1812,6 +1834,7 @@ Key takeaways
 - Malaysia exempts foreign income of resident individuals until 2036, so excess Indian TDS is a pure loss unless refunded.
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in Malaysia and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income. Under the India-Malaysia treaty, Indian tax is capped at 5% on dividends and 10% on interest, royalties and technical fees. Malaysia exempts foreign-sourced income received by resident individuals until 31 December 2036, so it generally does not tax your Indian interest, dividends or gains, and there is no Malaysian tax to set the Indian TDS against. Any TDS above the treaty rate is lost unless you claim it back in an Indian return. FY 2025-26 can still be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in Malaysia
@@ -1907,6 +1930,7 @@ Key takeaways
 - Hong Kong does not tax an individual's Indian interest, dividends or gains, so excess Indian TDS is a pure loss unless refunded.
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in Hong Kong and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income. Under the India-Hong Kong treaty, Indian tax is capped at 5% on dividends and 10% on interest, royalties and technical fees. Hong Kong taxes only Hong Kong-source income, so it does not tax your Indian interest, dividends or gains, and there is no Hong Kong tax to set the Indian TDS against. Any TDS above the treaty rate is lost unless you claim it back in an Indian return. FY 2025-26 can still be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in Hong Kong
@@ -2003,6 +2027,7 @@ Key takeaways
 - Resident but not Irish-domiciled: Indian investment income is taxed in Ireland only if you bring it in.
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in Ireland and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income (NRO interest, dividends, rent, gains on Indian shares, funds and property). Under the India-Ireland treaty, Indian tax on interest and dividends is capped at 10%; banks usually deduct about 30% on NRO interest, so a return gets the excess back. In Ireland, if you are resident but not domiciled there (the usual position for Indian citizens), Indian investment income is generally taxed in Ireland only to the extent you bring it into Ireland (the remittance basis). Missed Indian years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in Ireland
@@ -2097,6 +2122,7 @@ Key takeaways
 - Treaty rates on Indian interest and dividends differ by country; claim them with a TRC and Form 10F.
 - Belated FY 2025-26 returns and FAST-DS both close on 31 December 2026.
 
+Next read: Residential status: NRI, RNOR or resident? · NRI income tax return: who files and how
 Quick answer: if you live abroad and spend fewer than 182 days a year in India, you are usually a non-resident: India taxes only your Indian income (NRO interest, rent, dividends, gains on Indian shares, funds and property). What changes by country is the treaty rate, how your new country taxes the same income, and the paperwork for property sales and transfers. FY 2025-26 belated returns and FAST-DS both close on 31 December 2026. Tell Durgesh where you live on WhatsApp.
 
 ## Guides by country
@@ -2182,6 +2208,7 @@ Key takeaways
 - Box 3 counts Indian deposits, funds and shares at their 1 January value: 36% on a deemed return above EUR 59,357 in 2026.
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in the Netherlands and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income (NRO interest, dividends, rent, gains on Indian shares, funds and property). Under the India-Netherlands treaty, Indian tax on interest and dividends is capped at 10%, but banks usually deduct about 30% on NRO interest, so the excess comes back only through an Indian return. In the Netherlands, your Indian deposits, funds and shares count in Box 3, which taxes a deemed return on your net assets above the tax-free allowance. Missed Indian years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in the Netherlands
@@ -2280,6 +2307,7 @@ Key takeaways
 - New arrivals: about 48 months of NZ exemption on most foreign investment income.
 - After that, Indian funds can fall under NZ's FIF rules, taxed on a deemed 5% a year.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in New Zealand and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income: NRO interest, dividends, rent and gains on Indian shares, funds and property. Under the India-New Zealand treaty, Indian tax is capped at 10% on interest and 15% on dividends, but banks usually deduct about 30% on NRO interest, so a return is often how you get money back. In New Zealand, new residents are usually transitional residents for about four years, with most foreign investment income exempt; after that, Indian income is taxed in New Zealand, and Indian funds can fall under the FIF rules. Missed Indian years: FY 2025-26 can still be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what needs doing.
 
 ## What India taxes while you live in New Zealand
@@ -2380,6 +2408,7 @@ Key takeaways
 - Indian banks deduct about 30% on NRO interest: reclaim the excess through an Indian return.
 - Indian mutual funds are taxed as foreign funds in Germany (Anlage KAP, Vorabpauschale).
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live in Germany and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income (NRO interest, dividends, rent, gains on Indian shares, funds and property). Germany taxes the same income because you are resident there. Under the India-Germany treaty, Indian tax on interest and dividends is capped at 10%, and Germany credits only that 10%. Indian banks usually deduct about 30% on NRO interest, so the extra 20% is lost unless you claim it back through an Indian return. Missed years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in Germany
@@ -2480,6 +2509,7 @@ Key takeaways
 - Japan taxes Indian income of non-permanent residents only if it is paid in or sent to Japan.
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
+Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
 Quick answer: if you live and work in Japan and spend fewer than 182 days a year in India, you are usually a non-resident in India. India then taxes only your Indian income: NRO interest, rent, dividends and capital gains on Indian shares, funds or property. Your Japanese salary is not taxed in India. Under the India-Japan tax treaty, Indian tax on interest and dividends is capped at 10%, but banks usually deduct 30% or more, so a return is often how you get money back. Missed years: FY 2025-26 can still be filed until 31 December 2026; earlier years back to FY 2021-22 only through an updated return with extra tax. WhatsApp the years and what you hold in India and Durgesh will tell you what needs filing.
 
 ## What India taxes while you live in Japan
@@ -2578,6 +2608,7 @@ Key takeaways
 - Older than three years: compounding with the RBI.
 - Until regularised: no further investment in or disinvestment from the overseas entity.
 
+Next read: APR for an overseas subsidiary: is an audit needed? · FEMA compounding moves to RBI regional offices
 Quick answer: an APR that was not filed on time can usually be regularised by filing it through your AD bank with a late submission fee, if it is within three years of its due date. Older delays have to be compounded with the RBI. Until the gap is closed, you generally cannot make further investment in, or disinvest from, the overseas entity. This year’s APR is due 31 December 2026, so the cleanest route is to file the missing years together with this one. WhatsApp us the entity, country and years missed.
 
 ## Why it matters now
@@ -2660,6 +2691,7 @@ Key takeaways
 - FAST-DS until 31 December 2026: flat ₹1 lakh (taxed money or bought while non-resident) or 60% (undisclosed income).
 - The ₹20 lakh small-asset relief does not cover property.
 
+Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · Got the FAST-DS email from Income Tax?
 Quick answer: if you were resident in India when you owned UAE property, it had to be shown in Schedule FA of every return, and any rent is taxable in India. If it was left out, FAST-DS (open until 31 December 2026) lets you declare it: a flat ₹1 lakh if it was bought with money already taxed in India or while you were non-resident, or 60% of its value if bought from undisclosed income. The ₹20 lakh relief from the ₹10 lakh penalty does not cover property. WhatsApp us your purchase year, how it was paid for and your residency since.
 
 ## The nudge: what it is and isn’t
@@ -2761,6 +2793,7 @@ Key takeaways
 - Indian shares held directly and bank deposits are not funds.
 - On redemption in India the fund house deducts TDS; the Indian tax can usually be credited in the US.
 
+Next read: NRIs in the US: Indian tax, FBAR, FATCA & PFIC · Demat and mutual funds after becoming an NRI
 Quick answer: if you are a US tax resident (green card holder, US citizen, or on a work visa and meeting the US residence test), your Indian mutual funds are almost always PFICs. Each fund may need Form 8621 every year, and gains on sale are taxed under punitive default rules unless an election was made. Indian shares held directly and bank deposits are not funds and avoid this. Many people redeem or switch before or soon after becoming US resident. Take US advice on the US side; we handle the redemption, Indian tax, TDS and repatriation. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why the US treats Indian funds as PFICs
@@ -2860,6 +2893,7 @@ Key takeaways
 - India has no inheritance tax; the heir pays capital gains only on a later sale.
 - The UK status continues 3 to 10 years after you leave.
 
+Next read: NRIs in the UK: Indian tax and UK tax · Transferring an inheritance from India abroad
 Quick answer: from 6 April 2025, if you have been UK tax resident for at least 10 of the previous 20 tax years, you are a long-term UK resident and UK inheritance tax applies to your worldwide assets, including a flat, land, fixed deposits, mutual funds and shares in India. India has had no estate duty since 1985, so there is no Indian tax to offset it. The status follows you for 3 to 10 years after you leave the UK. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Who is caught: the 10-of-20-years test
@@ -2961,6 +2995,7 @@ Key takeaways
 - Transfer-pricing cases: Form 3CEB by 31 October; income-tax return by 30 November 2026.
 - The US parent files Form 5471; the Indian side supplies the numbers.
 
+Next read: Setting up a subsidiary in India: step by step · Consolidating a US subsidiary into Indian accounts
 Missed the 30 November return? If your Indian subsidiary deals with the group and did not file its FY 2025-26 income-tax return by 30 November 2026, it can still file a belated return by 31 December 2026, with a ₹5,000 fee and interest. The year’s business loss cannot be carried forward. If Form 3CEB was also missed, a separate ₹1 lakh penalty applies. Message us on WhatsApp to file before 31 December.
 
 ## One set of transactions, two reporting languages
@@ -3072,6 +3107,7 @@ Key takeaways
 - Revised return: by 31 March 2027; free until 31 December 2026, then ₹1,000 or ₹5,000.
 - Foreign assets missed only in FY 2025-26: a revised return is enough (FAST-DS FAQ Q68).
 
+Next read: ITR-U time limit and extra tax (2026) · FAST-DS vs ITR-U for foreign assets
 Quick answer for FY 2025-26: a belated return can be filed until 31 December 2026, with a late fee of ₹5,000 (₹1,000 if total income is up to ₹5 lakh). A revised return can be filed until 31 March 2027: free until 31 December 2026, then a fee of ₹1,000 (income up to ₹5 lakh) or ₹5,000. If you file a belated return in December, you can still revise it until 31 March.
 
 ## The dates and fees
@@ -3165,6 +3201,7 @@ Key takeaways
 - Valued at the donor's cost and year (Q80); the FAQs do not say which category applies.
 - Untaxed rent, dividends or interest from it are undisclosed foreign income.
 
+Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · FAST-DS vs ITR-U for foreign assets
 Short answer: if you were resident in India in a year you held the inherited or gifted asset, it had to be shown in Schedule FA, and the missed reporting is what FAST-DS fixes. The official FAQs say how to value it (the donor’s cost and year, Q80) but not which category it falls in. Income the asset earned that you never offered to tax in India (rent, dividends, interest) is undisclosed foreign income, which points to Category A for that part. Get the category checked before you file: it is the difference between a flat ₹1 lakh and 60%.
 
 ## When an inherited asset needs a look
@@ -3268,6 +3305,7 @@ Key takeaways
 - South Africa, Kenya, Tanzania, Uganda: treaty rate usually 10% with a TRC and Form 41; Mauritius 7.5% on interest.
 - Nigeria and Ghana have no tax treaty with India: full Indian rates apply.
 
+Next read: NRI income tax return: who files and how · FAST-DS for NRIs abroad
 Quick answer: as an NRI anywhere in Africa you pay Indian tax only on Indian income. In South Africa, Kenya, Uganda and Tanzania, the treaty caps Indian tax on interest at 10% (Mauritius 7.5%), if you give your bank a tax residency certificate and Form 41. India has no tax treaty with Nigeria or Ghana, so NRO interest suffers the full 30% plus surcharge and cess and dividends 20% plus surcharge and cess. In every case India can tax your gains on Indian property, and in almost every case on Indian shares. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Country by country
@@ -3369,6 +3407,7 @@ Key takeaways
 - Treaty rate of 10% on interest and dividends needs a Russian TRC and Form 41; otherwise NRO interest suffers 30%.
 - Russia taxes its residents on worldwide income: claim credit there for Indian tax.
 
+Next read: NRI income tax return: who files and how · FAST-DS for NRIs abroad
 Quick answer: as an NRI living in Russia you pay Indian tax only on Indian income. Under the India-Russia tax treaty (in force since 1998), Indian tax on dividends, interest and royalties is capped at 10% if you give your Indian bank or company a Russian tax residency certificate and Form 41. Without them, NRO interest suffers 30% plus surcharge and cess. India keeps the right to tax your gains on Indian shares and property. Russia taxes its residents on worldwide income, so you claim credit there for the Indian tax. Need this for your case? ask Durgesh on WhatsApp.
 
 ## India-Russia treaty rates at a glance
@@ -3468,6 +3507,7 @@ Key takeaways
 - ITR-U at 12.5% does not count under the Black Money Act: 120% and the ₹10 lakh penalty remain possible.
 - Sold in FY 2025-26? A revised return by 31 March 2027 settles both laws at the normal rate.
 
+Next read: FAST-DS vs ITR-U for foreign assets · FAST-DS for RSUs and ESOPs
 Quick answer: if you were resident in India when you sold foreign shares and the gain was never reported, FAST-DS treats the gain as undisclosed foreign income and charges 60% of the gain (Category A). An updated return (ITR-U) charges the normal 12.5% plus interest and 25% to 70% extra, but it does not protect you under the Black Money Act: that Act treats income as undisclosed unless it was shown in an on-time, belated or revised return, and an updated return is none of these. If the sale was in FY 2025-26, a revised return by 31 March 2027 at the normal rate settles it, under the Income-tax Act and the Black Money Act. If you still hold the shares and bought them from taxed salary, there is no gain to declare: they go in Category B for a flat ₹1 lakh. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Why FAST-DS charges 60% on the gain
@@ -3615,6 +3655,7 @@ Key takeaways
 - ITR-U adds income to one year with 25% to 70% extra tax and is not part of the scheme.
 - Only FY 2025-26 missed? A revised return by 31 March 2027 is enough.
 
+Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · ITR-U time limit and extra tax (2026)
 Quick answer: for foreign assets held in years you were resident, FAST-DS is usually the better route: one declaration covers all assets and all years, and where the money came from income already taxed in India the cost is a flat ₹1 lakh (Category B, total up to ₹5 crore). An updated return (ITR-U) is built to add income to one year and pay more tax plus 25% to 70% extra; it cannot reduce tax or create a refund. If FY 2025-26 is the only year you missed, neither is needed: a revised return by 31 March 2027 is enough. Not sure which applies to you? Check your FAST-DS cost or WhatsApp the years and assets and Durgesh will tell you which route fits.
 
 ## FAST-DS and ITR-U side by side
@@ -3718,6 +3759,7 @@ Key takeaways
 - Convert NRE and NRO accounts when you return; FCNR can run to maturity.
 - From the first ordinarily resident year, report every foreign asset in Schedule FA.
 
+Next read: Residential status: NRI, RNOR or resident? · FAST-DS for returning NRIs
 Quick answer: most NRIs who move back become RNOR (resident but not ordinarily resident) for their first two to three tax years. While RNOR, income earned and received outside India is generally not taxed in India, and you do not report foreign assets in Schedule FA. Once you become resident and ordinarily resident, your worldwide income is taxable and every foreign account, share and property must be reported each year. Your NRE and NRO accounts must be converted to resident accounts when you return. Need this for your case? ask Durgesh on WhatsApp.
 
 ## RNOR: the window that protects your foreign income
@@ -3820,6 +3862,7 @@ Key takeaways
 - 31 March 2027: revised return, Form 67, and the last ITR-U for FY 2021-22.
 - Count your India days before a winter visit: FY 2026-27 ends on 31 March 2027.
 
+Next read: RBI repo hike to 6%: what it means for NRIs · FAST-DS 2026: disclose foreign assets by 31 Dec
 Quick answer: the dates that matter most for NRIs are 31 December 2026 (FAST-DS declaration and the belated return for FY 2025-26), 15 March 2027 (last advance tax instalment) and 31 March 2027 (revised return for FY 2025-26, Form 67 for foreign tax credit, and the last chance to file an updated return for FY 2021-22). Abroad, the UK self-assessment deadline is 31 January 2027. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The calendar at a glance
@@ -3937,6 +3980,7 @@ Key takeaways
 - The tenant still needs a TAN; the 1 October 2026 no-TAN rule covers only property purchases.
 - The landlord gets most of it back through a lower deduction certificate or a refund.
 
+Next read: Lower TDS certificate (Form 128) · NRI income tax return: who files and how
 Quick answer: a tenant paying rent to a non-resident landlord must deduct tax from every payment, whatever the amount, at about 31.2% (30% plus 4% cess, more with surcharge for very large rents), unless the landlord gives a lower deduction certificate. The tenant needs a TAN and files a quarterly TDS return. The no-TAN route that started on 1 October 2026 covers only buying property from an NRI, not rent. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Resident landlord vs NRI landlord
@@ -4054,6 +4098,7 @@ Key takeaways
 - The return must be filed by the due date or as a belated return by 31 December 2026.
 - Credit is the lower of the foreign tax and the Indian tax on that income.
 
+Next read: W-8BEN for Indian individuals: freelancers, creators and US share investors · FAST-DS for US stocks bought through Indian apps
 Quick answer: to claim credit in India for tax paid abroad on income of FY 2025-26, file Form 67 on the income-tax portal by 31 March 2027 (the end of assessment year 2026-27). This works if your return was filed by the due date or as a belated return by 31 December 2026. If you claim the income in an updated return instead, Form 67 must be filed on or before the day you file that updated return. Miss it and the department can refuse the credit, so the same income is taxed twice. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Who needs Form 67
@@ -4166,6 +4211,7 @@ Key takeaways
 - Eligibility limit up from Rs 300 crore to Rs 2,000 crore; five-year block once accepted.
 - Opt in through Form No. 49; Form No. 48 replaces Form 3CEB.
 
+Next read: India–US transfer pricing for startups · GST on intermediary services: now an export
 Quick answer: under the Income-tax Rules, 2026 (in force from 1 April 2026), an Indian company providing software development, IT-enabled services, knowledge process outsourcing or contract software R&D to its foreign group can opt for a safe harbour margin of 15.5% on operating costs. The eligibility limit rose from ₹300 crore to ₹2,000 crore, and an accepted option covers five tax years. The option is filed in Form No. 49. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What changed
@@ -4271,6 +4317,7 @@ Key takeaways
 - Send your Assessing Officer your PAN card and one proof of NRI status.
 - Then claim back the extra TDS; the FY 2025-26 return window closes on 31 December 2026.
 
+Next read: TDS on sale of property by an NRI · Lower TDS certificate (Form 128)
 Quick answer: an NRI’s PAN becomes inoperative when the department’s records do not show the non-resident status, for example where no return was filed as a non-resident in recent years. The fix is to send your jurisdictional Assessing Officer a copy of your PAN card and one proof of NRI status (passport pages showing your stay abroad, an OCI or PIO card, or a foreign tax ID attested by apostille or the Indian mission). Find your officer through “Know your AO” on the e-filing portal. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why an NRI’s PAN becomes inoperative
@@ -4373,6 +4420,7 @@ Key takeaways
 - Tax is deducted on the price at the seller's capital gains rate, unless the seller has a lower deduction certificate.
 - The buyer answers for any shortfall, so get the seller's details and certificate before paying.
 
+Next read: TDS on sale of property by an NRI · Lower TDS certificate (Form 128)
 Quick answer: if you are a resident individual or HUF buying property from a non-resident, you must deduct tax at source from the payment. From 1 October 2026 you no longer need a TAN: you deposit and report the tax in Schedule E of Form 141 on the e-filing portal, using your own PAN. The rate is the one that applies to the seller’s capital gain, including surcharge and cess, not the 1% that applies when the seller is resident, unless the seller gives you a lower deduction certificate. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What changed on 1 October 2026
@@ -4484,6 +4532,7 @@ Key takeaways
 - Indian sales-support, marketing and sourcing fees from a foreign company can be zero-rated exports, if section 2(6) is met.
 - Paying a foreign agent or broker now attracts IGST under reverse charge.
 
+Next read: GST on export of services & LUT · Setting up a GCC in India
 Quick answer: the Finance Act, 2026 omitted section 13(8)(b) of the IGST Act, the rule that placed intermediary services in India. From 30 March 2026, intermediary services follow the general rule: the place of supply is where the recipient is. An Indian company that arranges or supports sales for a foreign company can now treat its fees as an export of services, zero-rated under a letter of undertaking, if all the export conditions are met. The flip side: an Indian business that pays a foreign agent or broker now pays IGST on it under reverse charge. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Who this affects
@@ -4585,6 +4634,7 @@ Key takeaways
 - PAN goes on line 6a; the treaty country is India.
 - With the form: 25% on US dividends, 15% on interest and most royalties, and no US tax on services performed in India.
 
+Next read: W-8BEN-E for Indian companies (and W-8BEN) · ITIN for Indian founders: do you actually need one?
 Quick answer: as an Indian resident individual, you give Form W-8BEN (not W-8BEN-E, which is for companies) to the US payer. Enter your PAN as the foreign tax identification number, claim the treaty as a resident of India, and the US withholding falls from 30% to the treaty rate: 25% on dividends, 15% on interest and, for most royalties, 15%. Pay for services you perform from India is not US-source income, so no US tax should be withheld on it at all. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Which form: W-8BEN, W-8BEN-E or W-9?
@@ -4715,6 +4765,7 @@ Key takeaways
 - Treaty cap on NRO interest: 10% for Saudi Arabia, Qatar, Kuwait and Oman. Bahrain has no treaty.
 - Indian income above Rs 15 lakh brings the 120-day and deemed residency rules into play.
 
+Next read: NRI taxation in India: the complete guide · NRIs in the UAE: Indian tax guide
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. With a tax residency certificate and Form 41, the treaties with Saudi Arabia, Qatar, Kuwait and Oman cap Indian tax on NRO interest at 10% instead of about 30%. Bahrain has no tax treaty with India, so the full Indian rates apply. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Treaty rates, country by country
@@ -4867,6 +4918,7 @@ Key takeaways
 - Left in 2025: fix it in the FY 2025-26 return by 31 December 2026.
 - Earlier years: Rs 20 lakh relief for small holdings, or FAST-DS for a flat Rs 1 lakh.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS for foreign bank accounts
 Quick answer: if you left India to study and had been in India for 60 days or more that financial year, you were usually still resident in India for that year. A foreign bank account, GIC or blocked account opened that year had to be reported in an Indian return, even if you had no income. For students who left between April and December 2025, a belated return for FY 2025-26 by 31 December 2026 fixes it (a return already filed can be revised until 31 March 2027, with a fee after 31 December). For earlier years, small holdings are usually covered by the ₹20 lakh relief, and larger ones can be regularised under FAST-DS, usually for a flat ₹1 lakh. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Why students are different
@@ -4993,6 +5045,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in Canada. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -5137,6 +5190,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock the treaty rate.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
+Next read: NRI taxation in India: the complete guide · FAST-DS for Indians in Europe
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. By default, banks deduct about 30% on NRO interest and companies 20% on dividends. With a tax residency certificate from your European country and Form 41, the treaty rate applies instead: 10% for Germany, the Netherlands, Ireland, France and Sweden, and 15% for Spain. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Treaty rates by country
@@ -5265,6 +5319,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
+Next read: NRI taxation in India: the complete guide · FAST-DS for Indians in the UAE and the Gulf
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. The UAE taxes none of it. With a UAE tax residency certificate, the India–UAE treaty cuts Indian tax on NRO interest to 12.5% and on dividends to 10%. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Income by income: India vs the UAE
@@ -5366,6 +5421,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
+Next read: NRI taxation in India: the complete guide · FAST-DS for Indians in Australia
 Quick answer: India taxes your Indian income: rent, NRO interest, dividends and gains on Indian assets. If you are a temporary resident of Australia, most of that foreign income is not taxed in Australia. If you are a permanent resident or citizen, it is taxed in Australia too, with a credit for Indian tax. The India–Australia treaty caps Indian tax on NRO interest and dividends at 15% with an Australian residency certificate. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Income by income: India vs Australia
@@ -5464,6 +5520,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
+Next read: NRI taxation in India: the complete guide · FAST-DS for Indians in Singapore
 Quick answer: India taxes your Indian income: rent, NRO interest, dividends and gains on Indian assets. Singapore generally does not tax overseas income received by individuals. With a Singapore certificate of residence, the treaty caps Indian tax on NRO interest and dividends at 15%. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Income by income: India vs Singapore
@@ -5565,6 +5622,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS for NRIs abroad
 Quick answer: FAST-DS is not for everyone who lives in the UK. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -5711,6 +5769,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS for NRIs abroad
 Quick answer: FAST-DS is not for everyone who lives in the USA. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -5857,6 +5916,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in the UAE and the Gulf. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6004,6 +6064,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in Australia. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6150,6 +6211,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in Singapore. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6295,6 +6357,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in Europe. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6444,6 +6507,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in Russia. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6587,6 +6651,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
+Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
 Quick answer: FAST-DS is not for everyone who lives in Africa. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6731,6 +6796,7 @@ Key takeaways
 - Domestic inventory B2C with FDI remains prohibited.
 - Keep export stock separate and follow FTP and FEMA export rules.
 
+Next read: Due diligence in India · Acquiring a company in India as a foreign buyer
 Quick answer: under DPIIT Press Note 3 (2026 Series) dated 23 July 2026, an e-commerce entity with foreign investment may run an inventory-based model exclusively for exporting goods manufactured or produced in India, following the Foreign Trade Policy, the Handbook of Procedures and FEMA export rules. The change took effect in September 2026 after the FEMA notification. Owning inventory to sell to customers inside India is still not allowed with foreign investment. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Allowed and not allowed
@@ -6829,6 +6895,7 @@ Key takeaways
 - Part A: every Indian entity of a foreign group, no threshold.
 - Part B: group revenue above Rs 500 crore and transactions above Rs 50 crore.
 
+Next read: Audit ITR due 21 November 2026 · Compliance calendar: Nov–Dec 2026
 Quick answer: for FY 2025-26, Form 3CEAA is due by 30 November 2026 for companies with transfer-pricing reports (Form 3CEB). Part A must be filed by every constituent entity of an international group in India, with no threshold. Part B (the full master file) applies only where the group’s consolidated revenue exceeds ₹500 crore and the Indian entity’s international transactions exceed ₹50 crore (or ₹10 crore for intangible property). Not filing can attract a penalty of ₹5 lakh. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Who files what
@@ -6928,6 +6995,7 @@ Key takeaways
 - 139(9) defective return: cure within 15 days or the return is invalid.
 - Wrong demand: rectify under section 154 or appeal within 30 days.
 
+Next read: Notice on a high-risk refund claim? · ITR-U time limit and extra tax (2026)
 Quick answer: an intimation under section 143(1) is the result of processing your return: no change, a refund or a demand. A proposed adjustment under 143(1)(a) arrives before processing and must be answered within 30 days. A defective return notice under 139(9) must be cured within 15 days or the return is treated as never filed. A demand should be accepted or disputed on the portal within 30 days, or the department may adjust it against your refunds and charge 1% a month interest. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The five emails and what to do
@@ -7021,6 +7089,7 @@ Key takeaways
 - Claim excess TDS; check FAST-DS only for years you were resident.
 - Apply for Form 128 before selling property; count your days in India.
 
+Next read: RBI repo hike to 6%: what it means for NRIs · NRI taxation in India: the complete guide
 Quick answer: before 31 December 2026, NRIs should (1) file any missing income tax return for FY 2025-26 and claim TDS refunds, (2) revise a wrong return without a fee, (3) check FAST-DS if they were resident in any year with foreign assets, (4) put bank accounts on NRO/NRE status, and (5) plan property sales and residency days for the current year. Pensioners must also submit the life certificate by 30 November. Need this for your case? ask Durgesh on WhatsApp.
 
 NRI tax by country: UK · USA · Canada · UAE · Saudi Arabia and the Gulf · Australia · Singapore · Europe.
@@ -7114,6 +7183,7 @@ Check your GSTR-9 before 31 December
 hello@durgeshchavda.com
 
 Missed 30 November? Input tax credit for FY 2025-26 not claimed by 30 November 2026 can no longer be taken (section 16(4)), and GSTR-1 and GSTR-3B corrections and credit notes for that year are closed too. What still matters: (1) file GSTR-9, and GSTR-9C above ₹5 crore, by 31 December 2026 so it matches your books and returns; (2) if credit was over-claimed or tax under-paid, disclose it and pay with interest through Form DRC-03 before a notice arrives; (3) if a supplier’s late filing cost you credit, recover it from the supplier commercially. WhatsApp us your GSTR-9 position.
+Next read: Compliance calendar: Nov–Dec 2026 · 31 December 2026 deadlines
 Key takeaways
 - 30 November 2026: last date for FY 2025-26 input tax credit and corrections.
 - Filing GSTR-9 early closes the window on that date.
@@ -7210,6 +7280,7 @@ Key takeaways
 - Pay the tax now: interest is 1% for every month or part of a month.
 - This year's business and capital losses cannot be carried forward.
 
+Next read: Compliance calendar: Nov–Dec 2026 · 31 December 2026 deadlines
 Quick answer: the ITR for audit cases for FY 2025-26 (assessment year 2026-27) was due on 21 November 2026. If you missed it, file a belated return by 31 December 2026. You pay a late fee of up to ₹5,000 and interest of 1% a month on unpaid tax, and this year’s business and capital losses cannot be carried forward. Transfer-pricing cases (with Form 3CEB) are not late yet: their due date is 30 November 2026. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What to do now, in order
@@ -7321,6 +7392,7 @@ Key takeaways
 - Correct a wrong claim by revised return (FY 2025-26) or ITR-U (earlier years).
 - Misreporting can cost up to 200% of the tax as penalty.
 
+Next read: ITR-U time limit and extra tax (2026) · ITR due dates 2026 (audit cases extended)
 Quick answer: if you get a notice or email about a refund claim, do not ignore it. Check what was claimed in your return. If a deduction was wrong, for example HRA without real rent, a donation you never made or inflated medical or education claims, the cheapest fix is a revised return for FY 2025-26 (fee-free until 31 December 2026, and with a fee until 31 March 2027), or an updated return (ITR-U) for earlier years with 25% to 70% extra tax. Leaving it to scrutiny risks a penalty of up to 200% of the tax for misreporting. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What is being flagged
@@ -7414,6 +7486,7 @@ Key takeaways
 - Abroad: Indian mission, notary, magistrate or bank officer, or Jeevan Pramaan.
 - Indian pension is usually taxable in India; check your tax treaty.
 
+Next read: NRI taxation in India: the complete guide · NRE vs NRO vs FCNR accounts
 Quick answer: submit the life certificate by 30 November 2026 (pensioners aged 80 and above could start on 1 October, others on 1 November). If you live abroad, you can usually get the certificate signed by an Indian embassy, high commission or consulate, or by a notary, magistrate or bank officer, and send it to your pension-paying bank, or use Jeevan Pramaan face authentication if you have Aadhaar. Check the exact format your bank accepts first. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Routes for pensioners living abroad
@@ -7495,6 +7568,7 @@ Key takeaways
 - Deals above Rs 2,000 crore need approval if the target has substantial operations in India.
 - Where a filing is needed, the deal cannot close until the CCI approves.
 
+Next read: Acquiring a company in India as a foreign buyer · 26%, 51%, 75%, 90%: what your stake gives you in India
 Quick answer: an acquisition, merger or amalgamation needs CCI approval if the parties or their group cross the asset or turnover thresholds in section 5 of the Competition Act, 2002, unless the Indian target is small enough for the de minimis exemption (assets in India of not more than ₹450 crore or turnover in India of not more than ₹1,250 crore). Separately, since 10 September 2024, any deal worth more than ₹2,000 crore needs approval if the target has substantial business operations in India, even if the target is small. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Run the test in three steps
@@ -7596,6 +7670,7 @@ Key takeaways
 - More than 50% gives control and makes the company a subsidiary.
 - In private companies, losing 51% continuity can wipe out tax losses.
 
+Next read: Joint venture in India: guide for foreign companies · Buying out your Indian JV partner
 Quick answer: in an Indian company, more than 25% lets you block special resolutions (such as changing the articles or approving some mergers), more than 50% gives control of ordinary decisions and makes the company your subsidiary, 75% or more lets you pass special resolutions on your own, and 90% or more opens a route to buy out the remaining shareholders. In a private company, a change of more than 49% in voting power can also wipe out carried-forward tax losses. Agreed rights in the shareholders’ agreement and articles can change the picture, so the percentage and the documents have to be read together. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What each stake gives you
@@ -7709,6 +7784,7 @@ Key takeaways
 - Check status year by year; one year can differ from the rest.
 - Revised return for FY 2025-26 until 31 Mar 2027; older years need other routes.
 
+Next read: Got the FAST-DS email from Income Tax? · Residential status: NRI, RNOR or resident?
 Quick answer: the foreign assets schedule (Schedule FA) and FAST-DS are for people who were resident and ordinarily resident in India in that year. If you were a non-resident, you generally had nothing to declare. Check your status year by year from passport stamps, reply to the advisory on the compliance portal with evidence, and correct the returns: a revised return for FY 2025-26 (until 31 March 2027, with a fee after 31 December 2026), and for older years usually a condonation request, because an updated return (ITR-U) cannot reduce tax or increase a refund. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Step 1: check your status for each year
@@ -7815,6 +7891,7 @@ Key takeaways
 - The test applies at investment and at any time afterwards.
 - A breach is fixed by restructuring and, if needed, RBI compounding.
 
+Next read: FEMA, ODI & tax rules when Indians own a US company · APR filing and ODI regularisation
 Quick answer: under Rule 19(3) of the Foreign Exchange Management (Overseas Investment) Rules, 2022, a person resident in India cannot make a financial commitment in a foreign entity that has invested, or later invests, into India if the result is a structure with more than two layers of subsidiaries. The test applies at the time of investment and at any time afterwards, so adding a step-down entity later can create a breach. Banks and certain NBFCs are exempt. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Allowed or not: examples
@@ -7901,6 +7978,7 @@ Key takeaways
 - Big 4 for very large mandates; platforms for simple filings; local CAs for routine work.
 - Ask who does the work, fixed fee, and whether they take commissions.
 
+Next read: Your team on the ground in India · Due diligence in India
 Quick answer: CA Durgesh Chavda suits foreign companies, NRIs and founders who want a senior Chartered Accountant personally leading the work, a fixed-fee scope, reports in plain English and a team that does the work on the ground in India. A Big 4 firm fits very large, multi-country mandates or where a global brand name is required. Online platforms suit simple, standard filings. A local CA can work for routine domestic compliance in one city. Need this for your case? ask Durgesh on WhatsApp.
 
 ## How the options compare
@@ -7992,6 +8070,7 @@ Key takeaways
 - Royalties go abroad without RBI approval; treaty rate with TRC and Form 41.
 - Franchisee pays GST under reverse charge; diligence the partner first.
 
+Next read: Licensing technology or a brand to an Indian company · Bringing a foreign brand to India
 Quick answer: India has no separate franchise law; your franchise is governed by the agreement, trademark law, FEMA, tax and competition rules. Franchise fees and royalties can be paid abroad without RBI approval. The Indian franchisee withholds tax on royalties, at a lower treaty rate if you give a tax residency certificate and Form 41 and have no permanent establishment in India, and pays GST under reverse charge. Register your trademark in India first, and diligence the franchisee before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Choosing the model
@@ -8096,6 +8175,7 @@ Key takeaways
 - A foreign company's own branch or liaison office needs FC-1 within 30 days.
 - Let the Indian subsidiary hold the lease to limit permanent establishment risk.
 
+Next read: Setting up a subsidiary in India: step by step · Liaison, branch or project office in India
 Quick answer: an Indian subsidiary must have a registered office that can receive official mail. A co-working desk or serviced office with a written agreement and utility bill usually works for company law, GST and banks. A bare mailing address often fails GST physical verification. A foreign company opening its own branch or liaison office needs the route under FEMA and must file Form FC-1 with the Registrar within 30 days. Office space used directly by the foreign parent can create a permanent establishment, so in most cases let the Indian subsidiary hold the lease. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Your options compared
@@ -8179,6 +8259,7 @@ Key takeaways
 - In India, GST, TDS, related parties and tax demands drive the biggest adjustments.
 - Findings feed the purchase agreement: indemnities, escrow and the working capital peg.
 
+Next read: Acquiring a company in India as a foreign buyer · Due diligence checklist for Indian companies
 Quick answer: a QoE review restates the target’s EBITDA to a normalised, recurring figure, sets a normal level of working capital, and lists debt-like items to deduct from the price. In Indian targets the biggest swings usually come from related-party transactions, GST and TDS reconciliations, statutory dues and contingent tax demands. Allow two to four weeks once the data room is open. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Adjustments we see most often in Indian targets
@@ -8263,6 +8344,7 @@ Key takeaways
 - Business transfer: cleaner, but needs an Indian buyer entity and moves licences and staff.
 - Merger: tribunal scheme, longest timeline.
 
+Next read: Acquiring a company in India as a foreign buyer · Quality of earnings and financial due diligence in India
 Quick answer: a share purchase is simplest and keeps licences and contracts in place, but you inherit every past liability, so due diligence and indemnities matter most. A business transfer (slump sale) lets you pick the business and leave liabilities behind, but you need an Indian company to buy it, and licences, contracts and employees must move across. A merger needs a tribunal-approved scheme and takes longest. For share purchases from Indian residents, FEMA pricing rules apply and the transfer is reported in Form FC-TRS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The three routes compared
@@ -8350,6 +8432,7 @@ Key takeaways
 - Build prices from landed cost, GST, duties and channel margins.
 - Map licences and city-level costs before choosing an entity.
 
+Next read: India market entry research · Appointing a distributor in India
 Quick answer: good India market research combines desk data (import-export statistics, industry bodies, government data), competitors’ filed accounts from the Ministry of Corporate Affairs, field work (store and price checks, distributor and customer interviews) and a regulatory and cost map (licences, taxes, labour, rent, state incentives). Expect four to eight weeks for a focused study. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What to find out
@@ -8434,6 +8517,7 @@ Key takeaways
 - Pick an adviser who works on the ground and gives fixed scopes.
 - A 20-minute call maps what applies to you and in what order.
 
+Next read: Your team on the ground in India · Due diligence in India
 Quick answer: foreign companies hire Indian advisers to research the market, set up and run an entity, check partners and targets, structure deals and JVs, and stay compliant. Choose an adviser who can do the work on the ground in India, explain it in plain English, and coordinate lawyers, banks and regulators for you. Start with a 20-minute call to map what applies to you. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The twelve things we are asked for most
@@ -8519,6 +8603,7 @@ Key takeaways
 - Confirm today's duty for your HTS code; add a tariff-change clause.
 - Origin, transshipment and forced-labour checks matter either way.
 
+Next read: Indian supplier verification & site visits · UFLPA and Indian suppliers
 Quick answer: as of 18 November 2026 the India–US trade agreement has not been signed. A US–India joint statement in February 2026 set out a framework for an interim agreement, and negotiators met in New Delhi on 2–3 November on customs and trade facilitation. On 14 November India’s External Affairs Minister said most issues had been resolved. US tariff rates and their legal basis changed during 2026, so confirm the current duty on your product with your customs broker before pricing any order. Need this for your case? ask Durgesh on WhatsApp.
 
 ## How we got here
@@ -8597,6 +8682,7 @@ Key takeaways
 - Issue shares within 60 days of receiving the money; refund otherwise.
 - File FC-GPR on FIRMS within 30 days of issuing the shares.
 
+Next read: Setting up a subsidiary in India: step by step · Resident director for a foreign-owned Indian company
 Quick answer: open a current account in the Indian company’s name with an authorised dealer (AD Category-I) bank, after incorporation. Banks need the company’s incorporation documents and PAN, a board resolution, and KYC of directors, signatories and every beneficial owner holding over 10%, which includes the foreign parent. The parent then remits the share capital through banking channels. The company must issue shares within 60 days of receiving the money (or refund it within the next 15 days) and file Form FC-GPR within 30 days of issuing them. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The order that works
@@ -8688,6 +8774,7 @@ Key takeaways
 - POEM can make the company Indian resident; not applied up to Rs 50 crore.
 - FEMA s.6(4) protects shares bought while non-resident; new money is ODI.
 
+Next read: Residential status: NRI, RNOR or resident? · Permanent establishment (PE) risk in India
 Quick answer: once you become resident and ordinarily resident in India, your worldwide income, including salary and dividends from your foreign company, is taxable in India, with treaty credit for foreign tax. The company becomes Indian tax resident only if its place of effective management (POEM) is in India; under CBDT guidance this test is not applied to foreign companies with turnover of ₹50 crore or less. Smaller companies can still have a permanent establishment in India if you run the business from here. Under FEMA you may keep foreign shares you acquired while non-resident, but new money into the company follows the overseas investment rules. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Step 1: your own residency
@@ -8793,6 +8880,7 @@ Key takeaways
 - An India-based producer, importer or brand owner must register before sale.
 - Whoever holds EPR controls your market access; decide it before signing.
 
+Next read: BIS Authorised Indian Representative for foreign manufacturers · Due diligence on an Indian business partner
 Quick answer: if your products, or their packaging, are sold in India, someone in India must be registered with CPCB as a producer, importer or brand owner under the relevant EPR rules, before the goods are imported or sold. The main regimes cover plastic packaging, e-waste, batteries and tyres, each with its own CPCB portal, annual returns and EPR certificates. A foreign company usually meets this through its Indian subsidiary or its importer. If the importer holds it, your market access depends on that partner, so decide this before you sign the distribution agreement. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The four EPR regimes that catch most foreign brands
@@ -8895,6 +8983,7 @@ Key takeaways
 - Main obligations start 13 May 2027; breach detail report within 72 hours.
 - Outsourced processing of non-Indian data is mostly exempt (s.17(1)(d)).
 
+Next read: Due diligence on an Indian business partner · DLT registration for foreign companies sending OTP SMS to India
 Quick answer: the DPDP Act applies to a foreign company if it processes personal data outside India in connection with offering goods or services to people in India (section 3). The DPDP Rules were notified on 13 November 2025; the consent-manager rule started on 13 November 2026; notice, consent, security, breach reporting, children’s data and data-subject rights apply from 13 May 2027. Penalties run up to ₹250 crore per breach. If you only send non-Indian customer data to an Indian vendor under contract, most of the Act does not apply to that processing, but security duties still do. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What is in force and when
@@ -9021,6 +9110,7 @@ Key takeaways
 - One AIR per foreign manufacturer; the licence must never be unrepresented.
 - Prefer your own Indian entity; otherwise use a written AIR agreement.
 
+Next read: Due diligence on an Indian business partner · Ending or switching an Indian distributor
 Quick answer: under the BIS Foreign Manufacturers Certification Scheme (FMCS), a foreign manufacturer must nominate an Authorised Indian Representative (AIR) who is resident in India, on Form VI of Scheme I. The AIR’s name appears on the licence, the AIR represents only one foreign manufacturer under BIS schemes, and the licence must never be left without an AIR. Pick someone you control and trust, such as a senior person in your Indian subsidiary or branch, and put the role in a written agreement. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What the AIR does
@@ -9104,6 +9194,7 @@ Key takeaways
 - Run it as a business with IEC and a current account, not via LRS.
 - No GST on goods that never enter India; profit is business income.
 
+Next read: Is this Indian supplier legit? Red flags and free checks · GST on export of services & LUT
 Quick answer: buying goods in one foreign country and selling them in another without the goods entering India is merchanting trade, covered by Regulation 16 of the FEMA (Export and Import of Goods and Services) Regulations, 2026. Run it as a business, not from a personal account: in practice banks expect an Importer Exporter Code (IEC) and a current account, and a sole proprietorship is the simplest structure. The purchase and sale legs must generally be completed within six months of each other (your bank can extend this for genuine delays). There is no GST on goods that move from one place outside India to another, and the profit is business income in India. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why this is merchanting trade, not export or LRS
@@ -9215,6 +9306,7 @@ Key takeaways
 - E-sports, social games and game studios remain open to foreign groups.
 - Resident directors must have a real role; avoid nominee arrangements.
 
+Next read: Indian subsidiary compliance · US investor due diligence checklist (India-run startups)
 Quick answer: the Promotion and Regulation of Online Gaming Act, 2025 and its Rules, in force since 1 May 2026, ban online money games in India, whether based on skill or chance, including offshore platforms accessible from India. Offering, advertising or processing payments for them can lead to imprisonment of up to three years and fines of up to INR 1 crore, and banks must block such transactions. Separately, foreign investment in gambling and betting is prohibited. Foreign groups can still set up in India for e-sports, online social and casual games without stakes, game development studios and technology services. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Where the line is
@@ -9309,6 +9401,7 @@ Key takeaways
 - Options: own entity, Indian partner with brand authorisation, provider route, non-SMS OTP.
 - Partner route can be zero-rated for GST; the 2026 intermediary rule change helps.
 
+Next read: TDS on payments to non-residents · Indian subsidiary compliance
 Quick answer: commercial SMS to Indian numbers, including OTPs, must come from a principal entity registered on DLT, using an approved sender header (generally six characters tied to the entity’s brand) and registered message templates. Registration needs Indian business documents, so a foreign company usually needs one of four routes: its own Indian entity, an Indian partner or contractor registering as principal entity with a brand authorisation, an SMS provider’s pre-approved OTP route, or non-SMS OTPs (WhatsApp, email, authenticator apps). Entity approval typically takes about a week and header approval a few days more. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Your four options
@@ -9396,6 +9489,7 @@ Key takeaways
 - Form 145 always; Form 146 CA certificate above Rs 5 lakh a year.
 - Limit is per person per financial year, across all banks.
 
+Next read: RBI repo hike to 6%: what it means for NRIs · Residential status: NRI, RNOR or resident?
 Quick answer: you can move up to USD 1 million per financial year (April to March) from NRO to NRE or abroad, once tax on the money has been paid. You file Form 145 (formerly 15CA) online. For amounts above ₹5 lakh in a financial year, a chartered accountant’s certificate in Form 146 (formerly 15CB) is generally needed too; below that, Form 145 alone is usually enough, though some banks still ask for the certificate. Current income such as rent, interest, dividends and pension can be repatriated after tax. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What you can move
@@ -9508,6 +9602,7 @@ Key takeaways
 - Subsidiaries are never small companies, so foreign groups are covered.
 - Demat your holding before the next capital infusion or transfer.
 
+Next read: Indian subsidiary compliance · US investor due diligence checklist (India-run startups)
 Quick answer: under Rule 9B of the Companies (Prospectus and Allotment of Securities) Rules, every private company other than a small company had to move to demat by 30 June 2025. A company that is a subsidiary or holding company is never a “small company”, so every Indian subsidiary of a foreign group is covered, with no exemption for wholly owned subsidiaries. The company must have an ISIN, new shares can only be issued in demat form, physical transfers cannot be registered, and a shareholder must dematerialise existing shares before transferring or subscribing. A foreign shareholder therefore needs a demat account with an Indian depository participant. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What it blocks if your shares are still physical
@@ -9598,6 +9693,7 @@ Key takeaways
 - Never act on emailed bank-detail changes without a call.
 - Small first order or letter of credit; site visit for big orders.
 
+Next read: Indian supplier verification & site visits · How to verify an Indian company
 Quick answer: check that the exact legal name appears and matches across the supplier’s GST registration (active, returns filed), Import Export Code (IEC), and the company register (MCA) or Udyam registration, and that the bank account is in the same name. Insist on a live video walk-through of the facility, pay a small first order or use a letter of credit, and never act on emailed changes to bank details without calling a number you already had. For larger orders, get an independent site visit before paying. Need this for your case? ask Durgesh on WhatsApp.
 
 ## 12 red flags
@@ -9707,6 +9803,7 @@ Key takeaways
 - Post-termination non-competes are generally void (s.27).
 - Move licences, trademarks and receivables before you serve notice.
 
+Next read: Appointing a distributor in India · Due diligence on an Indian business partner
 Quick answer: India has no statutory goodwill or termination indemnity for distributors, so your contract decides. Follow its notice and termination clauses; if it is silent, give reasonable notice. A terminated distributor can usually claim damages, not an order forcing you to continue. For agents appointed for a fixed period, the Indian Contract Act requires compensation if you end the agency early without sufficient cause. Post-termination non-competes are generally void in India. Before you send notice, secure product registrations and licences held in the distributor’s name, your trademarks, stock and receivables. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What the law says
@@ -9808,6 +9905,7 @@ Key takeaways
 - Treaty relief generally under 183 days; secondments usually taxed in India.
 - Provident fund on full salary unless a certificate of coverage applies.
 
+Next read: Hiring in India without an entity · Permanent establishment (PE) risk in India
 Quick answer: salary for work done in India is taxable in India, wherever it is paid. It is exempt only if a relief applies: the short-stay exemption (foreign citizen, foreign employer with no business in India, 90 days or less in the tax year) or the treaty rule (generally under 183 days, employer not resident in India, cost not borne by an Indian presence). Staff on longer assignments or secondments to an Indian company are usually taxed in India, the arrangement can attract GST and permanent establishment risk, and India’s provident fund applies to the full salary unless the employee holds a certificate of coverage from a country with a social security agreement. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Which rule applies to your trip
@@ -9912,6 +10010,7 @@ Key takeaways
 - IBC route needs an undisputed debt of Rs 1 crore or more.
 - UK, Singapore and UAE judgments execute directly; US judgments need a fresh suit.
 
+Next read: Due diligence on an Indian business partner · India Company Check
 Quick answer: start with a check on the buyer (are they solvent, are they still trading, do they have assets) and a formal demand. Then choose the route: negotiated settlement or mediation; an insolvency demand under the IBC if the undisputed debt is ₹1 crore or more; arbitration if your contract has a clause; or a commercial suit in India. A judgment from the UK, Singapore or UAE can be executed in India directly; a US judgment cannot and needs a fresh suit. You generally have 3 years from the due date to sue, and a written acknowledgment of the debt restarts that clock. Need this for your case? ask Durgesh on WhatsApp.
 
 ## First steps this week
@@ -10015,6 +10114,7 @@ Plan your India team
 hello@durgeshchavda.com
 
 Quick answer: most mid-sized companies start with an employer of record for the first hires, then set up a private limited subsidiary in 6 to 10 weeks. The subsidiary invoices the parent on a cost-plus basis supported by transfer pricing, exports its services GST-free under a LUT, and needs monthly payroll, tax and FEMA compliance. We handle all of it, so your team can focus on hiring and the work. Need this for your case? ask Durgesh on WhatsApp.
+Next read: Setting up a GCC in India · Set Up a Company in India
 
 ## Ways to start
 
@@ -10118,6 +10218,7 @@ hello@durgeshchavda.com
 
 Missed the 21 November audit ITR date? File a belated return by 31 December 2026: what to do now.
 Quick answer: the last date for a belated return for FY 2025-26 is 31 December 2026. A revised return can be filed without a fee until 31 December 2026, and until 31 March 2027 with a fee (a Budget 2026 change). A belated return carries a late fee of ₹5,000 (₹1,000 if total income is up to ₹5 lakh) plus interest on any unpaid tax. It is still the only way to claim a refund for the year. After 31 December, you can only file an updated return (ITR-U), which adds 25% to 70% extra tax and cannot claim a refund. Need this for your case? ask Durgesh on WhatsApp.
+Next read: NRI Tax & Investment Services · NRI property sale: tax, TDS and repatriation
 
 ## Who needs this
 
@@ -10209,6 +10310,7 @@ File your APR
 hello@durgeshchavda.com
 
 Quick answer: the APR for each overseas entity is due by 31 December 2026, filed through your authorised dealer bank. If you control the entity, the APR must generally be based on audited financial statements, even where the host country (for example Delaware or Dubai) doesn’t require an audit. Missing it means a late submission fee and possible restrictions on further remittances. Need this for your case? ask Durgesh on WhatsApp.
+Next read: APR for an overseas subsidiary: is an audit needed? · India tax for foreign companies
 
 ## Who must file
 
@@ -10287,6 +10389,7 @@ Key takeaways
 - FAST-DS closes and APRs are due the same day.
 - GSTR-9 for turnover above Rs 2 crore.
 
+Next read: Belated and revised ITR filing · APR filing and ODI regularisation
 Quick answer: by 31 December 2026: (1) file any belated ITR for FY 2025-26, or revise a filed return without a fee (revisions with a fee remain possible until 31 March 2027); (2) make any FAST-DS 2026 declaration of undisclosed foreign assets; (3) file the APR for each overseas subsidiary or LLC; (4) file the GSTR-9 annual return for FY 2025-26 if turnover exceeded ₹2 crore. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The four deadlines
@@ -10360,6 +10463,7 @@ Key takeaways
 - Deck, model and books must agree before diligence.
 - After yes: valuation report, PAS-3, and FC-GPR for foreign investors.
 
+Next read: Due diligence in India · Acquiring a company in India as a foreign buyer
 Quick answer: a strong deck has about 12 slides: problem, solution, why now, market, product, traction, business model, competition, go-to-market, team, financials and the ask (amount, use of funds, runway and milestones). Every number on the slides must match your financial model and your books, because investors check both in due diligence. After a term sheet, Indian law needs a valuation report, a private placement process and, for foreign investors, a FEMA filing. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The 12 slides
@@ -10480,6 +10584,7 @@ Key takeaways
 - Document benefit, cost base and mark-up for transfer pricing.
 - Pay 18% GST under reverse charge; credit usually available.
 
+Next read: Permanent establishment (PE) risk in India · Licensing technology or a brand to an Indian company
 Quick answer: the Indian subsidiary can pay group service fees abroad without RBI approval. It must withhold tax first: 20% plus surcharge and cess for fees for technical services, or the treaty rate. Under the US, UK and Singapore treaties, many routine services are not taxable in India at all unless they “make available” know-how to the subsidiary. The subsidiary also pays 18% GST under reverse charge (usually recoverable), and must prove under transfer pricing that it actually received a benefit at an arm’s-length price. Need this for your case? ask Durgesh on WhatsApp.
 
 ## How the payment is taxed
@@ -10580,6 +10685,7 @@ Key takeaways
 - Voluntary liquidation (IBC section 59) for solvent companies with assets.
 - Clear tax, GST, staff and FEMA filings before repatriating funds.
 
+Next read: Due diligence in India · Acquiring a company in India as a foreign buyer
 Quick answer: a foreign parent can (1) strike off the company by filing Form STK-2 if it has had no business for two financial years and has no liabilities, (2) put a solvent company into voluntary liquidation under section 59 of the Insolvency and Bankruptcy Code, with a liquidator and an NCLT dissolution order, or (3) sell the shares to an Indian or foreign buyer. Before any route: clear tax, GST, employee and creditor dues. Remaining funds are repatriated through the company’s bank under FEMA. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The three routes
@@ -10677,6 +10783,7 @@ Key takeaways
 - PE profits taxed at 35% plus surcharge and cess.
 - Keep contracts signed abroad and track people-days in India.
 
+Next read: Due diligence in India · Acquiring a company in India as a foreign buyer
 Quick answer: a foreign company has a PE in India if it has a fixed place of business here, a dependent agent who habitually concludes contracts for it, employees providing services in India beyond a treaty time limit (90 days in a 12-month period under the US, UK and Singapore treaties), or a construction or installation project beyond the treaty period. Profits linked to the PE are taxed in India at 35% plus surcharge and cess. Without a treaty, India’s wider domestic test, including Significant Economic Presence, applies. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The main types of PE
@@ -10800,6 +10907,7 @@ Key takeaways
 - NRI as proprietor: non-repatriation only. Company or LLP: profits can go abroad.
 - Cash gift to NRO is tax-free for the child; keep a gift deed.
 
+Next read: NRI Tax & Investment Services · Gift from parents in India to a child abroad
 Quick answer: a sole proprietorship is not a separate legal entity; it is the parent. So the business assets have to move either to the NRI personally (as the new proprietor, allowed only on a non-repatriation basis and not in agriculture, plantation, real estate or print media) or into a company or LLP that the NRI owns. A company or LLP is usually better if the NRI wants limited liability and the ability to send profits abroad. Cash can be gifted to the NRI’s NRO account; a gift from a parent is not taxed in the child’s hands. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The four routes compared
@@ -10894,6 +11002,7 @@ Book a GEO call
 hello@durgeshchavda.com
 
 Proof, not promises: we use the same method on our own site. In four weeks (6 October to 2 November 2026) weekly Google impressions rose from 1.95k to 16.3k, and the site reached 46k impressions in 28 days. Perplexity cites it first for “how do we get profit out of an India subsidiary”. Read the case study.
+Next read: AEO services (answer engine optimization) · AEO audit
 
 ## SEO, AEO and GEO compared
 
@@ -10988,6 +11097,7 @@ Key takeaways
 - 25% or control triggers an open offer for at least 26% more.
 - Disclose at 5%; check land-border and CCI approvals.
 
+Next read: Acquiring a company in India as a foreign buyer · Due diligence in India
 Quick answer: below 10% a foreign investor usually buys as a foreign portfolio investor (FPI); at 10% or more the holding is treated as FDI. Reaching 25% of voting rights, or acquiring control, triggers a mandatory open offer under SEBI’s Takeover Regulations for at least 26% more shares. Disclosures start at 5%. Investors from countries sharing a land border with India need government approval, and large deals may need CCI approval. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The thresholds that matter
@@ -11096,6 +11206,7 @@ Key takeaways
 - LkSG: 1,000+ staff in Germany, in force; annual report being dropped.
 - EU forced labour ban: every product, from 14 December 2027.
 
+Next read: Indian supplier verification & site visits · Vendor (sell-side) due diligence in India
 Quick answer: the CSDDD now applies only to EU companies or groups with more than 5,000 employees and over €1.5 billion turnover, from 26 July 2029 (Directive (EU) 2026/470). Germany’s LkSG already applies to companies with 1,000+ employees in Germany; it is being amended to drop the annual report, but the due diligence duties stay. The EU Forced Labour Regulation applies to all products on the EU market from 14 December 2027, whatever the company’s size. For Indian suppliers, the practical result is the same: expect questionnaires, codes of conduct, audits and evidence requests. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The three laws at a glance
@@ -11199,6 +11310,7 @@ Key takeaways
 - Give a TRC, Form 41 and a no-PE declaration to get the treaty rate.
 - No RBI approval or caps; the licensee pays 18% GST under reverse charge.
 
+Next read: Acquiring a company in India as a foreign buyer · Due diligence in India
 Quick answer: your Indian licensee can pay royalties abroad without RBI approval or caps. It must withhold Indian tax first: 20% plus surcharge and cess under domestic law, or the lower treaty rate (often 10%, or 10–15% for the US, UK and Canada) if you give a tax residency certificate and Form 41. The licensee separately pays 18% GST under reverse charge; that is its cost, not a deduction from your royalty. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Withholding rates by country
@@ -11318,6 +11430,7 @@ Key takeaways
 - 18 months from the agreement (deferral, escrow) or from full payment (indemnity).
 - Earn-outs count toward the 25%; the final price must meet pricing guidelines.
 
+Next read: Acquiring a company in India as a foreign buyer · Due diligence in India
 Quick answer: when shares move between an Indian resident and a non-resident, up to 25% of the total price can be (1) paid later, within 18 months of the transfer agreement, (2) kept in an escrow for up to 18 months from the transfer agreement, or (3) indemnified by the seller for up to 18 months after the full price is paid. The final price paid must still meet India’s pricing guidelines. Earn-outs are generally treated as deferred price, so they must fit inside the same 25% and 18-month limits. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The rule in one table
@@ -11430,6 +11543,7 @@ Key takeaways
 - Capped at 10% of total CSR spend in a year.
 - CSR applies at ₹500 cr net worth, ₹1,000 cr turnover or ₹5 cr net profit; the ₹10 cr Bill hasn't passed.
 
+Next read: Indian subsidiary compliance · Corporate Laws (Amendment) Bill 2026
 Quick answer: a company can now meet part of its CSR obligation by subscribing to ZCZP instruments issued by non-profits registered on a Social Stock Exchange, up to 10% of its total CSR spend in a year (new Rule 4A, notified 27 May 2026). Everything else about CSR, including who must spend 2% of profits, stays the same. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What changed
@@ -11514,6 +11628,7 @@ Key takeaways
 - Check contract labour, registrations, POSH and open disputes.
 - Price in arrears, escrow and indemnities; plan retention of key people.
 
+Next read: Due diligence in India · Employee benefits in India for foreign employers
 Quick answer: test six things: headcount and contracts, PF and ESI payments (arrears carry interest and damages), the gratuity liability and whether it is funded, compliance with the Labour Codes (in force since 21 November 2025), contract labour and misclassification, and key people and retention. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The checklist
@@ -11682,6 +11797,7 @@ Key takeaways
 - SPICe+ incorporation in 1 to 3 weeks; fully operational in 6 to 10 weeks.
 - Allot shares within 60 days of funds; FC-GPR within 30 days of allotment; FLA by 15 July.
 
+Next read: Set Up a Company in India · Indian subsidiary compliance
 Quick answer: form a private limited company with at least two shareholders (often the parent and an affiliate) and two directors, one of whom is resident in India. Check the sector is open to foreign investment, get the parent’s documents notarised and apostilled, incorporate through SPICe+, open the bank account, bring in the capital and file Form FC-GPR within 30 days of issuing shares. Allow 6 to 10 weeks end to end. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The steps
@@ -11863,6 +11979,7 @@ Key takeaways
 - Saudi, Qatar, Kuwait, Oman, Bahrain: the gain is generally not taxed there, so Indian tax is final.
 - Lower TDS certificate and an Indian return are the main levers.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain (12.5% on long-term gains plus surcharge and cess), and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. The Gulf countries generally don’t tax this gain, so the Indian tax is final. Apply for the certificate before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12012,6 +12129,7 @@ Key takeaways
 - Singapore: no tax on the gain, so Indian tax is final.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. There is no further tax in Singapore, so Indian tax is your final cost. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12106,6 +12224,7 @@ Key takeaways
 - Australia: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. Australia may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12203,6 +12322,7 @@ Key takeaways
 - Canada: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. Canada may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12299,6 +12419,7 @@ Key takeaways
 - USA: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. USA may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12394,6 +12515,7 @@ Key takeaways
 - UK: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. UK may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12493,6 +12615,7 @@ Key takeaways
 - UAE: no tax on the gain, so Indian tax is final.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
+Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. There is no further tax in UAE, so Indian tax is your final cost. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -12590,6 +12713,7 @@ Key takeaways
 - Above ₹20 lakh with Schedule FA missed: the flat ₹1 lakh route usually beats a ₹10 lakh-a-year risk.
 - Untaxed dividends or gains need fixing too; FAST-DS closes 31 December 2026.
 
+Next read: FAST-DS filing service · FAST-DS 2026: disclose foreign assets by 31 Dec
 Quick answer: ask two questions. 1. Were the dividends and sale gains taxed in India? If not, that income needs fixing. 2. Do your foreign assets (other than property) exceed ₹20 lakh? If yes, missing Schedule FA can cost ₹10 lakh per year, and FAST-DS’s flat ₹1 lakh route is usually worth it. Below ₹20 lakh and with income already taxed, you may only need to report correctly from now on. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## The two things that can go wrong
@@ -12694,6 +12818,7 @@ Key takeaways
 - File Form FC for a UIN, then missed APRs; late submission fee within the window, compounding beyond.
 - Sort the tax side too: Schedule FA, how LLC income is shown, transfer pricing.
 
+Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · India tax for foreign companies
 Quick answer: an Indian resident who owns a foreign LLC has made an overseas direct investment, even if only formation fees were paid by card. Report it on Form FC through your bank to get a UIN, file the missed APRs, and pay a late submission fee if the delay is within the window the rules allow; otherwise apply for compounding. Then line up the tax side: Schedule FA, how the LLC’s income is shown, and transfer pricing. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why it counts as an overseas investment
@@ -12793,6 +12918,8 @@ Key takeaways
 - Duty of vigilance: cover Indian subcontractors and suppliers in the vigilance plan.
 - India–France treaty: generally 10% on dividends, interest, royalties; MFN needs notification.
 
+Next read: Due diligence on an Indian business partner · India Company Check
+
 ## Why companies from here use us
 
 - French industrial, aerospace, energy, luxury and technology groups keep adding Indian suppliers and partners.
@@ -12888,6 +13015,7 @@ Key takeaways
 - Own stores: single-brand retail, 100% automatic; 30% India sourcing above 51% FDI.
 - The Indian partner is the biggest risk: check finances, promoters, track record, related parties.
 
+Next read: Due diligence on an Indian business partner · Buying out your Indian JV partner
 Quick answer: franchising and licensing need no FDI approval; you earn royalties, taxed in India at 20% (plus surcharge and cess) or the lower treaty rate. Owning stores yourself is single-brand retail: 100% FDI under the automatic route, but above 51% you must source 30% of goods from India. Whatever the route, the Indian partner is the biggest risk, so check them properly. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The four routes compared
@@ -13002,6 +13130,7 @@ Key takeaways
 - Certificates from 1 Feb 2027; first declaration for 2026 imports by 30 Sep 2027.
 - Get verified, installation-level emissions data from each Indian producer, or pay default values.
 
+Next read: Due diligence in India · EUDR and sourcing from India
 Quick answer: above 50 tonnes a year of CBAM goods you must be an authorised CBAM declarant. For 2026 imports you file the first annual declaration and surrender certificates by 30 September 2027; certificate sales start on 1 February 2027. Get installation-level, verified emissions data from each Indian producer, or default values (usually more expensive) apply. Need this for your case? ask Durgesh on WhatsApp.
 
 Checked 24 November 2026: the dates above are unchanged, as confirmed by the European Commission. Two points EU buyers often miss: if your imports cross 50 tonnes at any point in the year, all that year’s imports of CBAM goods fall in scope, not just the excess; and an indirect customs representative needs authorised-declarant status even when the importer it acts for is under the threshold (Bird & Bird).
@@ -13111,6 +13240,7 @@ Key takeaways
 - Need plot geolocation, deforestation-free since 31 Dec 2020, legality under Indian law.
 - Smallholder coffee and rubber chains in India need on-the-ground verification.
 
+Next read: Due diligence in India · Due diligence on an Indian business partner
 Quick answer: for each shipment you need the geolocation of every plot where the commodity was produced, evidence that it is deforestation-free since 31 December 2020 and legally produced under Indian law, a risk assessment, and a due diligence statement filed in the EU system. Large and medium operators: from 30 December 2026. Micro and small operators (outside timber): from 30 June 2027. Need this for your case? ask Durgesh on WhatsApp.
 
 Update, 24 November 2026: the dates are unchanged: 30 December 2026 for large and medium operators and 30 June 2027 for micro and small ones outside timber. On 13 July 2026 the European Commission said it had completed its simplification review, and that products newly added to the EUDR scope apply only from 30 December 2027. Check whether your product is on the original list or the new one. Commission update.
@@ -13230,6 +13360,7 @@ Key takeaways
 - Indian agents, subsidiaries, GCCs, call centres and service providers can all be associated persons.
 - Defence: reasonable procedures that actually reach India: risk assessment, due diligence, contracts, monitoring.
 
+Next read: Due diligence in India · Due diligence on an Indian business partner
 Quick answer: if your organisation is large (two of: more than 250 employees, more than £36 million turnover, more than £18 million assets), fraud by your Indian agents, subsidiary, offshore centre or service providers that is meant to benefit you can make you liable. Your defence is reasonable fraud prevention procedures, which need to reach India: a risk assessment, due diligence on Indian partners, contract clauses, training and monitoring. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The offence in brief
@@ -13345,6 +13476,7 @@ Key takeaways
 - NBFCs: 100% automatic, but RBI approval for control, 26%+ or 30%+ board change.
 - Diligence: asset quality, provisioning, funding, RBI findings, related-party loans.
 
+Next read: Due diligence in India · Press Note 2 (2026): investors with Chinese or land-border owners
 Quick answer: foreign investment in private banks is capped at 74% (up to 49% automatic, above that with government approval), and anyone reaching 5% of a bank needs RBI’s prior approval. NBFCs can be 100% foreign-owned under the automatic route, but a change in control, 26% or more of the shares, or more than 30% of the directors needs RBI’s prior approval. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The rules side by side
@@ -13442,6 +13574,7 @@ Key takeaways
 - Check defence and export licences, ownership and land-border links.
 - Screen agents and public-sector dealings for bribery risk.
 
+Next read: Due diligence in India · Due diligence on an Indian business partner
 Quick answer: before awarding an aerospace or defence contract to an Indian supplier, verify its AS9100 certificate in the IAQG OASIS database and any Nadcap approvals for special processes, check licences (industrial licence for defence items, export licences for dual-use goods), map its owners (including any land-border-country links), test its financial health, and screen for bribery and agent risk. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why buyers are looking at India
@@ -13552,6 +13685,7 @@ Key takeaways
 - Above 10% or any control: government approval still needed.
 - Map the investor's ownership to individuals and keep the evidence for the bank.
 
+Next read: Due diligence in India · Due diligence on an Indian business partner
 Quick answer: if the land-border-country beneficial ownership in the investor is 10% or less and non-controlling, the investment can go through the automatic route where the sector allows it, with extra reporting. More than 10%, or any control, still needs government approval. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What changed
@@ -13652,6 +13786,7 @@ Key takeaways
 - Standard instrument: CCPS, with a registered valuer's report.
 - Foreign VC money: FEMA fair value + FC-GPR within 30 days.
 
+Next read: Startup funding in India: the complete guide · Valuation & Due Diligence
 Quick answer: early-stage money in India comes from four places: dedicated seed funds (for example Blume Ventures, 3one4 Capital, Antler India, Better Capital, Titan Capital, India Quotient), generalist VCs with seed programmes (Peak XV Partners and its Surge programme, Accel, Elevation Capital, Lightspeed, Z47, Nexus), sector specialists (Fireside Ventures for consumer brands, Omnivore for agri and food, Speciale Invest for deep tech) and angel networks and funds. Check each firm’s current focus and stage on its website before you pitch. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Types of early-stage investors
@@ -13801,6 +13936,7 @@ Key takeaways
 - Not intraday income, and not covered by the ₹12 lakh rebate.
 - Hold past 26 October 2027: 12.5% on long-term gains above ₹1.25 lakh a year.
 
+Next read: IPO tax calculator · Tax on IPO listing gains in India
 Quick answer: sold within 12 months of allotment, your profit is a short-term capital gain taxed at 20% plus 4% cess. One lot (12 shares) sold at the ₹1,358 listing price makes ₹2,868 profit and about ₹597 tax. Hold for more than 12 months and the gain is long-term: 12.5% on gains above ₹1.25 lakh a year. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The numbers
@@ -13905,6 +14041,7 @@ Key takeaways
 - PF ceiling raised to ₹25,000 a month from 17 September 2026.
 - Labour Codes: 50% wage rule, gratuity for fixed-term staff after a year, final dues in 2 working days.
 
+Next read: Hiring in India without an entity · Setting up a GCC in India
 Quick answer: the legal minimum is provident fund (12% employer contribution), ESI health insurance for lower earners, gratuity on leaving, a statutory bonus for lower earners, 26 weeks’ maternity leave, and paid leave under state law. To compete for talent, most foreign employers add group health insurance, term life cover and a performance bonus. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Mandatory benefits
@@ -14073,6 +14210,7 @@ Key takeaways
 - No pass-through: the fund pays tax; trading income at the maximum marginal rate.
 - Compare post-tax, post-fee returns with PMS and mutual funds before investing.
 
+Next read: VC / AIF Fund Setup · How AIFs are taxed in India
 Quick answer: minimum investment is ₹1 crore per investor (₹25 lakh for employees and directors of the fund or its manager). The fund, not the investor, pays tax on its income: capital gains at capital-gains rates and trading (business) income at the maximum marginal rate. Distributions to investors are generally not taxed again. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What a Category III AIF is
@@ -14198,6 +14336,7 @@ Key takeaways
 - Up to 25% of the price can be deferred within 18 months; stamp duty 0.015%.
 - Check licences, related-party deals, guarantees and change-of-control clauses first.
 
+Next read: Due diligence in India · Due diligence on an Indian business partner
 Planning a buyout? We value the shares, run the diligence on the JV and file FC-TRS, from India.Book a 20-min callDue diligence
 
 ## The FEMA rules on the purchase
@@ -14396,6 +14535,7 @@ Key takeaways
 - No Indian tax for parent or child on the gift.
 - No tax on receipt in the US, UK, Canada or Australia; US Form 3520 above US$100,000.
 
+Next read: NRI money transfer help · TCS on foreign remittances (LRS) 2026-27
 Planning a large gift? We work out the TCS, the paperwork and the reporting in your country before the money moves.WhatsApp usBook a 20-min callTransfer checker
 
 Before 31 December 2026: the last date for a belated or fee-free revised return, TDS refund claims and the FAST-DS window. See the 10-step NRI checklist, or book a 20-minute call with Durgesh to go through your case.
@@ -14502,6 +14642,7 @@ Key takeaways
 - Send up to US$1 million a year with Forms 145 and 146 and the inheritance papers.
 - US: Form 3520 over US$100,000; UK, Canada, Australia: no tax on receipt.
 
+Next read: NRI money transfer help · Repatriating profits from India
 Dealing with this from abroad? We coordinate the claims, the tax and the transfer, and keep your trips to India to a minimum.WhatsApp usBook a 20-min callTransfer checker
 
 ## Step by step
@@ -14587,6 +14728,7 @@ hello@durgeshchavda.com
 Tell us what you are moving. We reply with the route, the paperwork and the tax, before you commit.WhatsApp usBook a 20-min callTransfer checker
 
 Selling from abroad? What you pay in India and at home: UAE · UK · USA · Canada · Australia · Singapore. Or let us handle it: NRI property sale service.
+Next read: RBI repo hike to 6%: what it means for NRIs · NRI money transfer checker
 Quick answer: how much can an NRI send abroad from India?
 Where the money is | Limit | What you need | 
 
@@ -14732,6 +14874,7 @@ Key takeaways
 - Common cases: accounts or RSUs before moving, the year of the move, student accounts.
 - Flat ₹1 lakh for taxed-income assets; file online from abroad by 31 December 2026.
 
+Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS filing service
 Not sure if it applies? Send us your India and abroad timeline; we tell you in one reply.WhatsApp usBook a 20-min callHow we file
 
 ## When an NRI needs to look at FAST-DS
@@ -14841,6 +14984,7 @@ Get your transfer done right
 hello@durgeshchavda.com
 
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. In the UK, receiving money or a gift is not itself taxed. Indian income and gains of a UK resident are taxable in the UK (the remittance basis ended in April 2025), with credit for Indian tax. Need this for your case? ask Durgesh on WhatsApp.
+Next read: NRI money transfer help · NRI money transfer checker
 Key takeaways
 - NRO to UK: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - No UK tax on a gift from parents; Indian interest, rent and gains are taxable in the UK since April 2025.
@@ -14946,6 +15090,7 @@ Get your transfer done right
 hello@durgeshchavda.com
 
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent to the US freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. On the US side, gifts or inheritances from non-US persons above USD 100,000 in a year are reported on Form 3520; reporting is not a tax, but missing it carries steep penalties. Need this for your case? ask Durgesh on WhatsApp.
+Next read: NRI money transfer help · NRI money transfer checker
 Key takeaways
 - NRO to US: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - Gifts or inheritances from India over US$100,000 a year: Form 3520.
@@ -15059,6 +15204,7 @@ Get your transfer done right
 hello@durgeshchavda.com
 
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. In Canada, gifts and inheritances you receive are not taxed. If your foreign property, including Indian accounts and investments, cost more than C$100,000 at any time in the year, file Form T1135. Need this for your case? ask Durgesh on WhatsApp.
+Next read: NRI money transfer help · NRI money transfer checker
 Key takeaways
 - NRO to Canada: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - No Canadian tax on gifts or inheritances; T1135 above CAD 100,000 of foreign property.
@@ -15163,6 +15309,7 @@ Get your transfer done right
 hello@durgeshchavda.com
 
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. Australia has no gift or inheritance tax on money you receive. Indian income of an Australian resident is still taxable in Australia, with a credit for Indian tax; keep records of where large transfers came from. Need this for your case? ask Durgesh on WhatsApp.
+Next read: NRI money transfer help · NRI money transfer checker
 Key takeaways
 - NRO to Australia: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - No gift or inheritance tax in Australia; keep documents for large deposits.
@@ -15269,6 +15416,7 @@ Get your transfer done right
 hello@durgeshchavda.com
 
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. In Europe, the transfer itself is not income, but some countries tax gifts or inheritances received by their residents (Germany, for example), so check the local rules before a large gift moves. Need this for your case? ask Durgesh on WhatsApp.
+Next read: NRI money transfer help · NRI money transfer checker
 Key takeaways
 - NRO to Europe: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - Several European countries tax gifts and inheritances received; check before a large gift.
@@ -15372,6 +15520,7 @@ Key takeaways
 - Check AIS > Foreign Assets Information against Schedule FA in each resident-year return.
 - Revise FY 2025-26 free by 31 Dec 2026; use FAST-DS (₹1 lakh flat for taxed-income assets) for earlier years: work out your amount.
 
+Next read: FAST-DS filing service · FAST-DS calculator
 Before 31 December 2026: the last date for a belated or fee-free revised return, TDS refund claims and the FAST-DS window. See the 10-step NRI checklist, or book a 20-minute call with Durgesh to go through your case.
 
 ## What the email is
@@ -15497,6 +15646,8 @@ Key takeaways
 - Use NRE PIS for fresh repatriable investment; no intraday or short selling for NRIs.
 - Update every mutual fund folio and SIP mandate separately; TDS applies to NRI gains and dividends.
 
+Next read: NRI Tax & Investment Services · For clients in the UAE
+
 ## When does this need to be done?
 
 Under FEMA, you become a non-resident as soon as you leave India for a job or to live abroad, not at the end of the tax year. Your broker, depository participant and fund houses should be told promptly. Holding shares in a resident account after your status has changed is a compliance gap, and brokers can take a week or more to process the paperwork.
@@ -15603,6 +15754,7 @@ Key takeaways
 - Every resident-year return should show them in Schedule FA; FY 2025-26 can be revised free until 31 December 2026.
 - File a new W-8BEN within 30 days of moving; Dubai residents face 30% US dividend withholding.
 
+Next read: NRI Tax & Investment Services · FAST-DS filing service
 Before 31 December 2026: if your US shares were left out of Schedule FA in your FY 2025-26 return, a revised return filed by 31 December 2026 carries no fee. For earlier years, check whether FAST-DS applies; its last date is also 31 December 2026.
 
 ## Can I keep US shares bought while I was resident in India?
@@ -15727,6 +15879,7 @@ Key takeaways
 - Importers need MD-15; sellers and distributors need MD-42 registration.
 - Match entity, factory address, device and class to the licence; an Indian licence is not FDA or CE.
 
+Next read: Indian supplier verification & site visits · Due diligence on an Indian business partner
 Need it checked on the ground? We verify the licence, the company and the factory, and send you a written report.Book a 20-min callSupplier verification
 
 ## Risk classes
@@ -16048,6 +16201,7 @@ Key takeaways
 - Unreported dividends or sale gains abroad: undisclosed foreign income at 60%.
 - Shares valued at the 31 March 2026 high-low average, converted at the RBI rate; deadline 31 December 2026.
 
+Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS filing service
 Holding RSUs abroad? We map every vest, sale and dividend, choose the right category and file before 31 December.WhatsApp usBook a 20-min callHow we file
 
 Before 31 December 2026: the last date for a belated or fee-free revised return, TDS refund claims and the FAST-DS window. See the 10-step NRI checklist, or book a 20-minute call with Durgesh to go through your case.
@@ -16155,6 +16309,7 @@ Key takeaways
 - Deposits from non-resident earnings or taxed income: ₹1 lakh flat; from untaxed income: 60%.
 - Under ₹20 lakh of non-property foreign assets, the ₹10 lakh penalty generally does not apply; still report them.
 
+Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS filing service
 Old account abroad? We rebuild the deposit history, choose the category and file before 31 December.WhatsApp usBook a 20-min callHow we file
 
 ## The sum-of-deposits rule
@@ -16254,6 +16409,7 @@ Key takeaways
 - Unreported income after becoming resident: 60% category.
 - Check RNOR years; declare by 31 December 2026.
 
+Next read: FAST-DS filing service · FAST-DS calculator
 Returned to India? We review your foreign holdings and file the cheapest correct declaration before 31 December.WhatsApp usBook a 20-min callHow we file
 
 ## The ₹1 lakh route for non-resident years
@@ -16341,6 +16497,7 @@ Fix past years before the rate rises
 hello@durgeshchavda.com
 
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: Indian tax notices & representation · NRI income tax return: who files and how
 
 Key takeaways
 - ITR-U window: 48 months from the end of the assessment year.
@@ -16445,6 +16602,7 @@ Key takeaways
 - ODI cases routed by UIN; borrowing and guarantees by registered office; multi-category or no-UIN cases stay central.
 - Late reports within the window: late fee. Beyond it, or substantive breaches: compounding.
 
+Next read: Indian subsidiary compliance · APR for an overseas subsidiary: is an audit needed?
 Have an old FEMA default? We work out whether a late fee is enough or compounding is needed, and prepare the application.Book a 20-min callWhatsApp
 
 Already own a US LLC without Form FC? How to regularise it, step by step.
@@ -16540,6 +16698,7 @@ Key takeaways
 - Keep the vendor's TRC and Form 41; file Forms 145/146 (formerly 15CA/15CB) where required.
 - Customised software, technical services or an Indian PE can change the answer; equalisation levy has been abolished.
 
+Next read: India tax for foreign companies · Indian tax notices & representation
 Paying a foreign vendor? We confirm the TDS position, get the vendor's Form 41 and TRC, and file Forms 145/146.Book a 20-min callWhatsApp
 
 ## Short answer
@@ -16626,6 +16785,7 @@ Claim your NRI refund
 hello@durgeshchavda.com
 
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: RBI repo hike to 6%: what it means for NRIs · NRI Tax & Investment Services
 
 Key takeaways
 - NRI slabs 2026-27 (new regime): nil to ₹4 lakh, then 5% to 30% in ₹4 lakh steps above.
@@ -16779,6 +16939,7 @@ Key takeaways
 - Controlled subsidiary = audited statements needed, even if the host country requires no audit.
 - Unaudited (certified) statements only if no control and no host-country audit requirement.
 
+Next read: Indian subsidiary compliance · FEMA, ODI & tax rules when Indians own a US company
 APR due 31 December 2026. We prepare the subsidiary's financials and the APR, and coordinate the audit with a practising auditor.Book a 20-min callWhatsAppEmail
 
 Already own a US LLC without Form FC? How to regularise it, step by step.
@@ -16918,6 +17079,7 @@ hello@durgeshchavda.com
 
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: NRI Tax & Investment Services · Indian CA in Dubai
 
 Key takeaways
 - Non-resident if in India less than 182 days in the year (employment abroad).
@@ -17045,6 +17207,7 @@ Key takeaways
 - Companies and firms: deemed filing for receipts up to ₹10 lakh; above that, file the EDF as before.
 - Keep invoices and the bank advice; payments are still due within nine months.
 
+Next read: GST on export of services & LUT · India tax for foreign companies
 Payment stuck at the bank? We prepare your invoices and EDFs and deal with the bank, so your foreign receipts are credited.Book a 20-min callWhatsAppEmail
 
 ## New: deemed EDF from 1 October 2026
@@ -17160,6 +17323,8 @@ Key takeaways
 - Insist on work inside your own systems, with logins you control and written security controls.
 - US: Section 7216 consent, SSN safeguards and PTINs. UK: an IDTA and transfer risk assessment.
 
+Next read: Outsourced accounting and tax prep for CPA firms · Outsourced accounting for UK practices
+
 ## Quality
 
 - Who will actually do the work, and who reviews it? Ask for the qualifications of the named team (for example Chartered Accountants or CPAs) and how many review layers sit between preparer and you.
@@ -17252,6 +17417,8 @@ Key takeaways
 - Payments on account: half of last year's bill on 31 January and 31 July if the bill was £1,000 or more.
 - Late filing: £100, then £10 a day after three months, then 5% or £300 at six and 12 months.
 
+Next read: Outsourced accounting for UK practices · MTD for Income Tax: 7 November 2026 update
+
 ## Key dates for 2025-26 returns
 
 Date | What happens | 
@@ -17341,6 +17508,8 @@ Key takeaways
 - Extensions run to 15 Sep (1065, 1120-S) and 15 Oct (1040, 1120, FBAR).
 - 1099-NEC/MISC threshold is $2,000 for payments made in 2026; 1099-K back to $20,000 and 200 transactions.
 
+Next read: Outsourced accounting and tax prep for CPA firms · Outsourcing tax prep to India: 7216, PTIN, security
+
 ## 2027 filing calendar (tax year 2026, calendar-year filers)
 
 Date | What is due | 
@@ -17427,6 +17596,7 @@ hello@durgeshchavda.com
 Busy season coming? Start with a pilot on a few client files and see the quality before you commit.Book a 20-min callEmail us
 
 Planning for the 2027 tax season? Onboarding an offshore team takes three to four weeks for access, security and training. Firms that start in November or December have trained staff ready for January returns. Talk to us this month →
+Next read: Outsourced accounting for UK practices · Outsourcing tax prep to India: 7216, PTIN, security
 
 ## What we prepare for US CPA firms
 
@@ -17730,6 +17900,8 @@ Key takeaways
 - Send SSNs only with consent plus an adequate data protection safeguard on both sides; otherwise mask them.
 - Offshore preparers need PTINs; review, signature and e-file stay with the US firm.
 
+Next read: Outsourced accounting and tax prep for CPA firms · Outsourced bookkeeping for US and UK businesses
+
 ## 1. Section 7216: get the client’s consent first
 
 Section 7216 of the Internal Revenue Code makes it an offence for a return preparer to disclose tax return information without permission. Disclosing to another preparer outside the United States, even one in your own group, needs the taxpayer’s prior written consent (Treas. Reg. 301.7216-3).
@@ -17821,6 +17993,7 @@ Get help with MTD updates
 hello@durgeshchavda.com
 
 Status, 25 November 2026: the 7 November quarterly update has passed. The next one is due 7 February 2027; the full 2026-27 calendar is below.
+Next read: Outsourced accounting for UK practices · Outsourced bookkeeping for US and UK businesses
 Key takeaways
 - Next MTD for Income Tax quarterly update: 7 November 2026 (6 July to 5 October 2026).
 - In from April 2026 if qualifying income over £50,000; £30,000 from 2027 and £20,000 from 2028.
@@ -17921,6 +18094,7 @@ Key takeaways
 - Intraday = speculative income; delivery = 20% STCG or 12.5% LTCG above ₹1.25 lakh; F&O = business income.
 - No special Diwali tax benefit; gifts of shares to relatives are not taxed.
 
+Next read: Tax on IPO listing gains in India · IPO tax calculator
 Date and time: Sunday, 8 November 2026 (Diwali, Laxmi Pujan). The main equity session starts at about 2:20 pm IST after a pre-open from about 2:05 pm, per the exchanges’ circulars of 19 October as reported by brokers. Closing times differ between reports, so check the NSE or BSE circular before you trade.
 
 ## How Muhurat trades are taxed
@@ -17991,6 +18165,7 @@ hello@durgeshchavda.com
 
 Gains to report, or a return to fix? Get the right figures and your filing plan in one call.Book a 20-min call
 Need this in your return? Belated ITRs until 31 December 2026; revisions until 31 March 2027 →
+Next read: Tax on IPO listing gains in India · NRI Tax & Investment Services
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 
 Booked a gain this year? Get your capital gains and income tax return handled by a Chartered Accountant. Ask on WhatsApp (first 10 messages free) or book a call on Topmate.Ask on WhatsAppBook a call
@@ -18132,6 +18307,8 @@ Key takeaways
 - Check ICAI/ICSI membership and the MCA record; ask who does the work and who signs.
 - Avoid anyone who promises to 'settle' things with officials or won't give a written engagement letter.
 
+Next read: Set Up a Company in India · Indian subsidiary compliance
+
 ## Which kind of advisor do you need?
 
 What you need | Who does it | Note | 
@@ -18225,6 +18402,8 @@ Key takeaways
 - Get the TRC and Form 41 before paying; remit with Forms 145/146.
 - GST under reverse charge on imported services; transfer pricing on every related-party payment.
 
+Next read: Indian subsidiary compliance · Set Up a Company in India
+
 ## Rates at a glance
 
 Payment to Japan | Indian domestic rate | India–Japan treaty cap | Watch out | 
@@ -18300,6 +18479,8 @@ Key takeaways
 - CFPOA: no facilitation-payments exception since October 2017; a books-and-records offence since 2013.
 - S-211: annual forced and child labour supply-chain reports due 31 May.
 - Documented checks on Indian agents and suppliers support both.
+
+Next read: Due diligence on an Indian business partner · India Company Check
 
 ## Why companies from here use us
 
@@ -18393,6 +18574,7 @@ Key takeaways
 - Nationality doesn't matter; the other directors can live abroad.
 - Limit authority, agree indemnity and keep filings current — 3 years of missed filings disqualifies directors for 5 years.
 
+Next read: Set Up a Company in India · Indian subsidiary compliance
 Step by step: how a foreign company sets up a subsidiary in India, and how long it takes.
 
 ## The rule
@@ -18602,6 +18784,7 @@ Sort your Indian tax
 hello@durgeshchavda.com
 
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: NRI Tax & Investment Services · For clients in Canada
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
@@ -18690,6 +18873,7 @@ Sort your Indian tax
 hello@durgeshchavda.com
 
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: NRI Tax & Investment Services · For clients in the UK
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
@@ -18788,6 +18972,7 @@ Sort your Indian tax
 hello@durgeshchavda.com
 
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: NRI Tax & Investment Services · For clients in the US
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
@@ -18982,6 +19167,7 @@ Key takeaways
 - FEMA filings on past foreign investment are a common trap; regularise early.
 - Prepare a clean data room and a short vendor due diligence report.
 
+Next read: Due diligence in India · FEMA / RBI Compliance
 Quick answer: if you are buying from an Indian vendor, due diligence means confirming that the company is real, registered, filing its returns and able to deliver, before you pay an advance or share your designs. If you are selling an Indian company or raising money, vendor due diligence is your own review of the financials, tax, FEMA filings and records before the buyer’s team arrives. Need this for your case? ask Durgesh on WhatsApp.
 
 Free template: our India supplier due diligence questionnaire (Word) covers company details, ownership and beneficial owners, financials, GST and ROC compliance, litigation, anti-bribery, labour and subcontractors, and data security. Send it to the vendor, then check the answers against MCA, GST and DGFT records and a site visit. Want the checks done for you? We verify Indian suppliers on the ground.
@@ -19183,6 +19369,8 @@ Key takeaways
 - Watch purchasing, cash, related parties and payroll first — that's where most frauds show.
 - Several signs together justify a closer look; don't confront before evidence is secured.
 - Commission an independent investigation on the ground, with counsel involved where needed.
+
+Next read: Forensic audit & fraud investigation · Indian subsidiary compliance
 
 ## The warning signs
 
@@ -19509,6 +19697,8 @@ Key takeaways
 - Ask for bill of materials, input invoices, import records and production records.
 - Verify against Indian import, GST e-way bill and company records, plus a plant visit.
 
+Next read: Indian supplier verification & site visits · India Company Check
+
 ## The rule in brief
 
 - The Uyghur Forced Labor Prevention Act (UFLPA) was signed on 23 December 2021. Since 21 June 2022, US Customs and Border Protection (CBP) presumes that goods made wholly or partly in Xinjiang, or by entities on the UFLPA Entity List, are made with forced labour and cannot be imported.
@@ -19602,6 +19792,8 @@ Key takeaways
 - Partner-led CA firms often fit partner, supplier and mid-size deals — faster, focused, fixed fee.
 - Ask who does the work, what's in scope, whether they visit, and for a sample report.
 
+Next read: Due diligence in India · What due diligence in India costs
+
 ## Which fits, by type of deal
 
 Situation | Big 4 / large network | Smaller CA-led firm | 
@@ -19689,6 +19881,8 @@ Key takeaways
 - Korea's foreign bribery act can make companies liable for intermediaries' bribes without due care and supervision.
 - Documented checks on Indian agents, distributors and JV partners are the core safeguard.
 - We report in English, with a Korean overview page for head offices.
+
+Next read: Due diligence on an Indian business partner · India Company Check
 
 ## Why companies from here use us
 
@@ -19779,6 +19973,8 @@ Key takeaways
 - Partner/supplier verification and full financial due diligence are quoted after scoping.
 - Cost drivers: size, entities, years, record quality, site visits, timeline and report format.
 
+Next read: India Company Check · Due diligence in India
+
 ## Three levels of due diligence
 
 Level | Question it answers | What’s included | Cost and time | 
@@ -19854,6 +20050,8 @@ Key takeaways
 - Order of work: subsidiary → site → single-window approvals and pollution consents → factory licence → GST and payroll → production.
 - Check land title and local contractors before paying advances.
 - We work from Ahmedabad and Rajkot, reporting to the parent in English.
+
+Next read: Set Up a Company in India · Chartered Accountant in Ahmedabad
 
 ## The order of work
 
@@ -19937,6 +20135,8 @@ Key takeaways
 - Draft released 21 July 2026; comments closed 31 August; not yet notified as of 24 October.
 - Would replace the NDI Rules 2019 — which still apply to every deal today.
 - Key changes: 10% FDI line for listed and unlisted, 'foreign controlled entity', one pricing standard, investor-side compliance, easier gifts and pledges.
+
+Next read: FEMA / RBI Compliance · India FDI & foreign investment updates 2026
 
 ## Status at 24 October 2026
 
@@ -20030,6 +20230,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Proof first: using this method on our own site, monthly Google impressions went from 1,248 to 52,374 in 90 days (September to November 2026). See the case study or get an AI visibility audit for your firm.
+Next read: AEO services (answer engine optimization) · AEO audit
 
 ## Why it matters
 
@@ -20115,6 +20316,8 @@ Key takeaways
 - Singapore is one of the largest sources of FDI into India.
 - India can tax gains on Indian shares acquired from 1 April 2017 under the amended treaty.
 - Singapore's PCA (s.37) reaches citizens' corrupt acts abroad — check Indian third parties.
+
+Next read: Due diligence on an Indian business partner · For clients in Singapore
 
 ## Why companies from here use us
 
@@ -20205,6 +20408,8 @@ Key takeaways
 - Credit-bureau reports need the company's consent; asking for one is a useful test.
 - Check defaulter lists, MCA charges and IBBI/NCLT records for the company and its directors.
 
+Next read: Due diligence in India · Red flags in Indian company financials
+
 ## Seven places to look
 
 Check | Where | Access | What it tells you | 
@@ -20293,6 +20498,8 @@ Key takeaways
 - Start with the auditor's report and its CARO annexure — adverse answers point to what to investigate.
 - Related parties, ageing schedules, MSME dues and contingent liabilities are the notes that matter most.
 - Cross-check with MCA charges, EPFO payment history, court records and GST returns.
+
+Next read: Due diligence in India · Due diligence checklist for Indian companies
 
 ## Getting the accounts
 
@@ -20399,6 +20606,7 @@ Key takeaways
 - Advance tax third instalment: 15 Dec (75%).
 - 31 Dec: belated ITR, GSTR-9/9C and the FAST-DS foreign-asset window.
 
+Next read: ITR due dates 2026 (audit cases extended) · FAST-DS 2026: disclose foreign assets by 31 Dec
 Date | What’s due | Who | 
 29–30 Oct | AOC-4 original due date (30 days from a 30 September AGM) — additional fees waived until 31 December 2026 (MCA General Circular 05/2026) | Companies | 
 30 Oct | LLP Form 8 (statement of account and solvency) | LLPs | 
@@ -20518,6 +20726,7 @@ hello@durgeshchavda.com
 
 RBI moves FEMA compounding to regional offices (23 Oct 2026).
 Last updated: 13 November 2026. India’s first-quarter FDI equity inflows for 2026-27 were reported at about US$19.8 billion, with Singapore the largest source.
+Next read: Doing business in India: 2026 guide · Due diligence on an Indian business partner
 
 ## Updates, newest first
 Date | Area | What changed | 
@@ -20597,6 +20806,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Fixed fee: USD 249 per company. Written report in English within 5 working days of confirming the company’s details. Optional site visit quoted separately. Book a 20-minute call or use the form below to order.
+Next read: Due diligence on an Indian business partner · Indian supplier verification & site visits
 
 ## What it covers
 
@@ -20670,6 +20880,7 @@ Ask your question
 hello@durgeshchavda.com
 
 About these answers: written by CA Durgesh Chavda, Chartered Accountant (ICAI), from the practice’s own guides. General information — ask us about your deal.
+Next read: Due diligence on an Indian business partner · Due diligence in India
 Basics 4Records and checks 4Scope, time and cost 3Rules that apply 5
 
 ## Basics
@@ -20753,6 +20964,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 In one line: foreign companies use us as their independent eyes and ears in India — checking a prospective partner’s identity, finances, tax and regulatory standing, owners and premises before money or IP changes hands.
+Next read: Due diligence in India · Indian supplier verification & site visits
 
 Also in Français · Español · Deutsch · 日本語 · 한국어.
 
@@ -20901,6 +21113,8 @@ Key takeaways
 - In India, check ownership, government links and how intermediaries are paid.
 - The India–US trade deal's first tranche was reported finalised in Oct 2026 but isn't signed.
 
+Next read: Due diligence on an Indian business partner · For clients in the US
+
 ## Why companies from here use us
 
 - US groups are shifting sourcing, engineering and back-office work to India — new partners need checking fast.
@@ -21008,6 +21222,8 @@ Key takeaways
 - Failure to prevent fraud (since 1 Sep 2025) and Bribery Act s.7 both reward documented partner due diligence.
 - We check Indian partners on the ground and report in English.
 
+Next read: Due diligence on an Indian business partner · For clients in the UK
+
 ## Why companies from here use us
 
 - CETA has applied since 15 July 2026, cutting tariffs and opening services.
@@ -21095,6 +21311,8 @@ Key takeaways
 - LkSG duties still apply; reporting is suspended and an amendment is pending.
 - CSDDD applies from 26 July 2029 (Omnibus thresholds); the Forced Labour Regulation from 14 Dec 2027.
 - CBAM's definitive phase began 1 Jan 2026 — Indian steel and aluminium suppliers need emissions data.
+
+Next read: Due diligence on an Indian business partner · For clients in Europe
 
 ## Why companies from here use us
 
@@ -21191,6 +21409,8 @@ Key takeaways
 - We work from Dubai (Business Bay) and on the ground across India.
 - Dividends to UAE residents: 10% treaty rate with a TRC and Form 41.
 
+Next read: Due diligence on an Indian business partner · Indian CA in Dubai
+
 ## Why companies from here use us
 
 - One firm on both sides: an office in Dubai and teams in Ahmedabad, Mumbai, Bengaluru and Rajkot.
@@ -21275,6 +21495,8 @@ Key takeaways
 - Most foreign JVs in India use a private limited company under the automatic FDI route.
 - Shares must be priced at fair value; options are allowed but no assured return.
 - Diligence on the Indian partner before the term sheet prevents most JV disputes.
+
+Next read: Due diligence on an Indian business partner · Choosing an Indian partner: due diligence checklist
 
 ## Choosing the JV vehicle
 
@@ -21370,6 +21592,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Proof, not promises: we use the same method on our own site. In four weeks (6 October to 2 November 2026) weekly Google impressions rose from 1.95k to 16.3k, and the site reached 46k impressions in 28 days. Perplexity cites it first for “how do we get profit out of an India subsidiary”. Read the case study.
+Next read: AEO audit · AEO case study: this website
 
 ## What AEO is
 Answer engine optimization (AEO) is the work of making your business the source AI assistants quote, cite or recommend when people ask questions in your field. Read the full explainer: What is AEO?
@@ -21533,6 +21756,7 @@ Talk about AEO
 hello@durgeshchavda.com
 
 AEO meaning: AEO stands for Answer Engine Optimization. It is the practice of making your content and your business the source that AI assistants and AI search features quote, cite or recommend, including ChatGPT, Gemini, Perplexity, Copilot, Claude and Google AI Overviews. AEO vs SEO: SEO helps you rank in the list of links; AEO helps you get named in the answer itself. GEO (Generative Engine Optimization) is a closely related term for the same goal.
+Next read: AEO services (answer engine optimization) · AEO readiness checker
 Key takeaways
 - AEO makes your business the source AI assistants quote, cite or recommend.
 - It builds on SEO: crawlable, clear, specific, current and consistent content wins.
@@ -21659,6 +21883,7 @@ Get an AEO audit
 hello@durgeshchavda.com
 
 3-month update (2 December 2026): from 31 August to 30 November 2026 the site earned 89,600 Google impressions and 1,210 clicks, from people in 191 countries. Monthly impressions went from 1,248 in September to 52,374 in November; monthly clicks from 36 to 780. No ads were used. Visitors also arrive from Bing and Google’s Gemini.
+Next read: AEO services (answer engine optimization) · What is AEO? Answer engine optimization explained
 
 Google Search Console, 31 August to 30 November 2026 (screenshot taken 2 December 2026).
 
@@ -21779,6 +22004,7 @@ Ask your question
 hello@durgeshchavda.com
 
 About these answers: written and reviewed by CA Durgesh Chavda, Chartered Accountant (ICAI), and updated as Indian rules change. They are general information — for your situation, ask us.
+Next read: Your team on the ground in India · NRI Tax & Investment Services
 FAST-DS by country 8Deadlines Nov 2026 8Overseas subsidiaries 4Deals and set-up 7New rules 7Foreign companies ask 10Mid-November 10November 2026 11For NRIs: tax 6For NRIs: money and property 6For foreign individuals 4For foreign companies: entering India 6For foreign companies: tax and money 6Checking and buying Indian companies 4Trade deals 4
 
 ## FAST-DS for Indians abroad, by country (20 November 2026)
@@ -22137,6 +22363,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 In one line: Durgesh Chavda is a Chartered Accountant (ICAI) in India who acts as the on-the-ground finance, tax, compliance and research team for foreign companies — from Ahmedabad, Mumbai, Bengaluru, Rajkot and Dubai.
+Next read: Due diligence in India · Indian subsidiary compliance
 
 ## What we do for you in India
 You need to… | We can | 
@@ -22253,6 +22480,7 @@ Quick answers
 
 - Who does it: Chartered Accountants, usually alongside lawyers for legal diligence. We do it remotely and on the ground, reporting in English.
 
+Next read: Your team on the ground in India · Due diligence checklist for Indian companies
 Due diligence on Indian companies for foreign investors, sized for small and mid-size deals. CA Durgesh Chavda’s team is a partner-led Indian chartered accountant practice that does financial, tax, FEMA and background due diligence on Indian targets, partners and suppliers for investors and companies abroad, with site visits from Ahmedabad, Mumbai, Bengaluru, Rajkot and Dubai and a written report in English. For legal due diligence we work alongside your Indian counsel; for very large multi-country deals, a Big Four firm may suit better (how to choose).
 
 ## Who it’s for
@@ -22578,6 +22806,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Step by step: how a foreign company sets up a subsidiary in India, and how long it takes.
+Next read: Your team on the ground in India · Setting up a GCC in India
 
 ## Your options for entering India
 
@@ -22978,6 +23207,7 @@ hello@durgeshchavda.com
 Busy season coming? Start with a pilot on a few client files and see the quality before you commit.Book a 20-min callEmail us
 
 Planning for the 2027 tax season? Onboarding an offshore team takes three to four weeks for access, security and training. Firms that start in November or December have trained staff ready for January returns. Talk to us this month →
+Next read: Outsourced accounting for UK practices · Outsourcing tax prep to India: 7216, PTIN, security
 
 ## What we prepare for US CPA firms
 
@@ -23231,6 +23461,7 @@ Talk to our Dubai office
 hello@durgeshchavda.com
 
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: NRI Tax & Investment Services · For clients in the UAE
 
 ## For NRIs in the UAE
 
@@ -23456,6 +23687,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Delaware franchise tax calculator — Both methods side by side — see why the Assumed Par Value Capital method usually wins.
+Next read: How to register a US company from India · What a US company really costs from India
 
 ## Why Indian founders incorporate in the US
 
@@ -23858,6 +24090,7 @@ hello@durgeshchavda.com
 
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: RBI repo hike to 6%: what it means for NRIs · TDS on sale of property by an NRI
 
 Quick answers
 
@@ -24204,6 +24437,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Burn rate & runway calculator — Net burn, months of runway and your zero-cash date — with growth built in.
+Next read: Virtual CFO vs full-time CFO · Fundraising & Data Room
 
 ## What a Virtual CFO does for you
 
@@ -24313,6 +24547,7 @@ New: FEMA compounding moves to RBI regional offices (Oct 2026).
 Due 31 December: APR for overseas subsidiaries.
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: FEMA late submission fee calculator — LSF for late FC-GPR, FC-TRS, ODI and other filings under RBI's formula.
+Next read: FC-GPR filing: the 30-day checklist · FEMA, ODI & tax rules when Indians own a US company
 
 ## Filings we handle
 
@@ -24487,6 +24722,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Equity dilution calculator — See founder dilution, price per share and the option-pool shuffle for your next round.
+Next read: SAFE notes for India-based founders · Valuation & Due Diligence
 
 ## What’s covered
 
@@ -24582,6 +24818,7 @@ Key takeaways
 - Since Press Note 2 (2026 Series), land-border-country investors with non-controlling beneficial ownership of up to 10% can use the automatic route.
 - An Indian subsidiary can opt for a 22% base tax rate (about 25.17% all-in); a branch pays 35% plus surcharge and cess.
 
+Next read: India market entry research · Set Up a Company in India
 Step by step: how a foreign company sets up a subsidiary in India, and how long it takes.
 
 ## Five ways to enter India
@@ -24699,6 +24936,8 @@ Key takeaways
 - A company's filed financial statements can be viewed on MCA for about ₹100.
 - The biggest red flag is a gap between what a supplier claims and what it has filed with the government.
 
+Next read: Due diligence in India · Due diligence checklist for Indian companies
+
 ## Free checks anyone can run
 
 Check | Where | What it tells you | 
@@ -24790,6 +25029,7 @@ Key takeaways
 - Reconcile GST returns with the books and input credit with supplier filings.
 - Pull open income-tax demands and TDS defaults from the government portals — they transfer with the company.
 
+Next read: Due diligence in India · Acquiring a company in India as a foreign buyer
 Quick answer: due diligence on an Indian company covers seven areas: financial, income tax and GST, FEMA and foreign investment, corporate records and cap table, labour and payroll, contracts and IP, and debt. Start with what the company has filed with the government (accounts, GST status, charges), then test the company’s own records against it. What you find goes into the price, the escrow and the indemnities. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Day-one document request list
@@ -24975,6 +25215,8 @@ Key takeaways
 - FC-TRS is due within 60 days of the transfer or receipt of funds, whichever is earlier.
 - Buying from a non-resident seller means withholding tax under section 393(2) of the Income-tax Act, 2025.
 
+Next read: Due diligence in India · Due diligence checklist for Indian companies
+
 ## 1. Check the route
 
 - Most sectors: automatic route — no prior approval.
@@ -25072,6 +25314,7 @@ Key takeaways
 - A liaison office cannot earn income; it is generally valid for 3 years.
 - From tax year 2026-27 the liaison office statement is Form 162 (formerly Form 49C).
 
+Next read: Set Up a Company in India · India entry structure chooser
 Step by step: how a foreign company sets up a subsidiary in India, and how long it takes.
 
 ## What is a liaison office in India?
@@ -25180,6 +25423,7 @@ Key takeaways
 - An EOR does not remove permanent-establishment risk if staff conclude contracts or work from premises at your disposal.
 - Most companies move to a cost-plus subsidiary once the team grows past about ten people.
 
+Next read: India tax for foreign companies · Set Up a Company in India
 Quick answer: use an employer of record (EOR). The EOR’s Indian company is the legal employer and runs payroll, PF, ESI, gratuity and tax withholding, while you direct the work. It is the usual compliant route for a first hire or a small team.
 Route | When it fits | Watch out for | 
 
@@ -25297,6 +25541,8 @@ Key takeaways
 - Service fees and royalties are deductible in India if at arm's length, but carry withholding.
 - From 1 April 2026, buybacks are taxed as capital gains rather than dividends.
 
+Next read: Indian subsidiary compliance · India–US DTAA explained for founders
+
 ## The five routes
 
 Route | Deductible for the Indian company? | Indian withholding (domestic) | 
@@ -25396,6 +25642,8 @@ Key takeaways
 - Since 1 October 2023 the OIDAR net covers any unregistered recipient, including unregistered businesses.
 - Sales to GST-registered businesses are taxed under reverse charge; the equalisation levy has been abolished.
 
+Next read: India tax for foreign companies · Form 41, TRC & no-PE declaration
+
 ## Who is caught
 
 - Online information and database access or retrieval (OIDAR) services: SaaS, cloud services, apps, digital content, online advertising, e-learning and similar.
@@ -25475,6 +25723,7 @@ Key takeaways
 - A TRC, Form 41 and a no-PE declaration let an Indian payer apply your treaty rate instead of 20%.
 - If tax was withheld at a lower treaty rate, a foreign company usually still has to file an Indian return.
 
+Next read: India tax for foreign companies · TDS on payments to non-residents
 Quick answer: Form 41 is the self-declaration a non-resident (for example a foreign company or vendor) gives under the Income-tax Act, 2025 to claim tax-treaty rates on payments from India. It replaced Form 10F. Your Indian customer will usually ask for three things: Form 41, your tax residency certificate (TRC) from your home country, and a no-PE declaration on your letterhead. A free sample no-PE format is below. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What is Form 41 in India?
@@ -25627,6 +25876,7 @@ hello@durgeshchavda.com
 
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
+Next read: NRI Tax & Investment Services · TDS on sale of property by an NRI
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Moved to Dubai? account-by-account checklist.
@@ -25864,6 +26114,8 @@ Quick answers
 - Interest: 10% on loans from banks and financial institutions, 15% otherwise.
 - Royalties and fees for included services: generally 15% (10% for certain equipment royalties).
 - To claim it: a US tax residency certificate (IRS Form 6166) and India’s Form 41.
+
+Next read: Setting up a US subsidiary of an Indian company · FEMA, ODI & tax rules when Indians own a US company
 
 ## What the India–US DTAA does
 
@@ -26129,6 +26381,8 @@ Cost: a flat ₹1 lakh where the asset was bought from income already taxed in I
 
 Deadline: file Form 1 on the income-tax e-filing portal by 31 December 2026. Check your number.
 
+Next read: FAST-DS filing service · FAST-DS calculator
+
 ## What FAST-DS is
 
 The Foreign Assets of Small Taxpayers Disclosure Scheme, 2026 (Chapter IV of the Finance Act, 2026; rules notified on 14 August 2026) is a one-time window to declare foreign assets and income that were never reported in India, at a fixed cost and with immunity under the Black Money Act. It opened on 16 August 2026 and closes on 31 December 2026. Values are taken as on 31 March 2026.
@@ -26308,6 +26562,8 @@ Key takeaways
 - Transfers from a US bank account or with a US debit/credit card are exempt.
 - Nothing changes in India — money sent home by an NRI isn't taxable income there.
 
+Next read: NRI Tax & Investment Services · NRE vs NRO vs FCNR accounts
+
 ## What the tax is
 
 - A 1% excise tax on remittance transfers made after 31 December 2025, under section 4475 of the US Internal Revenue Code (enacted in 2025).
@@ -26387,6 +26643,7 @@ Key takeaways
 - NRIs and OCIs can buy homes and commercial property, but not agricultural land.
 - NRIs and OCIs can repatriate up to USD 1 million a year from NRO accounts after tax.
 
+Next read: NRI Tax & Investment Services · TDS on sale of property by an NRI
 Quick answer: it depends on where the foreigner lives. A foreign national living in India (FEMA resident: here more than 182 days in the last financial year for a job, business or an indefinite stay) can buy a home or commercial property, paid through Indian banking channels. A foreign national living outside India cannot buy: only inherit from a person resident in India, or lease for up to 5 years. OCI cardholders and NRIs can buy homes and commercial property freely. NRIs, OCIs and foreigners abroad cannot buy agricultural land, plantations or farmhouses; for foreigners living in India, state land laws apply. Citizens of Pakistan, Bangladesh, Sri Lanka, Afghanistan, China, Iran, Nepal and Bhutan need prior RBI permission. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Who can buy what
@@ -26468,6 +26725,7 @@ Plan your India investment
 hello@durgeshchavda.com
 
 Reporting under the June 2026 rules: RBI’s companion payment and reporting regulations require repatriable investments by foreign individuals in listed Indian shares to go through a designated repatriable rupee account, and introduce a new reporting form, Form LEC (IFI), handled through the authorised dealer bank. Each individual stays below 10% of a company’s paid-up equity, with an aggregate cap of 24% for such individuals.
+Next read: GIFT City (IFSC) Setup · How to invest in GIFT City
 
 Key takeaways
 - Since 12 June 2026, any individual living outside India can buy listed Indian shares directly — no FPI registration.
@@ -26575,6 +26833,7 @@ hello@durgeshchavda.com
 Booked a gain this year? Get your capital gains and income tax return handled by a Chartered Accountant. Ask on WhatsApp (first 10 messages free) or book a call on Topmate.Ask on WhatsAppBook a call
 
 Free tool: IPO tax calculator: enter your allotment price, selling price and shares to see your exact tax.
+Next read: NRI Tax & Investment Services · Tax on IPO listing gains in India
 
 Quick answers
 - Can NRIs apply for IPOs in India? Yes — through ASBA from an NRE or NRO account, holding the shares in an NRI demat account.
@@ -26694,6 +26953,7 @@ Key takeaways
 - The Double Contributions Convention spares posted employees double social-security contributions for up to 5 years.
 - Income tax still follows the India–UK tax treaty.
 
+Next read: For clients in the UK · Indian subsidiary compliance
 Three months in (October 2026): on 13 October the UK held its first CETA Marketplace in Mumbai — one of its largest business delegations to India, with around 200 UK businesses across advanced manufacturing, clean tech, healthcare, fintech, education, consumer products and infrastructure (report). For UK firms, the next step after a marketplace meeting is checking the Indian partner — see due diligence for UK companies.
 
 ## What happened
@@ -26764,6 +27024,8 @@ Key takeaways
 - A US court vacated the $100,000 H-1B fee in June 2026; it isn't being collected, but the legal fight continues.
 - US companies can build in India through a vendor, an employer of record or their own subsidiary (GCC).
 - A cost-plus Indian subsidiary is the usual long-term structure.
+
+Next read: Indian subsidiary compliance · Setting up a GCC in India
 
 ## Where the fee stands (October 2026)
 
@@ -26836,6 +27098,8 @@ Key takeaways
 - Foreign clients without an Indian presence generally have no Indian tax to withhold.
 - Indian freelancers' services to foreign clients are zero-rated exports for GST with an LUT.
 - Specified professionals can use presumptive tax under section 58 (50% of receipts).
+
+Next read: GST on export of services & LUT · GST & Direct Tax Advisory
 
 ## If you’re the foreign client
 
