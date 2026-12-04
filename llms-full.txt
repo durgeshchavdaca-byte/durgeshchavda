@@ -78,6 +78,124 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-oci-foreign-citizens/
+------------------------------------------------------------------------
+FAST-DS · OCI and expats
+
+# FAST-DS for OCI holders and foreign citizens: residency decides, not your passport
+
+Indian tax residency does not depend on citizenship. An OCI card holder, a returning US or UK citizen of Indian origin, or a foreign national on assignment in India is taxed on world income, and must report foreign assets in Schedule FA, in any year they are resident and ordinarily resident (ROR) in India. Those who were ROR and left foreign accounts, retirement plans or shares out of their returns can use FAST-DS until 31 December 2026.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- Residency, not citizenship, decides FAST-DS: OCI holders and expats are treated like anyone else.
+- Only resident and ordinarily resident (ROR) years need Schedule FA; newcomers are usually RNOR for the first years.
+- If foreign accounts, pensions or shares were left out in ROR years, file FAST-DS (Rs 1 lakh Category B or 60% Category A) or ITR-U by 31 December 2026.
+
+Next read: FAST-DS filing service · FAST-DS for returning NRIs
+
+## Step 1: were you resident in India that year?
+
+Who | Resident in an April-to-March year if | 
+
+Anyone | 182 days or more in India in that year | 
+
+Foreign national (not of Indian origin), for example an expat on assignment | Also: 60 days or more in the year and 365 days or more in the 4 preceding years | 
+
+OCI holder or other person of Indian origin visiting India | The 60-day test becomes 182 days. If Indian income (excluding foreign income) is above Rs 15 lakh, it becomes 120 days, and the person is then resident but not ordinarily resident (RNOR) | 
+
+Indian citizen not taxed in any country | Can be a deemed resident (RNOR) if Indian income is above Rs 15 lakh. This rule applies only to Indian citizens, not to OCI holders | 
+
+Three ways to get FAST-DS right before 31 December 2026
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## Step 2: were you ordinarily resident?
+
+A resident is ordinarily resident (ROR) only if they were resident in India in at least 2 of the 10 preceding years and spent 730 days or more in India in the 7 preceding years. Otherwise they are RNOR. This matters because:
+
+- ROR: taxed on world income, and must list foreign assets in Schedule FA.
+
+- RNOR: foreign income generally not taxed (unless from a business controlled or profession set up in India), and no Schedule FA.
+
+- NRI: neither.
+
+So most newcomers get a few RNOR years first. The Schedule FA obligation usually starts in the third or fourth year in India.
+
+## Who is typically caught
+
+Situation | What was often missed | 
+
+US or UK citizen of Indian origin (OCI) who moved back to India and stayed | US 401(k) or IRA, brokerage account, bank accounts, a UK pension or ISA, a house abroad | 
+
+Foreign national on a multi-year assignment in India (GCC, MNC subsidiary) | Home-country bank and investment accounts, pension, employer shares or RSUs, home-country salary paid abroad | 
+
+Foreign spouse of an Indian resident | Accounts and property in the home country | 
+
+## Which route fits
+
+What was missed | Route | Cost | 
+
+Assets bought before you became ROR, or from income already taxed in India | FAST-DS Category B | Flat Rs 1 lakh for all such assets | 
+
+Foreign income never offered to tax in India in an ROR year (salary, interest, dividends, gains) | FAST-DS Category A, or an updated return (ITR-U) with credit for foreign tax | 60% under Category A; ITR-U can cost less where foreign tax was paid. Compare both | 
+
+Small accounts: balance never above Rs 20 lakh, funded from disclosed sources | Usually no declaration needed (FAST-DS FAQs) | n/a | 
+
+Bank accounts are valued at the total of deposits up to 31 March 2026, not the balance; shares at their 31 March 2026 value. Work it out: FAST-DS calculator · FAST-DS vs ITR-U.
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an unreported foreign asset can attract a penalty of Rs 10 lakh per asset under the Black Money Act, plus tax. Employers with expatriate staff in India may want to check their people's position now.
+
+Want it handled? FAST-DS filing service · Moving to India: returning NRI tax rules · Expats: sending foreign employees to India.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+
+## Frequently asked questions
+Does FAST-DS apply to OCI card holders?
+Yes, on the same basis as anyone else: it depends on residency, not citizenship. An OCI holder who was resident and ordinarily resident in India in a year had to report foreign assets in Schedule FA for that year. If you were an NRI or RNOR in every year you held the assets, FAST-DS is not needed.
+
+I am a US citizen who moved to India three years ago. Do I need to report my 401(k)?
+Probably from the year you became resident and ordinarily resident, which for most people is the third or fourth year in India. In those years a 401(k), IRA, brokerage and bank accounts belong in Schedule FA. If they were left out, FAST-DS or an updated return fixes it before 31 December 2026.
+
+Does the deemed-resident rule apply to OCI holders?
+No. Deemed residence applies only to Indian citizens who are not liable to tax in any other country. OCI holders are foreign citizens.
+
+I am an expat on a two-year assignment in India. Am I caught?
+Usually not, because a newcomer is typically resident but not ordinarily resident for the first years, and RNORs do not file Schedule FA. Check the 2-of-10-years and 730-days-in-7-years tests for each year, especially if you had earlier stints in India.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fema-export-import-regulations-2026/
 ------------------------------------------------------------------------
 FEMA · Trade
@@ -4798,7 +4916,7 @@ Key takeaways
 - Convert NRE and NRO accounts when you return; FCNR can run to maturity.
 - From the first ordinarily resident year, report every foreign asset in Schedule FA.
 
-Next read: Residential status: NRI, RNOR or resident? · FAST-DS for returning NRIs
+Next read: FAST-DS for OCI holders and foreign citizens · Residential status: NRI, RNOR or resident?
 Quick answer: most NRIs who move back become RNOR (resident but not ordinarily resident) for their first two to three tax years. While RNOR, income earned and received outside India is generally not taxed in India, and you do not report foreign assets in Schedule FA. Once you become resident and ordinarily resident, your worldwide income is taxable and every foreign account, share and property must be reported each year. Your NRE and NRO accounts must be converted to resident accounts when you return. Need this for your case? ask Durgesh on WhatsApp.
 
 ## RNOR: the window that protects your foreign income
@@ -9091,7 +9209,7 @@ Key takeaways
 - Check status year by year; one year can differ from the rest.
 - Revised return for FY 2025-26 until 31 Mar 2027; older years need other routes.
 
-Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · Got the FAST-DS email from Income Tax?
+Next read: FAST-DS for OCI holders and foreign citizens · FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain
 Quick answer: the foreign assets schedule (Schedule FA) and FAST-DS are for people who were resident and ordinarily resident in India in that year. If you were a non-resident, you generally had nothing to declare. Check your status year by year from passport stamps, reply to the advisory on the compliance portal with evidence, and correct the returns: a revised return for FY 2025-26 (until 31 March 2027, with a fee after 31 December 2026), and for older years usually a condonation request, because an updated return (ITR-U) cannot reduce tax or increase a refund. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Step 1: check your status for each year
@@ -11234,7 +11352,7 @@ Key takeaways
 - Treaty relief generally under 183 days; secondments usually taxed in India.
 - Provident fund on full salary unless a certificate of coverage applies.
 
-Next read: Hiring in India without an entity · Permanent establishment (PE) risk in India
+Next read: FAST-DS for OCI holders and foreign citizens · Hiring in India without an entity
 Quick answer: salary for work done in India is taxable in India, wherever it is paid. It is exempt only if a relief applies: the short-stay exemption (foreign citizen, foreign employer with no business in India, 90 days or less in the tax year) or the treaty rule (generally under 183 days, employer not resident in India, cost not borne by an Indian presence). Staff on longer assignments or secondments to an Indian company are usually taxed in India, the arrangement can attract GST and permanent establishment risk, and India’s provident fund applies to the full salary unless the employee holds a certificate of coverage from a country with a social security agreement. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Which rule applies to your trip
@@ -18012,7 +18130,7 @@ Key takeaways
 - Unreported income after becoming resident: 60% category.
 - Check RNOR years; declare by 31 December 2026.
 
-Next read: FAST-DS filing service · FAST-DS calculator
+Next read: FAST-DS for OCI holders and foreign citizens · FAST-DS filing service
 Returned to India? We review your foreign holdings and file the cheapest correct declaration before 31 December.WhatsApp usBook a 20-min callHow we file
 
 ## The ₹1 lakh route for non-resident years
