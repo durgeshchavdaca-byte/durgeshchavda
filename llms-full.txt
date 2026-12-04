@@ -1,6 +1,6 @@
 # Durgesh Chavda — Chartered Accountant & Virtual CFO (full text of key pages)
 
-Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-04. Summary: https://www.durgeshchavda.com/llms.txt
+Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-05. Summary: https://www.durgeshchavda.com/llms.txt
 
 
 ------------------------------------------------------------------------
@@ -76,6 +76,247 @@ On this page
 - FAQ
 
 Ask Durgesh
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-nri-ireland/
+------------------------------------------------------------------------
+FAST-DS · Ireland
+
+# FAST-DS for Indians in Ireland: check the year you moved to Dublin
+
+Most Indians who move to Ireland on a Critical Skills or General Employment Permit become NRIs. The year you moved is different: if you spent 182 days or more in India in that April-to-March year, you were still resident in India, so your first Irish salary, Irish bank account and any RSUs granted then belonged in your Indian return.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- The year you moved to Ireland is often an Indian resident year (182 days or more in India).
+- In that year your Irish salary is taxable in India with credit for Irish income tax, and your Irish account and RSUs belong in Schedule FA.
+- Fix it by 31 December 2026: compare FAST-DS Category A (60%) with ITR-U; Category B (Rs 1 lakh) only for assets funded from taxed income.
+
+Next read: FAST-DS filing service · Onsite abroad? Foreign salary, residency and FAST-DS
+
+## The common pattern
+
+- You joined an Irish employer (often a tech company in Dublin) part-way through the Indian financial year, after spending most of it in India.
+
+- That makes you resident and ordinarily resident in India for that year. An Indian citizen leaving India for employment abroad is resident only with 182 days or more in India that year, so check your days.
+
+- Your Irish salary for those months, your Irish bank account (AIB, Bank of Ireland, PTSB, or a Revolut or N26 account) and any RSUs granted in that year were not in your Indian return.
+
+- From the next year you were an NRI. NRIs do not report foreign assets in Schedule FA, so later years are usually fine.
+
+Three ways to get FAST-DS right before 31 December 2026
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## How India sees that year
+
+Item | Indian position in a resident year | 
+
+Irish salary | Taxable in India as part of global income, with credit for Irish income tax actually paid under the India-Ireland tax treaty (claimed with Form 67). USC and PRSI may not qualify for credit, so check them separately. | 
+
+Irish bank account | Had to be listed in Schedule FA. Under FAST-DS a bank account is valued at the total of deposits up to 31 March 2026, not the balance. | 
+
+RSUs or ESPP from your employer | Shares or units held at any time in a resident year belong in Schedule FA. Vested RSUs are salary in the year of vesting. | 
+
+SARP relief | An Irish relief only. It does not reduce the salary India taxes; India gives credit only for Irish tax actually paid. | 
+
+## Which route fits
+
+What was missed | Route | Cost | 
+
+Irish salary never offered to tax in India | FAST-DS Category A, or an updated return (ITR-U) with credit for Irish tax | 60% of the income under Category A. ITR-U can cost less because Irish tax is credited, so compare both | 
+
+Irish account or RSUs funded by that untaxed salary | Goes with the income, generally not Category B | Depends on the route above | 
+
+Accounts or shares funded only from income already taxed in India | FAST-DS Category B | Flat Rs 1 lakh for all such assets | 
+
+Small accounts: balance never above Rs 20 lakh, funded from disclosed sources | Usually no declaration needed (FAST-DS FAQs) | n/a | 
+
+Compare both routes in rupees: FAST-DS vs ITR-U, FAST-DS for RSUs and ESOPs and the FAST-DS calculator.
+
+## Documents to gather
+
+- Days in India for the year you moved (passport stamps or travel history)
+
+- Irish payslips and your Employment Detail Summary for that year (Revenue myAccount, which replaced the P60)
+
+- Irish bank statements from opening to 31 March 2026
+
+- Your equity plan statements (grant, vest and sale dates) from the broker
+
+- Your Indian return and Form 16 for that year
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an unreported foreign asset can attract a penalty of Rs 10 lakh per asset under the Black Money Act, plus tax. Irish statements are quick to download, but equity plan history can take longer, so start now.
+
+Want it handled? FAST-DS filing service · Living elsewhere in Europe? FAST-DS for NRIs in Europe.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+- Income Tax Department: India-Ireland tax treaty
+- Revenue (Ireland): synthesised text of the India treaty with the MLI
+
+## Frequently asked questions
+I moved to Ireland in October. Do I need FAST-DS?
+Check your days in India for that April-to-March year. With 182 days or more in India you were resident for that year, so your Irish salary for those months, your Irish bank account and any RSUs held then should have been in your Indian return. If they were not, FAST-DS or an updated return fixes it before 31 December 2026.
+
+Does India give credit for Irish tax?
+Yes, for Irish income tax actually paid on the same salary, under the India-Ireland tax treaty, claimed with Form 67. USC and PRSI may not qualify, so check them separately.
+
+Can my Irish bank account go in FAST-DS Category B?
+Only if it was funded from income already taxed in India. An account funded by Irish salary that was never offered to tax in India generally goes with that income instead.
+
+I am an NRI now. Do I report my Irish assets every year?
+No. Schedule FA applies only in years you are resident and ordinarily resident in India. The year to check is usually the one in which you moved.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-nri-gulf/
+------------------------------------------------------------------------
+FAST-DS · Gulf
+
+# FAST-DS for NRIs in the Gulf: no Gulf tax means no credit in India
+
+Qatar, Saudi Arabia, Oman, Kuwait and Bahrain do not tax salaries, so most Indians working there pay no income tax anywhere once they are NRIs. The problem is the year you moved. If you were still resident in India that year, India taxes your first Gulf salary in full, with no foreign tax to credit, and your Gulf bank account belonged in Schedule FA.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- Qatar, Saudi Arabia, Oman, Kuwait and Bahrain do not tax salaries, so India gives no foreign tax credit.
+- The year you moved is the one to check: 182 days or more in India makes Gulf salary and accounts reportable in India.
+- Fix it by 31 December 2026: compare FAST-DS Category A (60%) with ITR-U; NRI years and RNOR years are generally outside Schedule FA.
+
+Next read: FAST-DS filing service · FAST-DS for NRIs in the UAE
+In the UAE? See the UAE guide.
+
+## The common pattern
+
+- You took a job in Doha, Riyadh, Muscat, Kuwait City or Manama part-way through the Indian financial year.
+
+- You spent 182 days or more in India that April-to-March year, so you were resident in India for that year. For an Indian citizen leaving for employment abroad, the 182-day test is the one that applies.
+
+- Your Gulf salary for those months and your Gulf bank account (QNB, Al Rajhi, Bank Muscat, NBK, NBB and so on) were not in your Indian return.
+
+- From the next year you were an NRI. NRIs do not report foreign assets in Schedule FA, so later years are usually fine.
+
+Three ways to get FAST-DS right before 31 December 2026
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## Why the Gulf is different
+
+Item | Indian position in a resident year | 
+
+Gulf salary | Taxable in India in full. There is no Gulf income tax, so there is no foreign tax credit to reduce it. | 
+
+Gulf bank account | Had to be listed in Schedule FA. Under FAST-DS a bank account is valued at the total of deposits up to 31 March 2026, not the balance. | 
+
+End-of-service gratuity | Paid later, usually when you were an NRI. Check which year it relates to before assuming it is caught. | 
+
+Deemed residence | An Indian citizen with Indian income above Rs 15 lakh who is not liable to tax in any country can be a deemed resident, but as resident but not ordinarily resident (RNOR). RNORs are not taxed on foreign salary and do not file Schedule FA. | 
+
+## Which route fits
+
+What was missed | Route | Cost | 
+
+Gulf salary never offered to tax in India | FAST-DS Category A, or an updated return (ITR-U) | 60% of the income under Category A. With no Gulf tax to credit, ITR-U at slab rates plus the additional amount is often cheaper for a few months' salary, if the year is still within the 48-month ITR-U window. Compare both | 
+
+A Gulf account funded by that untaxed salary | Goes with the income, generally not Category B | Depends on the route above | 
+
+An account funded only from income already taxed in India | FAST-DS Category B | Flat Rs 1 lakh for all such assets | 
+
+Small accounts: balance never above Rs 20 lakh, funded from disclosed sources | Usually no declaration needed (FAST-DS FAQs) | n/a | 
+
+Compare both routes in rupees: FAST-DS vs ITR-U and the FAST-DS calculator. Got the email but were NRI throughout? Read FAST-DS email but I am an NRI.
+
+## Documents to gather
+
+- Days in India for the year you moved (passport stamps, or the immigration record of your Gulf residence permit)
+
+- Offer letter, employment contract and salary certificate from your Gulf employer
+
+- Gulf bank statements from opening to 31 March 2026
+
+- Your Indian return and Form 16 for that year
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an unreported foreign asset can attract a penalty of Rs 10 lakh per asset under the Black Money Act, plus tax.
+
+Want it handled? FAST-DS filing service · NRI tax in general: NRI tax services.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+
+## Frequently asked questions
+I moved to Qatar in November. Do I need FAST-DS?
+Check your days in India for that April-to-March year. With 182 days or more in India you were resident, so your Qatar salary for those months and your Qatari bank account should have been in your Indian return. If they were not, FAST-DS or an updated return fixes it before 31 December 2026.
+
+Is FAST-DS or ITR-U cheaper for Gulf salary?
+With no Gulf tax to credit, compare in rupees. FAST-DS Category A costs 60% of the income. An updated return taxes the salary at Indian slab rates plus an additional amount that depends on how late it is. For a few months' salary ITR-U is often cheaper, if the year is still within the 48-month window, but Category A gives immunity under the Black Money Act.
+
+I have worked in Saudi Arabia for years. Am I caught by FAST-DS?
+Usually not for the years you were an NRI, because NRIs do not report foreign assets. Check the year you moved, and any year you spent 182 days or more in India.
+
+Does deemed residence make me file Schedule FA?
+No. A deemed resident is treated as resident but not ordinarily resident. RNORs are not taxed on foreign salary and do not report foreign assets in Schedule FA.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/toolkits/
@@ -215,7 +456,7 @@ By CA Durgesh Chavda·Last reviewed 4 December 2026·5 min read
 Book a FAST-DS call
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - The year you moved to Germany is often an Indian resident year (182 days or more in India).
 - In that year your German salary is taxable in India with credit for German income tax (not social security); your German account belongs in Schedule FA.
@@ -332,7 +573,7 @@ By CA Durgesh Chavda·Last reviewed 4 December 2026·5 min read
 Book a FAST-DS call
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - The year you moved to the Netherlands is often an Indian resident year (182 days or more in India).
 - In that year your Dutch salary is taxable in India (credit for Dutch tax) and your Dutch account belongs in Schedule FA; the 30% ruling does not reduce Indian tax.
@@ -449,7 +690,7 @@ By CA Durgesh Chavda·Last reviewed 4 December 2026·5 min read
 Book an NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - 4 December 2026: RBI raised the repo rate by 50 bps to 6% (second hike in a row).
 - NRE and FCNR interest stays tax-free in India; NRO interest carries 30% TDS (cut it with a TRC and Form 41).
@@ -546,7 +787,7 @@ By CA Durgesh Chavda·Last reviewed 4 December 2026·6 min read
 Book a FAST-DS call
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - In the year you leave India for a job abroad, you are resident only if in India 182 days or more; count every trip home.
 - Resident and ordinarily resident: foreign salary is taxable in India (with foreign tax credit) and the foreign account must be in Schedule FA.
@@ -1303,7 +1544,7 @@ By CA Durgesh Chavda·Last reviewed 3 December 2026·5 min read
 Get your Indian tax sorted from Nigeria
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India has no tax treaty with Nigeria: full Indian TDS applies.
 - NRO interest: 30% plus surcharge and cess; dividends 20% plus; NRE/FCNR interest exempt.
@@ -1850,7 +2091,7 @@ By CA Durgesh Chavda·Last reviewed 2 December 2026·6 min read
 Sort out your Indian tax from Switzerland
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in Switzerland and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - India-Switzerland treaty: Indian tax on dividends and interest capped at 10%; a return recovers excess TDS.
@@ -2134,7 +2375,7 @@ By CA Durgesh Chavda·Last reviewed 2 December 2026·5 min read
 Check your FAST-DS position before 31 December
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS is voluntary; not filing is not an offence in itself.
 - After 31 December 2026: Black Money Act tax plus penalty of about 120% for undisclosed foreign assets, or a Rs 10 lakh reporting penalty.
@@ -2248,7 +2489,7 @@ By CA Durgesh Chavda·Last reviewed 30 November 2026·6 min read
 Sort out your Indian tax from Malaysia
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in Malaysia and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - India-Malaysia treaty: Indian tax capped at 5% on dividends and 10% on interest, royalties and technical fees.
@@ -2353,7 +2594,7 @@ By CA Durgesh Chavda·Last reviewed 30 November 2026·6 min read
 Sort out your Indian tax from Hong Kong
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in Hong Kong and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - India-Hong Kong treaty: Indian tax capped at 5% on dividends and 10% on interest, royalties and technical fees.
@@ -2459,7 +2700,7 @@ By CA Durgesh Chavda·Last reviewed 30 November 2026·6 min read
 Sort out your Indian tax from Ireland
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in Ireland and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - India-Ireland treaty: Indian tax on interest and dividends capped at 10%; a return recovers excess TDS.
@@ -2564,7 +2805,7 @@ By CA Durgesh Chavda·Last reviewed 30 November 2026·4 min read
 Get help with your Indian tax from abroad
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Live abroad and in India under 182 days a year: usually non-resident; India taxes only Indian income.
 - Treaty rates on Indian interest and dividends differ by country; claim them with a TRC and Form 10F.
@@ -2658,7 +2899,7 @@ By CA Durgesh Chavda·Last reviewed 30 November 2026·6 min read
 Sort out your Indian tax from the Netherlands
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in the Netherlands and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - India-Netherlands treaty: Indian tax on interest and dividends capped at 10% (the 5% MFN rate needs a notification).
@@ -2766,7 +3007,7 @@ By CA Durgesh Chavda·Last reviewed 28 November 2026·6 min read
 Sort out your Indian tax from New Zealand
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in New Zealand and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - India-New Zealand treaty: Indian tax capped at 10% on interest and 15% on dividends.
@@ -2876,7 +3117,7 @@ By CA Durgesh Chavda·Last reviewed 28 November 2026·6 min read
 Recover your Indian TDS from Germany
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in Germany and in India under 182 days a year: usually non-resident, so India taxes only Indian income.
 - Treaty cap on Indian interest and dividends: 10%, and Germany credits only that 10%.
@@ -2986,7 +3227,7 @@ By CA Durgesh Chavda·Last reviewed 28 November 2026·6 min read
 Sort out your Indian tax from Japan
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Living in Japan and in India for fewer than 182 days a year: usually non-resident, so only Indian income is taxed in India.
 - India-Japan treaty: Indian tax on interest and dividends capped at 10%; a return recovers excess TDS.
@@ -3178,7 +3419,7 @@ By CA Durgesh Chavda·Last reviewed 26 November 2026·5 min read
 Check your Dubai property
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - Indian residents must show UAE property in Schedule FA every year; rent is taxable in India.
 - FAST-DS until 31 December 2026: flat ₹1 lakh (taxed money or bought while non-resident) or 60% (undisclosed income).
@@ -3704,7 +3945,7 @@ By CA Durgesh Chavda·Last reviewed 24 November 2026·5 min read
 Check my category
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - Held it while resident in India and never showed it in Schedule FA? FAST-DS is the fix, until 31 December 2026.
 - Valued at the donor's cost and year (Q80); the FAQs do not say which category applies.
@@ -3824,7 +4065,7 @@ By CA Durgesh Chavda·Last reviewed 24 November 2026·6 min read
 Get your Indian tax checked
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - NRIs in Africa pay Indian tax only on Indian income.
 - South Africa, Kenya, Tanzania, Uganda: treaty rate usually 10% with a TRC and Form 41; Mauritius 7.5% on interest.
@@ -3935,7 +4176,7 @@ By CA Durgesh Chavda·Last reviewed 24 November 2026·5 min read
 Sort out your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - NRIs in Russia pay Indian tax only on Indian income.
 - Treaty rate of 10% on interest and dividends needs a Russian TRC and Form 41; otherwise NRO interest suffers 30%.
@@ -4044,7 +4285,7 @@ By CA Durgesh Chavda·Last reviewed 28 November 2026·6 min read
 Compare your routes
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS charges 60% of an unreported foreign gain (Category A); shares still held from taxed salary cost a flat ₹1 lakh (Category B).
 - ITR-U at 12.5% does not count under the Black Money Act: 120% and the ₹10 lakh penalty remain possible.
@@ -4208,7 +4449,7 @@ By CA Durgesh Chavda·Last reviewed 28 November 2026·5 min read
 Get the right route
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS: one declaration for all foreign assets and years; flat ₹1 lakh where the money was already taxed.
 - ITR-U adds income to one year with 25% to 70% extra tax and is not part of the scheme.
@@ -4328,7 +4569,7 @@ By CA Durgesh Chavda·Last reviewed 24 November 2026·6 min read
 Plan your move back
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Most returning NRIs are RNOR for two to three years: foreign income stays outside Indian tax.
 - Convert NRE and NRO accounts when you return; FCNR can run to maturity.
@@ -4440,7 +4681,7 @@ By CA Durgesh Chavda·Last reviewed 23 November 2026·5 min read
 Check your deadlines
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - 31 December 2026: FAST-DS closes, and it is the last date for a belated FY 2025-26 return.
 - 31 March 2027: revised return, Form 67, and the last ITR-U for FY 2021-22.
@@ -4567,7 +4808,7 @@ By CA Durgesh Chavda·Last reviewed 23 November 2026·5 min read
 Sort out the rent TDS
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Rent to an NRI landlord: deduct about 31.2% from every payment, no threshold.
 - The tenant still needs a TAN; the 1 October 2026 no-TAN rule covers only property purchases.
@@ -4913,7 +5154,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·5 min read
 Get your PAN fixed
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - NRIs are exempt from PAN-Aadhaar linking, but only if the department's records show them as non-resident.
 - Send your Assessing Officer your PAN card and one proof of NRI status.
@@ -5025,7 +5266,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Get the TDS worked out
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - From 1 October 2026 resident individual buyers need no TAN: report in Form 141 Schedule E with your PAN.
 - Tax is deducted on the price at the seller's capital gains rate, unless the seller has a lower deduction certificate.
@@ -5379,7 +5620,7 @@ By CA Durgesh Chavda·Last reviewed 24 November 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India taxes only your Indian income while you are non-resident; the Gulf taxes none of it.
 - Treaty cap on NRO interest: 10% for Saudi Arabia, Qatar, Kuwait and Oman. Bahrain has no treaty.
@@ -5541,7 +5782,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your student account
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - Leaving to study: the year of departure is usually still a resident year in India.
 - Left in 2025: fix it in the FY 2025-26 return by 31 December 2026.
@@ -5684,7 +5925,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -5845,7 +6086,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Treaty rate on NRO interest and dividends: 10% for Germany, the Netherlands, Ireland, France and Sweden.
 - A tax residency certificate and Form 41 unlock the treaty rate.
@@ -5983,7 +6224,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India taxes only your Indian income while you are non-resident.
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
@@ -6094,7 +6335,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India taxes only your Indian income while you are non-resident.
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
@@ -6202,7 +6443,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India taxes only your Indian income while you are non-resident.
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
@@ -6313,13 +6554,13 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS for NRIs abroad
+Next read: FAST-DS for NRIs in Ireland · Onsite abroad? Foreign salary, residency and FAST-DS
 Quick answer: FAST-DS is not for everyone who lives in the UK. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6476,7 +6717,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -6639,13 +6880,13 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
+Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · FAST-DS for NRIs abroad
 Quick answer: FAST-DS is not for everyone who lives in the UAE and the Gulf. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -6803,7 +7044,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -6966,7 +7207,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -7128,7 +7369,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -7294,7 +7535,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -7454,7 +7695,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - FAST-DS applies only for years you were resident in India while holding foreign assets.
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
@@ -7908,7 +8149,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·5 min read
 Finish your NRI checklist
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Belated ITR and fee-free revision: 31 December 2026.
 - Claim excess TDS; check FAST-DS only for years you were resident.
@@ -8313,7 +8554,7 @@ By CA Durgesh Chavda·Last reviewed 19 November 2026·5 min read
 Sort your pension and tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Year-end list: NRI tax checklist before 31 December 2026.
 Key takeaways
 - Life certificate due 30 November 2026; pension can stop from December.
@@ -8621,13 +8862,13 @@ By CA Durgesh Chavda·Last reviewed 25 November 2026·5 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - Schedule FA and FAST-DS are for residents; NRI years usually need nothing declared.
 - Check status year by year; one year can differ from the rest.
 - Revised return for FY 2025-26 until 31 Mar 2027; older years need other routes.
 
-Next read: Got the FAST-DS email from Income Tax? · Residential status: NRI, RNOR or resident?
+Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · Got the FAST-DS email from Income Tax?
 Quick answer: the foreign assets schedule (Schedule FA) and FAST-DS are for people who were resident and ordinarily resident in India in that year. If you were a non-resident, you generally had nothing to declare. Check your status year by year from passport stamps, reply to the advisory on the compliance portal with evidence, and correct the returns: a revised return for FY 2025-26 (until 31 March 2027, with a fee after 31 December 2026), and for older years usually a condonation request, because an updated return (ITR-U) cannot reduce tax or increase a refund. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Step 1: check your status for each year
@@ -11081,7 +11322,7 @@ If you didn’t file your income-tax return for FY 2025-26 (AY 2026-27), or file
 File before 31 December
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Missed the 21 November audit ITR date? File a belated return by 31 December 2026: what to do now.
 Quick answer: the last date for a belated return for FY 2025-26 is 31 December 2026. A revised return can be filed without a fee until 31 December 2026, and until 31 March 2027 with a fee (a Budget 2026 change). A belated return carries a late fee of ₹5,000 (₹1,000 if total income is up to ₹5 lakh) plus interest on any unpaid tax. It is still the only way to claim a refund for the year. After 31 December, you can only file an updated return (ITR-U), which adds 25% to 70% extra tax and cannot claim a refund. Need this for your case? ask Durgesh on WhatsApp.
 Next read: NRI Tax & Investment Services · NRI property sale: tax, TDS and repatriation
@@ -11775,7 +12016,7 @@ By CA Durgesh Chavda·Last reviewed 14 November 2026·6 min read
 Plan the takeover
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - A proprietorship can't be handed over as an entity; assets must move.
 - NRI as proprietor: non-repatriation only. Company or LLP: profits can go abroad.
@@ -12856,7 +13097,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·5 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - Saudi, Qatar, Kuwait, Oman, Bahrain: the gain is generally not taxed there, so Indian tax is final.
@@ -13023,7 +13264,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·6 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - Singapore: no tax on the gain, so Indian tax is final.
@@ -13127,7 +13368,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·6 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - Australia: taxed again at home, with credit for the Indian tax.
@@ -13234,7 +13475,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·6 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - Canada: taxed again at home, with credit for the Indian tax.
@@ -13340,7 +13581,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·6 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - USA: taxed again at home, with credit for the Indian tax.
@@ -13445,7 +13686,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·6 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - UK: taxed again at home, with credit for the Indian tax.
@@ -13554,7 +13795,7 @@ By CA Durgesh Chavda·Last reviewed 12 November 2026·6 min read
 Plan your sale
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - India: 12.5% on long-term gains; TDS on the full price unless you get a Form 128 certificate.
 - UAE: no tax on the gain, so Indian tax is final.
@@ -13661,7 +13902,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·5 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Key takeaways
 - Two questions: were dividends and gains taxed, and do foreign assets exceed ₹20 lakh?
 - Above ₹20 lakh with Schedule FA missed: the flat ₹1 lakh route usually beats a ₹10 lakh-a-year risk.
@@ -15507,7 +15748,7 @@ By CA Durgesh Chavda·Last reviewed 2 December 2026·5 min read
 Plan the gift properly
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - LRS: US$250,000 per parent per year; TCS of 20% above ₹10 lakh, refundable.
 - No Indian tax for parent or child on the gift.
@@ -15854,14 +16095,14 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·5 min read
 Check your FAST-DS position
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Year-end list: NRI tax checklist before 31 December 2026.
 Key takeaways
 - NRIs today can still need FAST-DS for years they were resident in India.
 - Common cases: accounts or RSUs before moving, the year of the move, student accounts.
 - Flat ₹1 lakh for taxed-income assets; file online from abroad by 31 December 2026.
 
-Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS filing service
+Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · Onsite abroad? Foreign salary, residency and FAST-DS
 Not sure if it applies? Send us your India and abroad timeline; we tell you in one reply.WhatsApp usBook a 20-min callHow we file
 
 ## When an NRI needs to look at FAST-DS
@@ -16517,7 +16758,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·4 min read
 Get your position checked before 31 December
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 
 Do you need FAST-DS? 3 quick questions
 1. In any year you held a foreign asset (bank account, shares, RSUs, property) or earned foreign income, did you live in India (resident)?
@@ -16676,7 +16917,7 @@ By CA Durgesh Chavda·Last reviewed 5 November 2026·5 min read
 Get your NRI conversion done
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Move resident demat holdings to an NRO non-PIS demat by off-market transfer; no need to sell.
 - Use NRE PIS for fresh repatriable investment; no intraday or short selling for NRIs.
@@ -16793,7 +17034,7 @@ By CA Durgesh Chavda·Last reviewed 5 November 2026·6 min read
 Get your US holdings reviewed
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - You can keep US shares bought while resident; NRIs are not taxed in India on them.
 - Every resident-year return should show them in Schedule FA; FY 2025-26 can be revised free until 31 December 2026.
@@ -17016,7 +17257,7 @@ Foreign bank account, RSUs from a US employer, savings from your years abroad, n
 Get your FAST-DS filed
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 
 Do you need FAST-DS? 3 quick questions
 1. In any year you held a foreign asset (bank account, shares, RSUs, property) or earned foreign income, did you live in India (resident)?
@@ -17158,7 +17399,7 @@ Add each foreign asset and any foreign income, and say how each was paid for. Th
 Get it filed before 31 December
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 
 Do you need FAST-DS? 3 quick questions
 1. In any year you held a foreign asset (bank account, shares, RSUs, property) or earned foreign income, did you live in India (resident)?
@@ -17301,7 +17542,7 @@ By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
 Fix your RSU reporting
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Got the email about “overseas financial interests”? What the FAST-DS email means and what to do.
 Key takeaways
 - RSUs taxed via Indian payroll but missing from Schedule FA: usually the ₹1 lakh category.
@@ -17425,7 +17666,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·5 min read
 Sort out your foreign account
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Got the email about “overseas financial interests”? What the FAST-DS email means and what to do.
 Key takeaways
 - FAST-DS values a bank account at the sum of all deposits, not the balance.
@@ -17541,7 +17782,7 @@ By CA Durgesh Chavda·Last reviewed 22 November 2026·5 min read
 Regularise your foreign assets
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Got the email about “overseas financial interests”? What the FAST-DS email means and what to do.
 Key takeaways
 - Assets acquired while non-resident and missed in Schedule FA: flat ₹1 lakh (up to ₹5 crore).
@@ -17945,7 +18186,7 @@ By CA Durgesh Chavda·Last reviewed 3 December 2026·4 min read
 Claim your NRI refund
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: RBI repo hike to 6%: what it means for NRIs · NRI Tax & Investment Services
 
@@ -18247,7 +18488,7 @@ By CA Durgesh Chavda·Last reviewed 24 November 2026·6 min read
 Get your move sorted
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: NRI Tax & Investment Services · Indian CA in Dubai
@@ -19969,7 +20210,7 @@ By CA Durgesh Chavda·Last reviewed 27 October 2026·5 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: NRI Tax & Investment Services · For clients in Canada
 
@@ -20067,7 +20308,7 @@ By CA Durgesh Chavda·Last reviewed 26 October 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: NRI Tax & Investment Services · For clients in the UK
 
@@ -20175,7 +20416,7 @@ By CA Durgesh Chavda·Last reviewed 26 October 2026·6 min read
 Sort your Indian tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: NRI Tax & Investment Services · For clients in the US
 
@@ -23216,7 +23457,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·9 min read
 Ask your question
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 About these answers: written and reviewed by CA Durgesh Chavda, Chartered Accountant (ICAI), and updated as Indian rules change. They are general information — for your situation, ask us.
 Next read: Your team on the ground in India · NRI Tax & Investment Services
 FAST-DS by country 8Deadlines Nov 2026 8Overseas subsidiaries 4Deals and set-up 7New rules 7Foreign companies ask 10Mid-November 10November 2026 11For NRIs: tax 6For NRIs: money and property 6For foreign individuals 4For foreign companies: entering India 6For foreign companies: tax and money 6Checking and buying Indian companies 4Trade deals 4
@@ -25310,7 +25551,7 @@ Selling a flat, moving money out, claiming a TDS refund or working out whether y
 Ask about your NRI tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: RBI repo hike to 6%: what it means for NRIs · TDS on sale of property by an NRI
@@ -27112,7 +27353,7 @@ By CA Durgesh Chavda·Last reviewed 20 November 2026·11 min read
 Talk to a CA about NRI tax
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
 Next read: NRI Tax & Investment Services · TDS on sale of property by an NRI
@@ -27625,7 +27866,7 @@ By CA Durgesh Chavda·Last reviewed 2 December 2026·5 min read
 Get your disclosure reviewed
 hello@durgeshchavda.com
 
-⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
 Got the email about “overseas financial interests”? What the FAST-DS email means and what to do.
 Closes 31 December 2026. No declaration can be filed after that date. We handle the valuation and the filing end to end.WhatsApp usBook a 20-min callHow we file
 
@@ -27827,7 +28068,7 @@ By CA Durgesh Chavda·Last reviewed 15 October 2026·6 min read
 Ask about NRI money transfers
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - The 1% US tax applies only to transfers funded with cash, money orders or cashier's checks, from 1 January 2026.
 - Transfers from a US bank account or with a US debit/credit card are exempt.
@@ -28109,7 +28350,7 @@ By CA Durgesh Chavda·Last reviewed 28 October 2026·6 min read
 Plan your IPO investment
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (28 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Booked a gain this year? Get your capital gains and income tax return handled by a Chartered Accountant. Ask on WhatsApp (first 10 messages free) or book a call on Topmate.Ask on WhatsAppBook a call
 
 Free tool: IPO tax calculator: enter your allotment price, selling price and shares to see your exact tax.
