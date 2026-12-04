@@ -78,6 +78,107 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-nri-germany/
+------------------------------------------------------------------------
+FAST-DS · Germany
+
+# FAST-DS for Indians in Germany: check the year you moved
+
+Indians who move to Germany on an EU Blue Card usually become NRIs. The exception is the financial year of the move: if you spent 182 days or more in India that April-to-March year, you were still resident, and your first German salary and German bank account belonged in your Indian return.
+
+By CA Durgesh Chavda·Last reviewed 4 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a question
+Key takeaways
+- The year you moved to Germany is often an Indian resident year (182 days or more in India).
+- In that year your German salary is taxable in India with credit for German income tax (not social security); your German account belongs in Schedule FA.
+- Fix it by 31 December 2026: compare Category A (60%) with ITR-U; Category B (Rs 1 lakh) only for accounts funded from taxed income.
+
+Next read: FAST-DS filing service · FAST-DS for NRIs in the Netherlands
+
+## The common pattern
+
+- You moved to Germany late in a financial year (for example in October to March) after most of the year in India.
+
+- You were therefore resident and ordinarily resident in India for that year.
+
+- Your German salary for those months, and the German account (Girokonto) it was paid into, were not in your Indian return.
+
+- From the next year you were an NRI, so later years are usually fine, unless you kept Indian residence.
+
+## How India sees that year
+
+Item | Indian position in a resident year | 
+
+German salary | Taxable in India as part of global income, with credit for German income tax actually paid under the India-Germany tax treaty (claimed with Form 67). | 
+
+German social security and church tax | Not income tax, so generally not creditable in India; only German income tax (Lohnsteuer and solidarity surcharge as finally assessed) is relevant for credit. | 
+
+German bank or depot account | Had to be listed in Schedule FA. Under FAST-DS a bank account is valued at the total of deposits up to 31 March 2026, not the balance. | 
+
+## Which route fits
+
+What was missed | Route | Cost | 
+
+German salary never offered to tax in India | FAST-DS Category A, or an updated return (ITR-U) with credit for German tax | 60% under Category A; ITR-U can cost less because German tax on salary is usually high. Compare both | 
+
+A German account funded by that untaxed salary | Goes with the income, generally not Category B | Depends on the route above | 
+
+An account funded only from income already taxed in India | FAST-DS Category B | Flat Rs 1 lakh for all such assets | 
+
+Small accounts: balance never above Rs 20 lakh, funded from disclosed sources | Usually no declaration needed (FAST-DS FAQs) | n/a | 
+
+Compare the two routes in rupees: FAST-DS vs ITR-U, and the FAST-DS calculator.
+
+## Documents to gather
+
+- Days in India for the year you moved (passport stamps or travel history)
+
+- German payslips and the annual wage tax certificate (Lohnsteuerbescheinigung), and your German tax assessment (Steuerbescheid) if you filed
+
+- German bank and depot statements from opening to 31 March 2026
+
+- Your Indian return and Form 16 for that year
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an unreported foreign asset can attract a penalty of Rs 10 lakh per asset under the Black Money Act, plus tax. Start with the day count and the Lohnsteuerbescheinigung.
+
+Want it handled? FAST-DS filing service · more on NRIs in Germany: Indian tax for NRIs in Germany.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+- Make it in Germany: EU Blue Card
+
+## Frequently asked questions
+I moved to Germany on a Blue Card in the middle of the year. Do I need FAST-DS?
+Count your days in India for that April-to-March year. If you were in India 182 days or more, you were resident, so your German salary for those months and your German account should have been in your Indian return. If not, FAST-DS or an updated return fixes it before 31 December 2026.
+
+Can I claim credit for German social security in India?
+Generally no. Credit under the treaty is for income tax. German pension, health and unemployment contributions are social security, not income tax.
+
+Can my German account go in FAST-DS Category B?
+Only if it was funded from income already taxed in India. An account funded by German salary that was never offered to tax in India generally goes with that income instead.
+
+Is FAST-DS or ITR-U cheaper for German salary?
+Often ITR-U, because German tax on salary is high and an updated return gives credit for it, while Category A is a flat 60%. Work out both in rupees.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-nri-netherlands/
 ------------------------------------------------------------------------
 FAST-DS · Netherlands
@@ -97,7 +198,7 @@ Key takeaways
 - In that year your Dutch salary is taxable in India (credit for Dutch tax) and your Dutch account belongs in Schedule FA; the 30% ruling does not reduce Indian tax.
 - Fix it by 31 December 2026: compare FAST-DS Category A (60%) with ITR-U; Category B (Rs 1 lakh) only for accounts funded from taxed income.
 
-Next read: FAST-DS filing service · Onsite abroad? Foreign salary, residency and FAST-DS
+Next read: FAST-DS for NRIs in Germany · FAST-DS filing service
 
 ## The common pattern
 
@@ -2521,7 +2622,7 @@ Key takeaways
 - Indian banks deduct about 30% on NRO interest: reclaim the excess through an Indian return.
 - Indian mutual funds are taxed as foreign funds in Germany (Anlage KAP, Vorabpauschale).
 
-Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
+Next read: FAST-DS for NRIs in Germany · Residential status: NRI, RNOR or resident?
 Quick answer: if you live in Germany and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income (NRO interest, dividends, rent, gains on Indian shares, funds and property). Germany taxes the same income because you are resident there. Under the India-Germany treaty, Indian tax on interest and dividends is capped at 10%, and Germany credits only that 10%. Indian banks usually deduct about 30% on NRO interest, so the extra 20% is lost unless you claim it back through an Indian return. Missed years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in Germany
@@ -6495,7 +6596,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in the Netherlands · FAST-DS for NRIs abroad
+Next read: FAST-DS for NRIs in Germany · FAST-DS for NRIs in the Netherlands
 Quick answer: FAST-DS is not for everyone who lives in Europe. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
