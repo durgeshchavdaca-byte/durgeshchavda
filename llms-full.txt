@@ -78,6 +78,111 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fema-export-import-regulations-2026/
+------------------------------------------------------------------------
+FEMA · Trade
+
+# India's new export and import rules: 9 months to get paid, and what it means for foreign buyers
+
+From 1 October 2026, Indian exporters must realise export proceeds within 9 months, or 12 months if the export is invoiced or settled in rupees, under RBI's Foreign Exchange Management (Export and Import of Goods and Services) Regulations, 2026 as amended in September 2026. The rules also allow set-off with group companies and third-party payments, at the bank's discretion. Here is what changes for Indian exporters and for the foreign companies buying from them.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·6 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- From 1 October 2026, Indian exporters must realise proceeds within 9 months (12 months if invoiced or settled in rupees); the bank can extend.
+- Set-off with the same overseas party or its group, and third-party payments, are allowed if the AD bank agrees.
+- An exporter with proceeds overdue by more than a year can ship only against full advance or an irrevocable LC: check this in supplier due diligence.
+
+Next read: Vendor due diligence in India · Paying Indian suppliers safely
+
+## What the regulations are
+
+- Notified as FEMA 23(R)/2026-RB on 13 January 2026, replacing the FEMA (Export of Goods and Services) Regulations, 2015 and bringing imports into the same framework.
+
+- Amended by FEMA 23(R)/(1)/2026-RB on 22 September 2026. The amendment replaced the longer realisation periods in the January text (15 and 18 months) before they took effect.
+
+- In force from 1 October 2026. Your Indian bank (the AD bank) applies them and can grant most extensions itself.
+
+## How long the Indian exporter has to get paid
+
+Export | Realise within | From | 
+
+Goods | 9 months | Date of shipment | 
+
+Services, including software | 9 months | Date of invoice | 
+
+Goods sent to a warehouse outside India | 9 months | Date of sale from the warehouse | 
+
+Any of the above invoiced or settled in Indian rupees | 12 months | Same dates | 
+
+Project exports | As per the contract's payment terms | n/a | 
+
+The AD bank can extend the period on the exporter's request, citing reasons for the delay. Earlier periods for reference: 9 months up to 13 November 2025, 15 months from 14 November 2025 to 4 June 2026, and 9 months from 5 June 2026.
+
+## What it means if you buy from India
+
+Your situation | What to do | 
+
+You want credit terms longer than 9 months | Your supplier needs its bank to extend the period. Agree this before signing, or invoice in rupees (12 months). | 
+
+You both buy from and sell to the same Indian company or its group | Export receivables can now be set off against import payables with the same overseas party or its group or associate companies, if the Indian bank allows it. | 
+
+Payment will come from a group company or a third party | Third-party payments are allowed if the Indian bank is satisfied the deal is genuine. Tell your supplier in advance so it can clear this with its bank. | 
+
+Your supplier insists on full advance or a letter of credit | It may have exports unrealised for more than a year past the due date. Under the rules it can then export only against full advance payment or an irrevocable letter of credit. Ask why before you pay an advance. | 
+
+That last point belongs in supplier due diligence: an exporter with long-overdue receivables is a credit and continuity risk. See vendor due diligence in India and paying Indian suppliers safely.
+
+## For Indian exporters: the paperwork
+
+- Goods: an Export Declaration Form (EDF) for the full export value. At EDI ports it is part of the shipping bill.
+
+- Services: an EDF within 30 days from the end of the month in which the invoice is raised; one monthly EDF can cover all that month's invoices. For services other than software, it can be filed by the date payment is received.
+
+- EDPMS and IDPMS: your bank records each export and import and marks it off when paid. Banks can close entries up to Rs 10 lakh per bill on your declaration.
+
+- Caution list: exporters already on RBI's caution list on 30 September 2026 stay under the existing orders until removed. For new defaults, the advance-or-LC rule applies instead.
+
+## Imports in short
+
+Advance payments for imports must be backed by the import within the contract period (extendable by the bank), or the advance repatriated. An importer who fails to do so can make future import advances only against a standby letter of credit or a bank guarantee. The old fixed USD 200,000 advance threshold has not been carried forward; banks set their own policy.
+
+Setting up trade with India, or checking an Indian supplier? Supplier verification in India · Due diligence in India · Sourcing from India.
+
+## Sources
+
+- RBI: FEMA notifications (FEMA 23(R)/2026-RB and amendments)
+- RBI notification FEMA 23(R)/2026-RB, 13 January 2026 (via FISME)
+- KPMG: RBI notifies new export and import regulations
+- Taxguru: FEMA export-import regulations 2026, key changes from 1 October
+
+## Frequently asked questions
+What is the export realisation period in India from 1 October 2026?
+9 months from the date of shipment for goods and from the date of invoice for services, or 12 months where the export is invoiced or settled in Indian rupees. The exporter's bank can extend it on request.
+
+Did India change the export realisation period to 15 months?
+Only briefly. It was 15 months from 14 November 2025 to 4 June 2026. The January 2026 regulations proposed 15 and 18 months, but the September 2026 amendment replaced them with 9 and 12 months from 1 October 2026.
+
+Can an Indian company set off export receivables against import payables?
+Yes, with the same overseas buyer or supplier or its group or associate companies, if the AD bank allows it, within the realisation period.
+
+Can a foreign buyer pay an Indian exporter through a third party?
+Yes, if the Indian exporter's bank is satisfied the transaction is genuine. Agree it with the supplier before paying.
+
+Why would an Indian supplier ask for full advance payment?
+One reason is the rule that an exporter with proceeds unrealised for more than a year past the due date can export only against full advance or an irrevocable letter of credit. Check the supplier's position before paying a large advance.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-nri-sweden-nordics/
 ------------------------------------------------------------------------
 FAST-DS · Nordics
@@ -10418,7 +10523,7 @@ Key takeaways
 - Run it as a business with IEC and a current account, not via LRS.
 - No GST on goods that never enter India; profit is business income.
 
-Next read: Is this Indian supplier legit? Red flags and free checks · GST on export of services & LUT
+Next read: FEMA export and import rules 2026 · Is this Indian supplier legit? Red flags and free checks
 Quick answer: buying goods in one foreign country and selling them in another without the goods entering India is merchanting trade, covered by Regulation 16 of the FEMA (Export and Import of Goods and Services) Regulations, 2026. Run it as a business, not from a personal account: in practice banks expect an Importer Exporter Code (IEC) and a current account, and a sole proprietorship is the simplest structure. The purchase and sale legs must generally be completed within six months of each other (your bank can extend this for genuine delays). There is no GST on goods that move from one place outside India to another, and the profit is business income in India. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why this is merchanting trade, not export or LRS
@@ -20739,7 +20844,7 @@ Key takeaways
 - FEMA filings on past foreign investment are a common trap; regularise early.
 - Prepare a clean data room and a short vendor due diligence report.
 
-Next read: Due diligence in India · FEMA / RBI Compliance
+Next read: FEMA export and import rules 2026 · Due diligence in India
 Quick answer: if you are buying from an Indian vendor, due diligence means confirming that the company is real, registered, filing its returns and able to deliver, before you pay an advance or share your designs. If you are selling an Indian company or raising money, vendor due diligence is your own review of the financials, tax, FEMA filings and records before the buyer’s team arrives. Need this for your case? ask Durgesh on WhatsApp.
 
 Free template: our India supplier due diligence questionnaire (Word) covers company details, ownership and beneficial owners, financials, GST and ROC compliance, litigation, anti-bribery, labour and subcontractors, and data security. Send it to the vendor, then check the answers against MCA, GST and DGFT records and a site visit. Want the checks done for you? We verify Indian suppliers on the ground.
@@ -22298,7 +22403,7 @@ hello@durgeshchavda.com
 
 RBI moves FEMA compounding to regional offices (23 Oct 2026).
 Last updated: 13 November 2026. India’s first-quarter FDI equity inflows for 2026-27 were reported at about US$19.8 billion, with Singapore the largest source.
-Next read: Doing business in India: 2026 guide · Due diligence on an Indian business partner
+Next read: FEMA export and import rules 2026 · Doing business in India: 2026 guide
 
 ## Updates, newest first
 Date | Area | What changed | 
