@@ -78,6 +78,124 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-nri-sweden-nordics/
+------------------------------------------------------------------------
+FAST-DS · Nordics
+
+# FAST-DS for Indians in the Nordics: the year you moved is the one to check
+
+Most Indians working in Stockholm, Gothenburg, Oslo, Copenhagen or Helsinki are NRIs and outside FAST-DS. The exception is the year you moved: if you spent 182 days or more in India that April-to-March year, you were resident in India, so your first Nordic salary and the account it went into belonged in your Indian return.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- The year you moved to Sweden, Norway, Denmark or Finland is often an Indian resident year (182 days or more in India).
+- In that year your Nordic salary is taxable in India with credit for Nordic tax; expat schemes do not reduce Indian tax.
+- Fix it by 31 December 2026: compare FAST-DS Category A (60%) with ITR-U; Category B (Rs 1 lakh) only for assets funded from taxed income.
+
+Next read: FAST-DS filing service · FAST-DS for NRIs in Ireland
+
+## The common pattern
+
+- You joined a Nordic employer part-way through the Indian financial year, after spending most of that year in India.
+
+- That makes you resident and ordinarily resident in India for that year. For an Indian citizen leaving India for employment abroad, the test is 182 days or more in India.
+
+- Your salary for those months, your local bank account (SEB, Swedbank, Handelsbanken, Nordea, DNB, Danske Bank, OP) and any investment account opened that year were not in your Indian return.
+
+- From the next year you were an NRI. NRIs do not report foreign assets in Schedule FA, so later years are usually fine.
+
+Three ways to get FAST-DS right before 31 December 2026
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## How India sees that year
+
+Item | Indian position in a resident year | 
+
+Nordic salary | Taxable in India as part of global income, with credit for Nordic income tax actually paid under India's tax treaty with Sweden, Norway, Denmark or Finland (claimed with Form 67). | 
+
+Expat tax schemes | Swedish expert tax relief, the Danish researcher scheme, the Norwegian PAYE scheme and the Finnish key-employee regime are local reliefs. They do not reduce the salary India taxes; India credits only the tax actually paid. | 
+
+Bank and investment accounts | Had to be listed in Schedule FA, including a Swedish ISK or similar investment account. Under FAST-DS a bank account is valued at the total of deposits up to 31 March 2026, not the balance. | 
+
+Employer pension | A pension right held in that year belongs in Schedule FA. Contributions are usually not income in India until paid out, but check the plan. | 
+
+## Which route fits
+
+What was missed | Route | Cost | 
+
+Nordic salary never offered to tax in India | FAST-DS Category A, or an updated return (ITR-U) with credit for Nordic tax | 60% of the income under Category A. Nordic tax rates are high, so ITR-U often costs less if the year is within the 48-month window. Compare both | 
+
+Accounts funded by that untaxed salary | Go with the income, generally not Category B | Depends on the route above | 
+
+Accounts funded only from income already taxed in India | FAST-DS Category B | Flat Rs 1 lakh for all such assets | 
+
+Small accounts: balance never above Rs 20 lakh, funded from disclosed sources | Usually no declaration needed (FAST-DS FAQs) | n/a | 
+
+Compare both routes in rupees: FAST-DS vs ITR-U and the FAST-DS calculator.
+
+## Documents to gather
+
+- Days in India for the year you moved (passport stamps or travel history)
+
+- Payslips and the employer's annual income statement, and your local tax return or assessment for that year
+
+- Bank and investment account statements from opening to 31 March 2026
+
+- Your Indian return and Form 16 for that year
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an unreported foreign asset can attract a penalty of Rs 10 lakh per asset under the Black Money Act, plus tax.
+
+Want it handled? FAST-DS filing service · Elsewhere in Europe: FAST-DS for NRIs in Europe.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+
+## Frequently asked questions
+I moved to Sweden in December. Do I need FAST-DS?
+Check your days in India for that April-to-March year. With 182 days or more in India you were resident, so your Swedish salary for those months and your Swedish account should have been in your Indian return. If they were not, FAST-DS or an updated return fixes it before 31 December 2026.
+
+Does Swedish expert tax relief reduce my Indian tax?
+No. It is a Swedish relief. India taxes the salary in full for a resident year and gives credit only for Swedish tax actually paid.
+
+Is ITR-U cheaper than FAST-DS for Nordic salary?
+Often, because Nordic tax is high and India credits it. Category A costs 60% of the income; an updated return taxes it at Indian rates plus an additional amount, less the foreign tax credit. It must still be within the 48-month window.
+
+I am an NRI now. Do I report my Nordic accounts every year?
+No. Schedule FA applies only in years you are resident and ordinarily resident in India.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-nri-ireland/
 ------------------------------------------------------------------------
 FAST-DS · Ireland
@@ -462,7 +580,7 @@ Key takeaways
 - In that year your German salary is taxable in India with credit for German income tax (not social security); your German account belongs in Schedule FA.
 - Fix it by 31 December 2026: compare Category A (60%) with ITR-U; Category B (Rs 1 lakh) only for accounts funded from taxed income.
 
-Next read: FAST-DS filing service · FAST-DS for NRIs in the Netherlands
+Next read: FAST-DS for NRIs in Sweden, Norway, Denmark, Finland · FAST-DS filing service
 
 ## The common pattern
 
@@ -7375,7 +7493,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in Germany · FAST-DS for NRIs in the Netherlands
+Next read: FAST-DS for NRIs in Sweden, Norway, Denmark, Finland · FAST-DS for NRIs in Germany
 Quick answer: FAST-DS is not for everyone who lives in Europe. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
