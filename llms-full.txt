@@ -78,6 +78,107 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-nri-netherlands/
+------------------------------------------------------------------------
+FAST-DS · Netherlands
+
+# FAST-DS for Indians in the Netherlands: the year you moved is the one to check
+
+Most Indians who move to the Netherlands on a highly skilled migrant permit become NRIs. But the financial year in which you moved is different: if you spent 182 days or more in India that year, you were still resident, and your first Dutch salary and Dutch bank account belonged in your Indian return.
+
+By CA Durgesh Chavda·Last reviewed 4 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (28 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a question
+Key takeaways
+- The year you moved to the Netherlands is often an Indian resident year (182 days or more in India).
+- In that year your Dutch salary is taxable in India (credit for Dutch tax) and your Dutch account belongs in Schedule FA; the 30% ruling does not reduce Indian tax.
+- Fix it by 31 December 2026: compare FAST-DS Category A (60%) with ITR-U; Category B (Rs 1 lakh) only for accounts funded from taxed income.
+
+Next read: FAST-DS filing service · Onsite abroad? Foreign salary, residency and FAST-DS
+
+## The common pattern
+
+- You moved to the Netherlands in, say, November or December, after spending most of that April-to-March year in India.
+
+- You were therefore resident and ordinarily resident in India for that year, even though you were living in the Netherlands by March.
+
+- Your Dutch salary for those months, and the Dutch salary account it was paid into, were not shown in your Indian return (no foreign salary, no Schedule FA).
+
+- From the next year you were an NRI, so later years are usually fine.
+
+## How India sees that year
+
+Item | Indian position in a resident year | 
+
+Dutch salary | Taxable in India as part of global income, with credit for Dutch tax actually paid under the India-Netherlands tax treaty (claimed with Form 67). | 
+
+Dutch 30% facility | A Dutch exemption only. It does not reduce the salary India taxes; India gives credit only for Dutch tax actually paid. | 
+
+Dutch bank account | Had to be listed in Schedule FA. Under FAST-DS a bank account is valued at the total of deposits up to 31 March 2026, not the balance. | 
+
+## Which route fits
+
+What was missed | Route | Cost | 
+
+Dutch salary never offered to tax in India | FAST-DS Category A, or an updated return (ITR-U) with credit for Dutch tax | 60% of the income under Category A; ITR-U can cost less where Dutch tax was high. Compare both | 
+
+A Dutch account funded by that untaxed salary | Goes with the income, generally not Category B | Depends on the route above | 
+
+An account funded only from income already taxed in India | FAST-DS Category B | Flat Rs 1 lakh for all such assets | 
+
+Small accounts: balance never above Rs 20 lakh, funded from disclosed sources | Usually no declaration needed (FAST-DS FAQs) | n/a | 
+
+Compare the two routes in rupees before you choose: FAST-DS vs ITR-U, and the FAST-DS calculator.
+
+## Documents to gather
+
+- Days in India for the year you moved (passport stamps or travel history)
+
+- Dutch payslips and the annual statement (jaaropgaaf), and your Dutch tax assessment for that year
+
+- Dutch bank statements from opening to 31 March 2026
+
+- Your Indian return and Form 16 for that year
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, an unreported foreign asset can attract a penalty of Rs 10 lakh per asset under the Black Money Act, plus tax. Dutch statements and tax assessments can take time to download or request, so start now.
+
+Want it handled? FAST-DS filing service · more on NRIs in the Netherlands: Indian tax for NRIs in the Netherlands.
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+- Belastingdienst: 30% facility for incoming employees
+
+## Frequently asked questions
+I moved to the Netherlands in December. Do I need FAST-DS?
+Check your days in India for that April-to-March year. If you were in India 182 days or more, you were resident for that year, so your Dutch salary for those months and your Dutch bank account should have been in your Indian return. If they were not, FAST-DS or an updated return fixes it before 31 December 2026.
+
+Does the Dutch 30% ruling reduce my Indian tax?
+No. It is a Dutch exemption. India taxes the salary in full for a resident year and gives credit only for Dutch tax actually paid.
+
+Can my Dutch bank account go in FAST-DS Category B?
+Only if it was funded from income already taxed in India. An account funded by Dutch salary that was never offered to tax in India generally goes with that income instead.
+
+Is FAST-DS or ITR-U cheaper for Dutch salary?
+It depends on how much Dutch tax you paid. Category A costs 60% of the income; an updated return taxes the income at Indian rates plus an additional amount, with credit for Dutch tax. Work out both in rupees.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/rbi-repo-rate-hike-december-2026-nri/
 ------------------------------------------------------------------------
 NRI update · 4 December 2026
@@ -2218,7 +2319,7 @@ Key takeaways
 - Box 3 counts Indian deposits, funds and shares at their 1 January value: 36% on a deemed return above EUR 59,357 in 2026.
 - Missed years: belated return for FY 2025-26 by 31 December 2026; ITR-U back to FY 2021-22, no refunds.
 
-Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
+Next read: FAST-DS for NRIs in the Netherlands · Residential status: NRI, RNOR or resident?
 Quick answer: if you live in the Netherlands and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income (NRO interest, dividends, rent, gains on Indian shares, funds and property). Under the India-Netherlands treaty, Indian tax on interest and dividends is capped at 10%, but banks usually deduct about 30% on NRO interest, so the excess comes back only through an Indian return. In the Netherlands, your Indian deposits, funds and shares count in Box 3, which taxes a deemed return on your net assets above the tax-free allowance. Missed Indian years: FY 2025-26 can be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what can be recovered.
 
 ## What India taxes while you live in the Netherlands
@@ -6394,7 +6495,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
+Next read: FAST-DS for NRIs in the Netherlands · FAST-DS for NRIs abroad
 Quick answer: FAST-DS is not for everyone who lives in Europe. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
