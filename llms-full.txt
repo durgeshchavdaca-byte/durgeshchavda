@@ -17499,6 +17499,9 @@ Deciding whether to file at all? What happens if you miss the FAST-DS deadline.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+What is the full form of FAST-DS?
+FAST-DS stands for the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. It is a one-time window, open from 16 August to 31 December 2026, for people who held foreign assets or earned foreign income in a year they were resident in India and did not report it. Category B costs a flat Rs 1 lakh; Category A costs 60% of the value.
+
 Is the FAST-DS email from the Income Tax Department a notice?
 No. It describes itself as an automated advisory, not a legal notice, and does not ask for a reply. A real notice appears under Pending Actions on the e-filing portal.
 
@@ -28658,6 +28661,9 @@ Deciding whether to file at all? What happens if you miss the FAST-DS deadline.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+What is the full form of FAST-DS?
+FAST-DS stands for the Foreign Assets of Small Taxpayers Disclosure Scheme, 2026. It is a one-time window, open from 16 August to 31 December 2026, for people who held foreign assets or earned foreign income in a year they were resident in India and did not report it. Category B costs a flat Rs 1 lakh; Category A costs 60% of the value.
+
 Has the FAST-DS deadline been extended beyond 31 December 2026?
 No. As of 2 December 2026 no extension has been announced, so Form 1 has to be filed by 31 December 2026. Do not plan on an extension: after 31 December the fixed price and immunity are gone, and the Black Money Act applies to any undisclosed foreign asset found later. We will update this page if that changes.
 
