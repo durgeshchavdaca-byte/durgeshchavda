@@ -78,6 +78,65 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/tools/nri-property-tds-calculator/
+------------------------------------------------------------------------
+Free tool
+
+# NRI property sale TDS calculator: see what the buyer will deduct
+
+When an NRI sells property in India, the buyer must deduct TDS, and in practice it is worked out on the whole sale price, not your gain. Enter the price and your cost to see the TDS, the tax you really owe and the excess that gets stuck.
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+## TDS rates on property sold by an NRI (2026-27)
+
+Sale price | Long-term (over 24 months) | Short-term (24 months or less) | 
+
+Up to Rs 50 lakh | 13.00% (12.5% + 4% cess) | 31.20% | 
+
+Rs 50 lakh to Rs 1 crore | 14.30% (with 10% surcharge) | 34.32% | 
+
+Rs 1 crore to Rs 2 crore | 14.95% (with 15% surcharge) | 35.88% | 
+
+Above Rs 2 crore | 14.95% (surcharge capped at 15%) | 39.00% (25% surcharge) | 
+
+Long-term gains on property are taxed at 12.5% without indexation for transfers from 23 July 2024. The option of 20% with indexation is for resident individuals and HUFs only, not NRIs.
+
+## Why the TDS is so high
+
+The buyer cannot know your cost, so unless you hand over a lower deduction certificate the buyer deducts on the full price. On a Rs 1.2 crore sale with a Rs 45 lakh cost, that is about Rs 17.9 lakh of TDS against tax of about Rs 10.7 lakh on the Rs 75 lakh gain.
+
+## How to reduce it
+
+- Apply for a lower deduction certificate in Form 128 (earlier Form 13) on the income tax portal before the sale, with the purchase deed, sale agreement and cost workings. See the Form 128 guide.
+
+- Give the certificate to the buyer, who then deducts at the rate it states.
+
+- File your return for the year to claim any excess back, and to claim reinvestment exemptions.
+
+The buyer needs a TAN to deduct and deposit TDS on a purchase from an NRI and must issue you the TDS certificate. More detail: TDS on property sale by NRI, selling inherited property, and the capital gains calculator.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Frequently asked questions
+What is the TDS rate when an NRI sells property in India?
+For property held over 24 months, 12.5% plus surcharge and 4% cess: 13% up to Rs 50 lakh, 14.3% from Rs 50 lakh to Rs 1 crore, and 14.95% above Rs 1 crore. For property held 24 months or less, 30% plus surcharge and cess.
+
+Is TDS on NRI property sale deducted on the full sale price?
+In practice yes, unless the seller gives the buyer a lower deduction certificate. The certificate sets TDS based on the estimated tax on the gain.
+
+How do I reduce TDS on selling property as an NRI?
+Apply for a lower deduction certificate in Form 128 on the income tax portal before the sale and give it to the buyer. Any remaining excess can be claimed back by filing your return.
+
+Does the buyer need a TAN to buy property from an NRI?
+The buyer deducts and deposits TDS as a payment to a non-resident and issues the TDS certificate; check the current filing route on the income tax portal before the sale.
+
+Can NRIs claim indexation on property sold in 2026?
+No. NRIs pay 12.5% without indexation on long-term gains. The 20%-with-indexation option for property bought before 23 July 2024 is available only to resident individuals and HUFs.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/india-oman-cepa-business-guide/
 ------------------------------------------------------------------------
 India · Trade agreements
@@ -186,6 +245,7 @@ Book a 20-min call
 hello@durgeshchavda.com
 
 ⏳ Selling property in India? Cut the TDS before you sign (26 days left). A lower-deduction certificate (Form 128) limits TDS to the tax on your actual gain instead of the full sale price. Apply before the sale: it can take a few weeks.Book a 20-min property sale callWhatsApp a questionNRI property sale service
+Calculate it: see the TDS on your sale, the tax you actually owe and the excess, with the NRI property sale TDS calculator.
 Key takeaways
 - India has no inheritance tax; tax arises when the inherited property is sold.
 - Cost and holding period of the previous owner carry over; NRIs pay 12.5% on long-term gains without indexation.
@@ -14452,6 +14512,8 @@ Most NRIs lose money on a property sale in India in the same three places: TDS d
 
 Plan your property sale
 hello@durgeshchavda.com
+
+Calculate it: see the TDS on your sale, the tax you actually owe and the excess, with the NRI property sale TDS calculator.
 
 ## What we do
 
