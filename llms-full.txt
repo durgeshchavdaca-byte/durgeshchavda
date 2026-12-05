@@ -78,6 +78,93 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/can-oci-buy-property-in-india/
+------------------------------------------------------------------------
+OCI · Property
+
+# Can OCI cardholders buy property in India? Yes, with three exceptions
+
+An Overseas Citizen of India (OCI) cardholder can buy a flat, house, office or shop in India without RBI approval, on the same footing as an NRI. The exceptions are agricultural land, farm houses and plantation property. The rules come from FEMA's Non-Debt Instruments Rules, 2019 and RBI's directions on immovable property.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- OCI cardholders can buy residential and commercial property in India without RBI approval, but not agricultural land, farm houses or plantations.
+- Agricultural land can be inherited; gifts of other property are allowed from relatives.
+- Pay through banking channels or NRE/FCNR/NRO accounts; sale proceeds can be repatriated within FEMA limits.
+
+Next read: NRI property sale service · Can foreigners buy property in India?
+
+## What an OCI cardholder can and cannot acquire
+
+How acquired | Residential and commercial property | Agricultural land, farm house, plantation | 
+
+Purchase | Yes, any number | No | 
+
+Gift | Yes, from a resident Indian, NRI or OCI who is a relative | No | 
+
+Inheritance | Yes | Yes, from a person who held it lawfully | 
+
+No prior RBI approval is needed for residential or commercial property; RBI confirmed this in a December 2021 press release.
+
+## Buying with a foreign spouse
+
+A foreign-national spouse who is not an NRI or OCI can buy one property jointly with the NRI or OCI spouse (not agricultural land, a farm house or plantation), paid from the couple’s permitted funds, if the marriage has been registered and has lasted for at least two years before the purchase.
+
+## How to pay
+
+- Through money remitted to India through banking channels, or from your NRE, FCNR(B) or NRO account.
+
+- Not with traveller’s cheques or foreign currency notes.
+
+- Home loans from Indian banks are available to OCIs; repay from your NRE, NRO or FCNR account or by remittance.
+
+## Selling, and taking the money out
+
+- You can sell residential or commercial property to a resident Indian, an NRI or an OCI. Inherited agricultural land, a farm house or plantation can be sold only to an Indian citizen resident in India.
+
+- If you are non-resident, the buyer deducts TDS on the price; see the NRI property sale TDS calculator.
+
+- Proceeds can be repatriated up to the foreign exchange you brought in, for up to two residential properties; other balances can go out from your NRO account within the USD 1 million a year limit, after tax and with a CA certificate.
+
+## Tax for OCI owners
+
+Tax depends on residency, not on the OCI card. A non-resident OCI is taxed like an NRI on Indian rent and capital gains. An OCI living in India may become resident and then report worldwide income and foreign assets; see OCI holders and residency.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- RBI: FAQs on purchase of immovable property
+- RBI Master Direction: acquisition and transfer of immovable property under FEMA
+- RBI press release: acquisition of immovable property by NRIs/OCIs (Dec 2021)
+
+## Frequently asked questions
+Can OCI cardholders buy property in India?
+Yes. They can buy any number of residential or commercial properties without RBI approval, but not agricultural land, farm houses or plantation property.
+
+Can an OCI inherit agricultural land in India?
+Yes. Inheritance of any property, including agricultural land, is allowed. It can later be sold only to an Indian citizen resident in India.
+
+Can an OCI receive property as a gift?
+Yes, residential or commercial property from a relative who is a resident Indian, NRI or OCI. Agricultural land, farm houses and plantations cannot be gifted to an OCI.
+
+Can my foreign spouse buy property in India with me?
+A foreign spouse who is not an NRI or OCI can buy one property jointly with the NRI or OCI spouse, if the marriage is registered and has lasted at least two years.
+
+How can an OCI pay for property in India?
+By remittance through banking channels or from NRE, FCNR or NRO accounts, not by traveller's cheques or foreign currency notes. Indian home loans are also available.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/tools/nri-property-tds-calculator/
 ------------------------------------------------------------------------
 Free tool
@@ -942,7 +1029,7 @@ Key takeaways
 - Only resident and ordinarily resident (ROR) years need Schedule FA; newcomers are usually RNOR for the first years.
 - If foreign accounts, pensions or shares were left out in ROR years, file FAST-DS (Rs 1 lakh Category B or 60% Category A) or ITR-U by 31 December 2026.
 
-Next read: Form 173B: five-year exemption on foreign income · FAST-DS filing service
+Next read: Can OCI cardholders buy property in India? · Form 173B: five-year exemption on foreign income
 
 ## Step 1: were you resident in India that year?
 
@@ -29644,7 +29731,7 @@ Key takeaways
 - NRIs and OCIs can buy homes and commercial property, but not agricultural land.
 - NRIs and OCIs can repatriate up to USD 1 million a year from NRO accounts after tax.
 
-Next read: NRI Tax & Investment Services · TDS on sale of property by an NRI
+Next read: Can OCI cardholders buy property in India? · NRI Tax & Investment Services
 Quick answer: it depends on where the foreigner lives. A foreign national living in India (FEMA resident: here more than 182 days in the last financial year for a job, business or an indefinite stay) can buy a home or commercial property, paid through Indian banking channels. A foreign national living outside India cannot buy: only inherit from a person resident in India, or lease for up to 5 years. OCI cardholders and NRIs can buy homes and commercial property freely. NRIs, OCIs and foreigners abroad cannot buy agricultural land, plantations or farmhouses; for foreigners living in India, state land laws apply. Citizens of Pakistan, Bangladesh, Sri Lanka, Afghanistan, China, Iran, Nepal and Bhutan need prior RBI permission. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Who can buy what
