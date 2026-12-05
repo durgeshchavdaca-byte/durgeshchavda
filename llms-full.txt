@@ -78,6 +78,129 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-documents-checklist/
+------------------------------------------------------------------------
+FAST-DS · Checklist
+
+# FAST-DS documents checklist: what to collect, and where to get it
+
+Most of the time in a FAST-DS filing goes into collecting documents from foreign banks, brokers and employers, not into the form itself. Here is the checklist by asset type, with where each document comes from. Start now: some foreign banks take one to three weeks to send older statements, and Form 1 must be filed by 31 December 2026.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- Collect days in India, Indian returns, and for each asset the statements up to 31 March 2026.
+- Bank accounts are valued at total deposits up to 31 March 2026; shares at their 31 March 2026 value.
+- Proof of the source of money decides Category B (Rs 1 lakh) or Category A (60%).
+
+Next read: FAST-DS filing service · FAST-DS calculator
+
+## About you (every case)
+
+Document | Why | Where to get it | 
+
+Days in India for each year you held the asset | Residency decides whether the year counts (resident and ordinarily resident years only) | Passport stamps, travel history, or the immigration portal of the country you lived in | 
+
+Indian income tax returns and Form 16 for those years | Shows what was reported and taxed in India | Income tax e-filing portal | 
+
+PAN and Aadhaar details, and your current contact address abroad | Needed for Form 1 | Your records | 
+
+Three ways to get FAST-DS right before 31 December 2026 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## Foreign bank accounts
+
+Document | Why | Where to get it | 
+
+Statements from account opening to 31 March 2026 | Under FAST-DS a bank account is valued at the total of deposits up to 31 March 2026, not the balance | Online banking archive; for older years, a written request to the bank | 
+
+Account opening date, and closing date if closed | Shows which years the account existed | Bank letter or first statement | 
+
+Peak balance in each year | Accounts that never went above Rs 20 lakh and were funded from disclosed money usually need no declaration (FAST-DS FAQs) | Statements | 
+
+## Shares, RSUs, ESPP and brokerage accounts
+
+Document | Why | Where to get it | 
+
+Holding statement showing value on 31 March 2026 | Shares are valued as on 31 March 2026 | Broker or equity plan portal (for example the plan administrator your employer uses) | 
+
+Grant, vest and sale history for RSUs and ESPP | Vested RSUs are salary in the year of vesting; shows what was income and when | Equity plan portal: grant and release confirmations | 
+
+Annual tax forms from the foreign broker | Dividends, sales and foreign tax withheld | Broker tax documents section | 
+
+US stocks bought through an Indian app are also foreign assets: see FAST-DS for US stocks bought via Indian apps.
+
+## Foreign salary and other foreign income
+
+Document | Why | Where to get it | 
+
+Payslips and the annual earnings statement for the year in question | Foreign salary earned in a resident year is taxable in India | Employer payroll portal | 
+
+Foreign tax return or assessment for that year | Credit for foreign tax actually paid (relevant when comparing FAST-DS with an updated return) | Foreign tax authority's online account | 
+
+## Foreign property, pensions and other assets
+
+- Property: purchase deed, purchase price and date, and any loan statement, plus how it was funded.
+
+- Pensions and retirement accounts (401(k), IRA, UK workplace pension, superannuation): the latest annual statement and the statement nearest 31 March 2026.
+
+- Foreign insurance policies with a cash value: the policy statement showing the cash or surrender value.
+
+## Proof of source of money
+
+For each asset, show where the money came from. It decides the category: assets funded from income already taxed in India (or earned while you were an NRI) point to Category B, a flat Rs 1 lakh; untaxed income points to Category A, 60% of the value. Keep the Indian bank statements showing the outward remittance, or the foreign payslips that funded the account.
+
+## Next step
+
+Once you have the documents, work out the category and the cost with the FAST-DS calculator, or compare routes in FAST-DS vs ITR-U. The FAST-DS Self-Check Kit includes this checklist as a worksheet and ready-to-send emails to foreign banks and brokers asking for the statements you need. If you would rather a CA checked your documents, the 48-hour written review gives you the category and the amount in writing.
+NRI Desk on WhatsApp. FAST-DS reminders and rule changes before 31 December, plus new guides, in one free community. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department: FAST-DS FAQs
+- Income Tax Department: Supplementary FAQs on FAST-DS
+
+## Frequently asked questions
+What documents do I need for FAST-DS?
+Your days in India for each relevant year, your Indian returns, and for each foreign asset: bank statements up to 31 March 2026 (accounts are valued at total deposits), share and RSU statements with the 31 March 2026 value, payslips and foreign tax returns for any foreign salary, and proof of where the money came from.
+
+How far back do I need foreign bank statements?
+From the date the account was opened up to 31 March 2026, because a bank account is valued at the total of deposits made into it up to that date.
+
+What if my foreign bank cannot send old statements in time?
+Ask in writing now and keep the request. Use what you can download online, and note the gap. A CA can advise how to estimate and disclose the missing period.
+
+Do I need documents for accounts below Rs 20 lakh?
+Keep the statements showing the peak balance never went above Rs 20 lakh and that the money came from disclosed sources. Such accounts usually need no declaration under the FAST-DS FAQs.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/nri-community/
 ------------------------------------------------------------------------
 Community · WhatsApp
@@ -18410,7 +18533,7 @@ Key takeaways
 - Deposits from non-resident earnings or taxed income: ₹1 lakh flat; from untaxed income: 60%.
 - Under ₹20 lakh of non-property foreign assets, the ₹10 lakh penalty generally does not apply; still report them.
 
-Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS filing service
+Next read: FAST-DS documents checklist · Onsite abroad? Foreign salary, residency and FAST-DS
 Old account abroad? We rebuild the deposit history, choose the category and file before 31 December.WhatsApp usBook a 20-min callHow we file
 
 ## The sum-of-deposits rule
@@ -28657,7 +28780,7 @@ Cost: a flat ₹1 lakh where the asset was bought from income already taxed in I
 
 Deadline: file Form 1 on the income-tax e-filing portal by 31 December 2026. Check your number.
 
-Next read: FAST-DS filing service · FAST-DS calculator
+Next read: FAST-DS documents checklist · FAST-DS filing service
 
 ## What FAST-DS is
 
