@@ -78,6 +78,106 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/tds-on-nro-interest-refund/
+------------------------------------------------------------------------
+NRI tax · NRO interest
+
+# TDS on NRO interest: 31.2% deducted, most of it refundable
+
+Indian banks deduct tax at 31.2% on interest from NRO savings and fixed deposits of NRIs, whatever the amount. That is the top rate. An NRI whose only Indian income is modest interest usually owes much less, and often nothing. The difference comes back only if you file an Indian income tax return.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a 20-min NRI tax call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- Banks deduct 31.2% TDS on NRO interest; NRE and FCNR interest is tax-free for NRIs.
+- With only NRO interest of Rs 3 lakh, the whole Rs 93,600 TDS is refundable (FY 2025-26, new regime).
+- Claim it by filing a return; for FY 2025-26 the belated return closes on 31 December 2026.
+
+Next read: NRI Tax & Investment Services · NRE vs NRO vs FCNR
+
+## Why 31.2%
+
+- Interest on an NRO account is taxable in India for an NRI. The bank deducts tax at 30% plus 4% health and education cess, which is 31.2% (more with surcharge on very high income).
+
+- Interest on NRE and FCNR deposits is tax-free while you are an NRI, so no TDS is deducted on it.
+
+- The bank does not know your total income, so it deducts at the top rate. Your actual tax depends on your total Indian income and the slab rates.
+
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## How much comes back: worked examples (FY 2025-26, new regime)
+
+NRO interest for the year (only Indian income) | TDS deducted at 31.2% | Actual tax incl. cess | Refund on filing | 
+
+Rs 3,00,000 | Rs 93,600 | Nil (below the Rs 4 lakh basic exemption) | Rs 93,600 | 
+
+Rs 6,00,000 | Rs 1,87,200 | Rs 10,400 (5% on Rs 2 lakh, plus cess) | Rs 1,76,800 | 
+
+Rs 10,00,000 | Rs 3,12,000 | Rs 41,600 (5% on Rs 4 lakh, 10% on Rs 2 lakh, plus cess) | Rs 2,70,400 | 
+
+NRIs do not get the section 87A rebate that makes income up to Rs 12 lakh tax-free for residents, so the slabs above apply in full. Other Indian income (rent, capital gains) changes the result. Work it out with the NRI income tax calculator.
+
+## How to claim the refund
+
+- Download Form 26AS and the AIS from the income tax portal to see the TDS the bank deposited.
+
+- File your Indian return (usually ITR-2 for NRIs) reporting the interest and claiming the TDS.
+
+- The refund is paid to an Indian bank account that is pre-validated on the portal (an NRO account works).
+
+Deadline: for FY 2025-26, the belated return can be filed until 31 December 2026. After that, an updated return (ITR-U) cannot be used to claim a refund. See belated ITR filing.
+
+## Paying less TDS in future
+
+- Treaty rate: if you live in a country with a tax treaty with India, the bank can deduct at the treaty rate on interest (often 10% to 15%) if you give it a Tax Residency Certificate, Form 41 and a self-declaration, with your PAN.
+
+- Lower deduction certificate: apply in Form 128 for a certificate that tells the bank to deduct at a lower rate or nil, based on your estimated income.
+
+- Move savings to NRE where the money is eligible (foreign earnings), so the interest is tax-free in India.
+
+Work out your own refund, and the NRO-to-NRE and treaty-rate checklists, with the NRI Tax Starter Pack (Excel). Or have it done: NRI tax services.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department e-filing portal (Form 26AS, AIS, ITR)
+
+## Frequently asked questions
+Why does my bank deduct 31.2% TDS on NRO interest?
+Because for NRIs the bank deducts tax at the top rate, 30% plus 4% cess, without knowing your total income. Your actual tax is usually lower, and the excess comes back when you file a return.
+
+Is NRE interest taxable for NRIs?
+No. Interest on NRE and FCNR deposits is tax-free in India while you are a non-resident, so no TDS is deducted.
+
+How do I get the NRO TDS refund?
+File an Indian income tax return for the year, report the interest and claim the TDS shown in Form 26AS. The refund goes to a pre-validated Indian bank account.
+
+What is the last date to claim the refund for FY 2025-26?
+31 December 2026, by filing a belated return. An updated return cannot be used to claim a refund.
+
+Can I stop the bank deducting 31.2%?
+Yes, partly. Give the bank a Tax Residency Certificate, Form 41 and a self-declaration to get the treaty rate, or obtain a lower deduction certificate in Form 128.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-documents-checklist/
 ------------------------------------------------------------------------
 FAST-DS · Checklist
@@ -11332,12 +11432,13 @@ By CA Durgesh Chavda·Last reviewed 19 November 2026·4 min read
 Move your NRO money
 hello@durgeshchavda.com
 
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Up to USD 1 million a year from NRO, after tax.
 - Form 145 always; Form 146 CA certificate above Rs 5 lakh a year.
 - Limit is per person per financial year, across all banks.
 
-Next read: RBI repo hike to 6%: what it means for NRIs · Residential status: NRI, RNOR or resident?
+Next read: TDS on NRO interest: getting the 31.2% back · RBI repo hike to 6%: what it means for NRIs
 Quick answer: you can move up to USD 1 million per financial year (April to March) from NRO to NRE or abroad, once tax on the money has been paid. You file Form 145 (formerly 15CA) online. For amounts above ₹5 lakh in a financial year, a chartered accountant’s certificate in Form 146 (formerly 15CB) is generally needed too; below that, Form 145 alone is usually enough, though some banks still ask for the certificate. Current income such as rent, interest, dividends and pension can be repatriated after tax. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What you can move
@@ -11353,6 +11454,15 @@ Inheritance, gift from a relative, return of your own money (for example a chit 
 Savings from when you were resident | Yes, within USD 1 million a year | Show that the income was taxed when earned | 
 
 Moving money from NRO to NRE or abroad? Get the forms, documents and tax position for your case in 15 minutes.Book a 20-min call
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
 
 ## Forms 145 and 146: which you need
 
@@ -11395,6 +11505,7 @@ Moving money from NRO to NRE or abroad? Get Form 146 and the paperwork right in 
 - Assuming the limit is per account. It is per person, per financial year, across all banks.
 
 Related: NRI repatriation from an NRO account, NRE vs NRO vs FCNR, our NRI money transfer service.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
 
 ## Sources
 
@@ -26457,7 +26568,7 @@ hello@durgeshchavda.com
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (27 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Year-end list: NRI tax checklist before 31 December 2026.
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
-Next read: RBI repo hike to 6%: what it means for NRIs · TDS on sale of property by an NRI
+Next read: TDS on NRO interest: getting the 31.2% back · RBI repo hike to 6%: what it means for NRIs
 
 Quick answers
 
