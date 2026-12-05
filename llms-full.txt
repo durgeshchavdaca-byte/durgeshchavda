@@ -78,6 +78,113 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-how-far-back-old-years/
+------------------------------------------------------------------------
+FAST-DS · Old years
+
+# How far back does FAST-DS go? Further than the usual 3 or 5 years
+
+Many NRIs assume that a foreign account from a year they lived in India, a decade ago, is long closed for tax purposes. Under the normal income tax rules that would often be true. But undisclosed foreign assets fall under the Black Money Act, which charges an asset on its value in the year it comes to the tax officer's notice. That is why FAST-DS, open until 31 December 2026, matters even for old years.
+
+By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+
+Book a FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (27 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- Income tax reassessment stops at 3 or 5 years, and ITR-U at 48 months, but the Black Money Act has no neat cut-off for undisclosed foreign assets.
+- Only resident and ordinarily resident years count; for most NRIs that is just the year they moved.
+- FAST-DS covers old assets at their 31 March 2026 value (Rs 1 lakh Category B or 60% Category A) if filed by 31 December 2026.
+
+Next read: FAST-DS filing service · Missed the FAST-DS deadline?
+
+## Three sets of time limits
+
+Route | How far back | 
+
+Income tax reassessment (escaped income) | Generally 3 years from the end of the assessment year, or up to 5 years where the escaped income is Rs 50 lakh or more | 
+
+Updated return (ITR-U) | Within 48 months from the end of the relevant assessment year, so roughly the last four years only | 
+
+Black Money Act (undisclosed foreign asset) | No neat cut-off. The asset is charged on its value in the previous year in which it comes to the Assessing Officer's notice (proviso to section 3(1)). An undeclared asset acquired before the Act began is deemed acquired in the year a notice under section 10 is issued (section 72(c)) | 
+
+So an asset from 2016 that was never reported can still be taxed when it is discovered, at its value then, with penalties on top. An updated return cannot reach that year, and the reassessment limits do not protect it.
+
+Three ways to get FAST-DS right before 31 December 2026
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## Who this actually affects
+
+- Only resident and ordinarily resident years count. NRIs and RNORs do not report foreign assets in Schedule FA, so years abroad are outside this.
+
+- The usual problem is one year: the year you moved abroad, if you still spent 182 days or more in India that year and opened or held a foreign account.
+
+- Returning NRIs: years after you became resident and ordinarily resident again, if foreign accounts, pensions or shares were left out.
+
+## What often takes people out of it
+
+- Small accounts: from 1 October 2024 the Black Money Act penalty for not reporting does not apply where the total value of foreign assets other than immovable property is Rs 20 lakh or less. The FAST-DS FAQs apply the same Rs 20 lakh idea to small accounts funded from disclosed sources.
+
+- Money earned after you became an NRI is not undisclosed Indian income, even if it sits in a foreign account.
+
+- Income already taxed in India that funded the asset puts it in FAST-DS Category B, a flat Rs 1 lakh.
+
+## What FAST-DS does for old years
+
+FAST-DS covers foreign assets held up to 31 March 2026, whatever the year they were acquired, and values them as on 31 March 2026. Category B costs a flat Rs 1 lakh; Category A costs 60% of the value. Either way you get immunity and certainty, instead of an open-ended exposure that could be valued years from now. Work out your position with the FAST-DS calculator, or read what happens if you miss the deadline.
+
+## Deadline
+
+FAST-DS Form 1 must be filed by 31 December 2026. After that, the Black Money Act penalty for an unreported foreign asset can be Rs 10 lakh, plus tax at its value when discovered.
+
+Want it handled? FAST-DS filing service.
+
+## Sources
+
+- Income Tax Department: Black Money Act, section 4
+- Income Tax Department: FAST-DS FAQs
+- itatonline: Taxation of undisclosed foreign income and asset (Income-tax Act and Black Money Act)
+- Khaitan & Co: A decade of the Black Money Act
+- LiveLaw: Relevancy of assessment year for taxing foreign assets under the Black Money Act
+
+## Frequently asked questions
+I moved abroad 10 years ago. Do I still need to think about FAST-DS?
+Only if you were resident and ordinarily resident in India in a year you held a foreign asset that was not reported, usually the year you moved. The Black Money Act charges an undisclosed foreign asset when it comes to the tax officer's notice, so an old year is not automatically closed. If your foreign accounts never exceeded Rs 20 lakh and were funded from disclosed money, there is usually nothing to do.
+
+Is there a time limit under the Black Money Act?
+There is no simple cut-off like the 3 or 5-year income tax reassessment limits. An undisclosed foreign asset is charged on its value in the year it comes to the Assessing Officer's notice, and older undeclared assets are deemed acquired in the year a notice is issued.
+
+Can I file an updated return (ITR-U) for an old year instead?
+Only within 48 months from the end of the relevant assessment year. Older years cannot be fixed with ITR-U, so FAST-DS is the route for them.
+
+Are my NRI years affected?
+No. NRIs, and residents who are not ordinarily resident, do not report foreign assets in Schedule FA.
+
+What is the FAST-DS deadline?
+Form 1 must be filed by 31 December 2026.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India–US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-oci-foreign-citizens/
 ------------------------------------------------------------------------
 FAST-DS · OCI and expats
@@ -2725,7 +2832,7 @@ Key takeaways
 - Inside the scheme: Category B Rs 1 lakh flat; Category A 30% tax plus an equal amount.
 - Safe to skip if everything was reported, you were non-resident in those years, or only FY 2025-26 needs a revised return.
 
-Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · Got the FAST-DS email from Income Tax?
+Next read: How far back does FAST-DS go? · FAST-DS 2026: disclose foreign assets by 31 Dec
 Quick answer: not filing FAST-DS is not an offence in itself. But after 31 December 2026 the scheme’s fixed price and immunity are gone. If the department then finds a foreign asset that was never reported, the Black Money Act applies: for undisclosed foreign income or assets, tax at 30% plus a penalty of three times the tax, about 120% of the value; where only the reporting was missed, a ₹10 lakh penalty; and prosecution is possible. Inside FAST-DS, Category B is a flat ₹1 lakh for all years and assets, and Category A is 30% tax plus an equal amount. If you are not sure which side you fall on, check your number before the window closes.
 
 ## Inside the scheme vs outside it
@@ -4798,7 +4905,7 @@ Key takeaways
 - ITR-U adds income to one year with 25% to 70% extra tax and is not part of the scheme.
 - Only FY 2025-26 missed? A revised return by 31 March 2027 is enough.
 
-Next read: FAST-DS 2026: disclose foreign assets by 31 Dec · ITR-U time limit and extra tax (2026)
+Next read: How far back does FAST-DS go? · FAST-DS 2026: disclose foreign assets by 31 Dec
 Quick answer: for foreign assets held in years you were resident, FAST-DS is usually the better route: one declaration covers all assets and all years, and where the money came from income already taxed in India the cost is a flat ₹1 lakh (Category B, total up to ₹5 crore). An updated return (ITR-U) is built to add income to one year and pay more tax plus 25% to 70% extra; it cannot reduce tax or create a refund. If FY 2025-26 is the only year you missed, neither is needed: a revised return by 31 March 2027 is enough. Not sure which applies to you? Check your FAST-DS cost or WhatsApp the years and assets and Durgesh will tell you which route fits.
 
 ## FAST-DS and ITR-U side by side
@@ -16445,7 +16552,7 @@ Key takeaways
 - Common cases: accounts or RSUs before moving, the year of the move, student accounts.
 - Flat ₹1 lakh for taxed-income assets; file online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · Onsite abroad? Foreign salary, residency and FAST-DS
+Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · How far back does FAST-DS go?
 Not sure if it applies? Send us your India and abroad timeline; we tell you in one reply.WhatsApp usBook a 20-min callHow we file
 
 ## When an NRI needs to look at FAST-DS
