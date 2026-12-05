@@ -9415,6 +9415,9 @@ Only if it does not reduce tax or increase a refund. Where moving to non-residen
 Is salary from an Indian employer taxable if I am an NRI?
 It can be, if it is received in India or relates to work done in India. The position depends on where the work is done and on the tax treaty with your country of residence.
 
+Does FAST-DS apply to OCI card holders?
+It depends on residency, not your passport. OCI holders living abroad are usually non-resident and do not need FAST-DS. Those who moved back to India and became resident and ordinarily resident (usually from the third or fourth year) must report foreign assets for those years. See FAST-DS for OCI holders and foreign citizens on this site.
+
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
 Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
@@ -16665,6 +16668,9 @@ Yes. Form 1 is filed on the e-filing portal, payment is online, and verification
 What is the deadline for FAST-DS?
 Form 1 must be filed by 31 December 2026. Payment follows once the department issues Form 2.
 
+Does FAST-DS apply to OCI card holders?
+It depends on residency, not your passport. OCI holders living abroad are usually non-resident and do not need FAST-DS. Those who moved back to India and became resident and ordinarily resident (usually from the third or fourth year) must report foreign assets for those years. See FAST-DS for OCI holders and foreign citizens on this site.
+
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
 Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
@@ -17355,6 +17361,9 @@ Yes, if every return filed while you were resident shows your foreign assets and
 
 What if I only missed it in last year's return?
 File a revised return for FY 2025-26 with Schedule FA. There is no fee until 31 December 2026.
+
+Does FAST-DS apply to OCI card holders?
+It depends on residency, not your passport. OCI holders living abroad are usually non-resident and do not need FAST-DS. Those who moved back to India and became resident and ordinarily resident (usually from the third or fourth year) must report foreign assets for those years. See FAST-DS for OCI holders and foreign citizens on this site.
 
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
