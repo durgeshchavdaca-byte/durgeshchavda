@@ -51,6 +51,7 @@
 
   function kind(href) {
     if (/topmate\.io/i.test(href)) return 'topmate';
+    if (/chat\.whatsapp\.com/i.test(href)) return 'community'; // 5 Dec 2026: NRI Desk WhatsApp community joins
     if (/wa\.me|api\.whatsapp\.com|whatsapp\.com\/send/i.test(href)) return 'whatsapp';
     if (/calendly\.com/i.test(href)) return 'calendly';
     if (/^mailto:/i.test(href)) return 'email';
