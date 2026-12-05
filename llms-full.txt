@@ -18901,8 +18901,9 @@ Free tool
 
 # FAST-DS calculator: your amount, worked out from the Department’s FAQs
 
-Add each foreign asset and any foreign income, and say how each was paid for. The calculator values each one the way the scheme’s rules say, totals Category A and Category B, checks the ₹1 crore and ₹5 crore limits, and shows what you pay, what it would cost outside the scheme and your dates. Updated for the Supplementary FAQs of 20 November 2026.
+Add each foreign asset and any foreign income, and how it was paid for. See Category A or B, the ₹1 crore and ₹5 crore limits, what you pay and your dates. Updated for the Supplementary FAQs of 20 November 2026.
 
+Start the calculator ↓
 Get it filed before 31 December
 hello@durgeshchavda.com
 
