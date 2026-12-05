@@ -78,6 +78,90 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/india-labour-codes-foreign-companies/
+------------------------------------------------------------------------
+India · Employment
+
+# India's new labour codes: what foreign employers must change
+
+India's four Labour Codes (Wages, Industrial Relations, Social Security, and Occupational Safety) replaced 29 older labour laws on 21 November 2025, and the central rules were notified in May 2026. For a foreign company with an Indian subsidiary, an offshore centre or staff through an employer of record, the changes reach salary structures, gratuity, exits and contracts.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·5 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- The four Labour Codes have been in force since 21 November 2025; central rules were notified in May 2026, and state rules vary.
+- Basic pay and similar allowances must be at least 50% of pay; fixed-term staff get pro-rata gratuity after one year.
+- Foreign companies should review salary structures, gratuity provisions, exits and EOR arrangements.
+
+Next read: Employee benefits in India for foreign employers · Hiring in India without an entity
+
+## Where things stand
+
+- In force: the four Codes since 21 November 2025.
+
+- Central rules: notified in May 2026, for establishments where the central government is the appropriate government.
+
+- State rules: most private employers also follow the rules of the state they operate in. States have been publishing final and draft rules through 2026, so check the state where each office or employee sits.
+
+## The changes that matter most
+
+Area | What changed | What to do | 
+
+Definition of wages | Basic pay, dearness allowance and retaining allowance must be at least 50% of total pay; excess allowances count as wages for PF, gratuity and bonus | Review salary structures; many Indian CTC structures had basic pay well below 50% | 
+
+Fixed-term employees | Same wages and benefits as permanent staff, and pro-rata gratuity after one year instead of five | Budget gratuity for fixed-term contracts; update contract templates | 
+
+Gratuity for permanent staff | Still 15 days' wages per completed year after five years, capped at Rs 20 lakh, but on the wider wage base | Recompute the gratuity provision in the accounts | 
+
+Exits | Final wages are due within two working days of an employee leaving | Speed up full-and-final settlement | 
+
+Contracts and records | Appointment letters, registers and returns are being standardised | Issue appointment letters to every employee; move to the new registers | 
+
+## Points specific to foreign companies
+
+- Indian subsidiary: the board and auditors will look at the gratuity and leave provisions in the financial statements, which change with the wider wage base. See Indian subsidiary compliance.
+
+- Offshore centres (GCCs): large headcounts make the 50% rule a cost question; model it before annual increments. See setting up a GCC in India.
+
+- Employer of record: if you hire through an EOR, ask how it has restructured pay and who bears the extra PF and gratuity cost. See hiring in India without an entity.
+
+- Due diligence on an Indian target: unpaid gratuity, PF on the wider wage base and fixed-term staff are now standard items in HR due diligence.
+
+Most guidance so far comes from commentary and government FAQs; state rules differ in detail. Check the rules for each state before changing pay.
+
+## Sources
+
+- Topsource Worldwide: India's new labour law reforms (2026)
+- Remunance: India labour codes 2026, employer impact and state rules
+- MAS LLP: New labour code 2026 India
+
+## Frequently asked questions
+When did India's new labour codes come into force?
+On 21 November 2025. The central rules were notified in May 2026, and states have been publishing their own rules through 2026.
+
+What is the 50% wages rule?
+Basic pay, dearness allowance and retaining allowance must make up at least half of total pay. Allowances above the other half are added back to wages when PF, gratuity and bonus are calculated.
+
+Do fixed-term employees get gratuity under the labour codes?
+Yes, pro rata after one year of service, instead of the five years that apply to permanent employees.
+
+How quickly must final pay be made when an employee leaves?
+Within two working days of the exit.
+
+Do the labour codes apply to a foreign company's Indian subsidiary?
+Yes. An Indian subsidiary is an Indian employer and follows the Codes and the rules of the state where it operates.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/form-173b-foreign-income-exemption/
 ------------------------------------------------------------------------
 NRI tax · New rule
@@ -13715,7 +13799,7 @@ Key takeaways
 - Check contract labour, registrations, POSH and open disputes.
 - Price in arrears, escrow and indemnities; plan retention of key people.
 
-Next read: Due diligence in India · Employee benefits in India for foreign employers
+Next read: India's new labour codes for foreign employers · Due diligence in India
 Quick answer: test six things: headcount and contracts, PF and ESI payments (arrears carry interest and damages), the gratuity liability and whether it is funded, compliance with the Labour Codes (in force since 21 November 2025), contract labour and misclassification, and key people and retention. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The checklist
@@ -16244,7 +16328,7 @@ Key takeaways
 - PF ceiling raised to ₹25,000 a month from 17 September 2026.
 - Labour Codes: 50% wage rule, gratuity for fixed-term staff after a year, final dues in 2 working days.
 
-Next read: Hiring in India without an entity · Setting up a GCC in India
+Next read: India's new labour codes for foreign employers · Hiring in India without an entity
 Quick answer: the legal minimum is provident fund (12% employer contribution), ESI health insurance for lower earners, gratuity on leaving, a statutory bonus for lower earners, 26 weeks’ maternity leave, and paid leave under state law. To compete for talent, most foreign employers add group health insurance, term life cover and a performance bonus. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Mandatory benefits
@@ -28001,7 +28085,7 @@ Key takeaways
 - An EOR does not remove permanent-establishment risk if staff conclude contracts or work from premises at your disposal.
 - Most companies move to a cost-plus subsidiary once the team grows past about ten people.
 
-Next read: India tax for foreign companies · Set Up a Company in India
+Next read: India's new labour codes for foreign employers · India tax for foreign companies
 Quick answer: use an employer of record (EOR). The EOR’s Indian company is the legal employer and runs payroll, PF, ESI, gratuity and tax withholding, while you direct the work. It is the usual compliant route for a first hire or a small team.
 Route | When it fits | Watch out for | 
 
