@@ -78,6 +78,113 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/nri-selling-inherited-property-india/
+------------------------------------------------------------------------
+NRI tax · Property
+
+# NRI selling inherited property in India: what you pay and how to take the money out
+
+India has no inheritance tax, so receiving a parent's flat or land under a will or by succession is not taxed. Selling it is. For an NRI the sale is taxed as a capital gain, the buyer deducts TDS on the price, and taking the money abroad needs the right paperwork. Here is how each step works.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·5 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+⏳ Selling property in India? Cut the TDS before you sign (26 days left). A lower-deduction certificate (Form 128) limits TDS to the tax on your actual gain instead of the full sale price. Apply before the sale: it can take a few weeks.Book a 20-min property sale callWhatsApp a questionNRI property sale service
+Key takeaways
+- India has no inheritance tax; tax arises when the inherited property is sold.
+- Cost and holding period of the previous owner carry over; NRIs pay 12.5% on long-term gains without indexation.
+- The buyer deducts TDS on the price unless you get a Form 128 certificate; proceeds can be remitted up to USD 1 million a year from NRO.
+
+Next read: NRI property sale service · TDS on property sale by NRI
+
+## Inheriting: no tax, but get the paperwork in order
+
+- No tax on receipt: property received by will or inheritance is not income in India.
+
+- Title documents: probate or a succession certificate where needed, a legal heir certificate, mutation in the municipal and land records, and a release deed if other heirs give up their share. Buyers and their banks ask for these.
+
+- PAN: you need a PAN to sell and to claim back excess TDS.
+
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## How the capital gain is worked out
+
+Item | Rule for inherited property | 
+
+Cost | The cost to the previous owner (for example your parent), plus improvements. For property bought before 1 April 2001, the fair market value on 1 April 2001 can be used instead | 
+
+Holding period | Includes the previous owner's holding. If the total is more than 24 months, the gain is long-term | 
+
+Long-term rate for NRIs | 12.5% plus surcharge and cess, without indexation. The option to pay 20% with indexation on property bought before 23 July 2024 is available only to resident individuals and HUFs | 
+
+Short-term | Rare for inherited property; taxed at slab rates | 
+
+Example: your father bought a flat for Rs 18 lakh in 2008. You inherit it and, as an NRI, sell it for Rs 1.2 crore. The long-term gain is Rs 1.02 crore and the tax at 12.5% is about Rs 12.75 lakh before surcharge and cess. Check your own numbers with the property capital gains calculator.
+
+## Reducing the tax
+
+- Buy or build a house in India within the time limits and the gain invested is exempt, subject to the conditions and caps.
+
+- Capital gains bonds (NHAI, REC and similar) within six months of the sale, up to Rs 50 lakh.
+
+- Treaty: gains on Indian property are usually taxable in India under tax treaties; your country of residence may also tax the gain and give credit for the Indian tax.
+
+## TDS when an NRI sells
+
+The buyer must deduct TDS on the sale price, not just the gain, at the long-term rate plus surcharge and cess, unless you get a lower deduction certificate in Form 128 beforehand. Without one, a large part of the price can be held up until you file a return. See TDS on property sale by NRI.
+
+## Taking the money abroad
+
+- Sale proceeds go to your NRO account.
+
+- You can remit up to USD 1 million per financial year from NRO balances, including inherited assets and sale proceeds, after tax is paid, with a CA certificate and the bank's remittance forms.
+
+- Keep the will or succession papers, the sale deed and proof of tax paid; the bank will ask. See moving an inheritance from India abroad.
+
+## File the return
+
+Report the sale in your Indian return for the year (usually ITR-2), claim the TDS and any exemption, and get the excess refunded. For a sale made in FY 2025-26, the belated return closes on 31 December 2026.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department: capital gains on property (tax on long-term gains)
+- RBI FAQs: remittance of assets by NRIs (USD 1 million facility)
+
+## Frequently asked questions
+Do NRIs pay tax on inherited property in India?
+Not on inheriting it. India has no inheritance tax. Tax arises when the property is sold, as a capital gain.
+
+What is the cost of inherited property for capital gains?
+The cost to the previous owner plus improvements. For property acquired before 1 April 2001, its fair market value on that date can be used.
+
+Is the gain long-term if I sell soon after inheriting?
+Usually yes. The previous owner's holding period counts, so if the total exceeds 24 months the gain is long-term.
+
+What tax rate applies to an NRI selling inherited property?
+12.5% on the long-term gain plus surcharge and cess, without indexation. The 20%-with-indexation option is only for resident individuals and HUFs.
+
+Can I send the sale money abroad?
+Yes. Up to USD 1 million per financial year from your NRO account, after tax, with a CA certificate and the bank's remittance forms.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/india-labour-codes-foreign-companies/
 ------------------------------------------------------------------------
 India · Employment
@@ -14645,7 +14752,7 @@ Key takeaways
 - USA: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
-Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
+Next read: NRI selling inherited property in India · NRI property sale: tax, TDS and repatriation
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. USA may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -16940,7 +17047,7 @@ Key takeaways
 - Send up to US$1 million a year with Forms 145 and 146 and the inheritance papers.
 - US: Form 3520 over US$100,000; UK, Canada, Australia: no tax on receipt.
 
-Next read: NRI money transfer help · Repatriating profits from India
+Next read: NRI selling inherited property in India · NRI money transfer help
 Dealing with this from abroad? We coordinate the claims, the tax and the transfer, and keep your trips to India to a minimum.WhatsApp usBook a 20-min callTransfer checker
 
 ## Step by step
