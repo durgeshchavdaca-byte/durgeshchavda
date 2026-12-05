@@ -15732,6 +15732,8 @@ Enter your Indian income for FY 2026-27. The calculator applies the NRI rules (n
 Get your NRI return filed
 hello@durgeshchavda.com
 
+Excel version: Want this in Excel, plus residency, NRO TDS refund and property-sale TDS calculators? Get the NRI pack
+
 ## How NRI tax is worked out
 
 - Slab rates apply to salary, rent, interest and short-term gains on non-equity assets. New regime: nil up to ₹4 lakh, then 5% to 30% (30% above ₹24 lakh). Old regime: nil up to ₹2.5 lakh, 5%, 20%, then 30% above ₹10 lakh. NRIs don’t get the higher exemption for senior citizens.
@@ -18149,6 +18151,7 @@ Book a 20-min FAST-DS call
 WhatsApp your case
 Work out the amount belowPrefer to do it yourself? The FAST-DS Self-Check Kit (Excel workbook + guide + bank-statement emails) walks you through it.
 
+Excel version: Want this working in Excel, with your own asset list, the category result and a document checklist? Get the FAST-DS kit
 FAST-DS closes 31 December. Find out in 20 minutes whether you should declare, and the cost.Book a 20-min call
 Got the email about “overseas financial interests”? What the FAST-DS email means and what to do.
 
