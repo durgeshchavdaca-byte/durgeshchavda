@@ -17032,6 +17032,7 @@ Free tool
 
 Enter your Indian income for FY 2026-27. The calculator applies the NRI rules (no ₹12 lakh rebate, special rates on capital gains), compares the new and old regimes, and shows whether the TDS already deducted means a refund.
 
+Calculate your tax ↓
 Get your NRI return filed
 hello@durgeshchavda.com
 
@@ -17060,6 +17061,22 @@ NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators 
 Get the NRI pack Instant download · on Topmate · All toolkits
 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
 
+## NRI tax rates at a glance (FY 2026-27, new regime)
+
+Income | How it is taxed for an NRI | 
+
+Rent, NRO interest, Indian salary | Slab rates: nil up to ₹4 lakh, then 5%, 10%, 15%, 20%, 25% in ₹4 lakh steps, and 30% above ₹24 lakh. No ₹12 lakh rebate for NRIs | 
+
+Long-term gains on property (over 24 months) | 12.5% without indexation | 
+
+Long-term gains on listed shares and equity funds (over 12 months) | 12.5% above ₹1.25 lakh a year | 
+
+Short-term gains on listed shares and equity funds | 20% | 
+
+NRE and FCNR interest | Tax-free while you are non-resident | 
+
+Plus 4% cess, and surcharge on higher incomes. Banks and buyers deduct TDS at higher flat rates; the difference comes back when you file. See NRI tax slabs, TDS on NRO interest and the property sale TDS calculator.
+
 ## Example
 
 An NRI with ₹5 lakh of NRO interest suffers TDS of about ₹1.56 lakh (31.2%). Actual tax under the new regime: ₹5,200. Filing a return gets back about ₹1.5 lakh.
@@ -17080,6 +17097,15 @@ Yes. NRIs can choose the old regime and claim deductions such as 80C and 80D. It
 
 Why do NRIs get income tax refunds?
 Banks deduct 30% plus cess on NRO interest and property buyers deduct TDS on the whole sale price, often far more than the real tax. Filing an Indian return gets the excess back.
+
+Is my foreign salary included in this calculator?
+No. As an NRI only Indian income is taxed in India. If you moved abroad during the year and spent 182 days or more in India, you may be resident for that year instead; see the guide on the year you move abroad.
+
+I live in the Gulf and my Indian income is above Rs 15 lakh. Does anything change?
+You may be deemed resident under the Rs 15 lakh rule. That makes you RNOR: your Indian income is taxed the same way, and your Gulf salary stays out of Indian tax.
+
+Do NRIs get the Rs 12 lakh tax-free limit?
+No. The section 87A rebate that makes income up to Rs 12 lakh tax-free applies only to residents. NRIs pay slab tax from Rs 4 lakh.
 
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
