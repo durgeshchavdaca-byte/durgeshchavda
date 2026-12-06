@@ -78,6 +78,105 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/nri-year-of-moving-abroad-tax/
+------------------------------------------------------------------------
+NRI tax · Moving abroad
+
+# The year you move abroad: why India still taxes your foreign salary
+
+Indian residency is decided for the whole tax year, from April to March. There is no split year. So if you leave in, say, December for a job in Dubai, London or New York, you were probably in India for 182 days or more that year, which makes you resident for the entire year, including the months you were already working abroad. Here is how that works and what can reduce the bill.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·5 min read
+
+Book a 20-min NRI tax call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (26 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- Residency is decided for the whole April-March year; 182 days in India in the year you leave usually makes you resident.
+- If ordinarily resident, the foreign salary for the months abroad is taxable in India and new foreign accounts go in Schedule FA.
+- Relief comes from foreign tax credit, or sometimes the treaty tie-breaker; UAE and other no-tax countries give no credit.
+
+Next read: NRI Tax & Investment Services · Residential status: NRI, RNOR and resident
+
+## The residency rule for the year you leave
+
+- 182 days: if you were in India for 182 days or more in the tax year, you are resident for that whole year.
+
+- Leaving for a job abroad: for an Indian citizen who leaves India for employment outside India, only the 182-day test applies in the year of leaving; the shorter 60-day test does not.
+
+- Resident and ordinarily resident (ROR): most people who lived in India for years before leaving are ROR, which means worldwide income is taxable in India for that year.
+
+Left India on | Days in India that tax year (approx.) | Status for the year | 
+
+15 July 2025 | about 105 | Non-resident (below 182 days) | 
+
+1 October 2025 | about 184 | Resident: count your exact days | 
+
+8 December 2025 | about 250 | Resident, usually ROR | 
+
+Days of arrival and departure, and short trips abroad during the year, change the count; use the residential status calculator.
+
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## What that means for the year
+
+- Foreign salary for the months after you left is included in your Indian income for that year.
+
+- Foreign bank accounts and assets opened abroad that year must be reported in Schedule FA of the Indian return. Missing this is the most common reason people now need FAST-DS.
+
+- Return: you file a resident return for that year (usually ITR-2), even though you live abroad by the time it is due.
+
+## What can reduce the tax
+
+- Foreign tax credit: if the new country taxed the salary (the UK, US, Australia, most of Europe), India gives credit for that tax, subject to limits. File the credit claim form before the return.
+
+- Treaty tie-breaker: if you were also tax resident in the new country under its law for that period, the residence article of the tax treaty can sometimes treat you as resident there for the foreign salary. It depends on facts such as where your permanent home and family were, and needs a Tax Residency Certificate. It is often argued and is not automatic.
+
+- No-tax countries (UAE, Saudi Arabia, Qatar): there is no foreign tax to credit, so the treaty position and the exact day count matter most.
+
+## The following year
+
+From the next April you are usually non-resident if you spend less than 182 days in India. Two catches: the 120-day rule if your Indian income is above Rs 15 lakh, and the deemed-residency rule for Indian citizens with Indian income above Rs 15 lakh who are not taxed in any other country, which mainly affects people in the Gulf. See residential status, NRI and RNOR.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department: residential status of individuals
+- Income Tax Department e-filing portal (ITR-2, Schedule FA)
+
+## Frequently asked questions
+Is my foreign salary taxable in India in the year I move abroad?
+Usually yes, if you were in India for 182 days or more that tax year. You are then resident for the whole year, and if you are ordinarily resident your worldwide income, including the foreign salary, is taxable in India.
+
+Does India have split-year residency?
+No. Residency is decided for the whole April-to-March tax year. A tax treaty can sometimes give relief for the period after you left, depending on the facts.
+
+I left India for a job abroad. Does the 60-day rule apply?
+No. For an Indian citizen leaving India for employment abroad, only the 182-day test applies in the year of leaving.
+
+Do I need to report my new foreign bank account in my Indian return?
+Yes, if you were resident and ordinarily resident that year. It goes in Schedule FA. Missing it is a common reason people need FAST-DS before 31 December 2026.
+
+I moved to Dubai. Can I claim foreign tax credit?
+No, because the UAE does not tax salary, there is no foreign tax to credit. The exact day count and the India-UAE treaty position matter most.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/rule-9-estimating-non-resident-income-india/
 ------------------------------------------------------------------------
 India tax · Non-residents
@@ -7171,7 +7270,7 @@ Key takeaways
 - Treaty cap on NRO interest: 10% for Saudi Arabia, Qatar, Kuwait and Oman. Bahrain has no treaty.
 - Indian income above Rs 15 lakh brings the 120-day and deemed residency rules into play.
 
-Next read: NRI taxation in India: the complete guide · NRIs in the UAE: Indian tax guide
+Next read: The year you move abroad: how India taxes your foreign salary · NRI taxation in India: the complete guide
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. With a tax residency certificate and Form 41, the treaties with Saudi Arabia, Qatar, Kuwait and Oman cap Indian tax on NRO interest at 10% instead of about 30%. Bahrain has no tax treaty with India, so the full Indian rates apply. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Treaty rates, country by country
@@ -7781,7 +7880,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
-Next read: NRI taxation in India: the complete guide · FAST-DS for Indians in the UAE and the Gulf
+Next read: The year you move abroad: how India taxes your foreign salary · NRI taxation in India: the complete guide
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. The UAE taxes none of it. With a UAE tax residency certificate, the India–UAE treaty cuts Indian tax on NRO interest to 12.5% and on dividends to 10%. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Income by income: India vs the UAE
@@ -17763,7 +17862,7 @@ Key takeaways
 - Common cases: accounts or RSUs before moving, the year of the move, student accounts.
 - Flat ₹1 lakh for taxed-income assets; file online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · How far back does FAST-DS go?
+Next read: The year you move abroad: how India taxes your foreign salary · FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain
 Not sure if it applies? Send us your India and abroad timeline; we tell you in one reply.WhatsApp usBook a 20-min callHow we file
 
 ## When an NRI needs to look at FAST-DS
