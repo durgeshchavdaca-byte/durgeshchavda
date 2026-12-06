@@ -78,6 +78,102 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-choose-us-company-formation-service-india/
+------------------------------------------------------------------------
+US company · Choosing a provider
+
+# Choosing who forms your US company: the questions that matter after day one
+
+Forming a Delaware or Wyoming company takes a day and costs little. What separates providers is everything after: the filings in year one, the franchise tax bill, the bank account, and the Indian rules that apply to you as the owner. Most problems founders bring to us started with a provider that did the formation well and nothing else.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·5 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- What separates US formation providers is year one and after: Form 5472, franchise tax, renewals, banking and the India side.
+- A foreign-owned single-member LLC files a pro forma Form 1120 with Form 5472 every year; the penalty is $25,000 per form.
+- Indian resident founders also have ODI reporting, an Annual Performance Report and Schedule FA.
+
+Next read: US Company Registration from India · US tax filing for foreign-owned companies
+
+## Three kinds of provider
+
+Type | Good at | Usually leaves to you | 
+
+Online formation platforms | Fast, low-cost incorporation, registered agent, EIN, banking introductions | Bookkeeping, Form 5472, state filings beyond the basics, anything in India | 
+
+US CPA or law firm | US tax returns, contracts, US state issues | Indian ODI and FEMA reporting, Indian tax on the founder | 
+
+Indian CA firm with US experience | Both sides together: US books and filings plus ODI, APR and the founder’s Indian return | US legal opinions; returns are signed and e-filed by a PTIN-holding US preparer | 
+
+## Ten questions to ask before you pay
+
+- Who prepares Form 5472 and the pro forma Form 1120 in year one? A foreign-owned single-member LLC files them every year, even with no income. The penalty is $25,000 per form. See Form 5472.
+
+- How is Delaware franchise tax calculated? Ask whether they file using the Assumed Par Value Capital method. The default Authorized Shares method can produce a bill of tens of thousands of dollars. See Delaware franchise tax.
+
+- What renews every year, and at what price? Registered agent, annual report or franchise tax, and the provider’s own renewal fee.
+
+- How will you get the EIN? Non-residents without an SSN usually apply on Form SS-4; ask who does it and how long it takes. See EIN for non-US residents.
+
+- Which bank, and what will it need from me? See opening a US bank account from India.
+
+- C-Corp or LLC for my plan? Investors usually want a Delaware C-Corp; a services business may suit an LLC. A provider that sells only one should say so.
+
+- Who keeps the books? Every US return starts from books that tie to the bank. See US bookkeeping for Indian founders.
+
+- What about India? If you are resident in India, the investment is overseas direct investment: it is reported through your bank, and an Annual Performance Report is due every year. Ask who does it. See ODI rules for a US company.
+
+- Where will the company be managed from? A US company run from India can be treated as resident in India under the place of effective management test.
+
+- Who signs the US return? Anyone preparing a federal return for a fee needs a PTIN. Ask for the name of the preparer.
+
+## Red flags
+
+- “An LLC with no income has nothing to file.” Not for a foreign-owned single-member LLC.
+
+- An offer to hold shares or sign as director on your behalf to keep your name off records.
+
+- “You do not need to tell anyone in India.” Indian residents have ODI reporting and Schedule FA.
+
+- A price with no list of what renews each year.
+
+## How we work
+
+We form US companies for founders in India and abroad and handle the year-one and yearly filings on both sides: books, Form 1120 and Form 5472 prepared for signature by a PTIN-holding US preparer, Delaware franchise tax, ODI and APR. See US company registration from India and US tax filing for foreign-owned companies.
+
+## Sources
+
+- IRS: Instructions for Form 5472
+- Delaware Division of Corporations: franchise tax
+- IRS: Employer ID numbers (EIN)
+
+## Frequently asked questions
+What should I check before choosing a US company formation service from India?
+Who prepares Form 5472 and the pro forma Form 1120 in year one, how Delaware franchise tax is calculated, what renews every year and at what price, how the EIN and bank account are handled, and who does the Indian ODI reporting and Annual Performance Report.
+
+Do online formation platforms file Form 5472?
+Some offer it as an add-on and some do not. Ask before you pay, because a foreign-owned single-member LLC files it every year, even with no income, and the penalty is $25,000 per form.
+
+Should an Indian founder use a US CPA or an Indian CA for a US company?
+A US CPA covers the US returns but usually not the Indian side. An Indian CA firm with US experience can keep the books and prepare the US filings while handling ODI, the APR and the founder's Indian return; the US return is signed and e-filed by a PTIN-holding preparer.
+
+Is a Delaware C-Corp or an LLC better for an Indian founder?
+A Delaware C-Corp is the usual choice if you plan to raise venture capital. An LLC can suit a services or ecommerce business. The choice changes the US filings, and both need ODI reporting if you are resident in India.
+
+Do I need to report my US company in India?
+Yes, if you are resident in India. The investment is overseas direct investment reported through your bank, with an Annual Performance Report every year, and the holding goes in Schedule FA of your Indian return.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/us-tax-filing-services/
 ------------------------------------------------------------------------
 US tax for non-US owners
@@ -23019,7 +23115,7 @@ Key takeaways
 - Check ICAI/ICSI membership and the MCA record; ask who does the work and who signs.
 - Avoid anyone who promises to 'settle' things with officials or won't give a written engagement letter.
 
-Next read: Set Up a Company in India · Indian subsidiary compliance
+Next read: Choosing a US company formation service from India · Set Up a Company in India
 
 ## Which kind of advisor do you need?
 
@@ -28461,7 +28557,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Delaware franchise tax calculator — Both methods side by side — see why the Assumed Par Value Capital method usually wins.
-Next read: US tax filing for foreign-owned companies · How to register a US company from India
+Next read: Choosing a US company formation service from India · US tax filing for foreign-owned companies
 
 ## Why Indian founders incorporate in the US
 
