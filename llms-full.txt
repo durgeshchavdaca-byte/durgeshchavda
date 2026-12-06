@@ -78,6 +78,91 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/india-free-trade-agreements-2026/
+------------------------------------------------------------------------
+India · Trade agreements
+
+# India’s free trade agreements: what is in force in 2026
+
+India has signed more trade agreements in the last few years than in the decade before. For a foreign company buying from, selling to or investing in India, the question is simple: does an agreement cover my country, and what do I need to do to use it? Here is the current list, with links to our guide for each.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Recent India agreements in force: New Zealand (Oct 2026), UK (Jul 2026), Oman (Jun 2026), EFTA (Oct 2025), Australia (2022), UAE (2022).
+- The EU FTA is concluded but not in force; the US has a framework only.
+- Using an agreement means checking the tariff schedule, proving origin and still verifying the Indian partner.
+
+Next read: India Company Check · India-New Zealand FTA
+
+## Recent agreements
+
+Partner | Status (6 December 2026) | Guide | 
+
+New Zealand | In force since 20 October 2026 | India-New Zealand FTA | 
+
+United Kingdom | CETA in force since 15 July 2026 | India-UK CETA | 
+
+Oman | CEPA in force since 1 June 2026 | India-Oman CEPA | 
+
+EFTA (Switzerland, Norway, Iceland, Liechtenstein) | TEPA in force since 1 October 2025 | India-EFTA TEPA | 
+
+Australia | ECTA in force since 29 December 2022 | Due diligence for Australian companies | 
+
+United Arab Emirates | CEPA in force since 1 May 2022 | Due diligence for Gulf investors | 
+
+## Coming, but not in force
+
+- European Union: negotiations concluded on 27 January 2026; signing is expected in December 2026, and it applies only after ratification. See India-EU FTA.
+
+- United States: a framework, not a full agreement; tariffs follow announcements rather than a treaty. See India-US trade deal status.
+
+## Older agreements still in force
+
+India also has agreements with Japan (CEPA), South Korea (CEPA), ASEAN (trade in goods), Singapore (CECA) and Malaysia (CECA), among others. Check the specific tariff schedule and rules of origin for your product.
+
+## How a foreign business actually uses an agreement
+
+- Check the tariff schedule for your product code: not every line is covered, and some are phased in over years.
+
+- Prove origin: the lower duty needs a valid certificate or declaration of origin, and the goods must meet the rules of origin, not just be shipped from India.
+
+- Check the supplier or partner: an agreement lowers duty, not risk. Verify registrations, capacity, finances and litigation, ideally with a site visit. See India Company Check.
+
+- For investment: agreements rarely change India’s FDI rules; the sector cap, approval route and RBI reporting still apply. See FEMA foreign investment rules.
+
+## Sources
+
+- Ministry of Commerce and Industry, Government of India
+- New Zealand MFAT: New Zealand-India FTA
+
+## Frequently asked questions
+Which free trade agreements does India have in force in 2026?
+Recent ones include New Zealand (in force 20 October 2026), the UK CETA (15 July 2026), Oman CEPA (1 June 2026), EFTA TEPA (1 October 2025), Australia ECTA (29 December 2022) and UAE CEPA (1 May 2022), plus older agreements with Japan, South Korea, ASEAN, Singapore and Malaysia.
+
+Is the India-EU free trade agreement in force?
+Not yet. Negotiations concluded on 27 January 2026 and signing is expected in December 2026; it applies only after ratification.
+
+Does India have a free trade agreement with the United States?
+No full agreement. There is a framework, and tariffs follow government announcements rather than a treaty.
+
+How do I get the lower duty under an India trade agreement?
+Check that your product's tariff line is covered, and make sure the goods meet the rules of origin with a valid certificate or declaration of origin.
+
+Do trade agreements change India's FDI rules?
+Rarely. Foreign investment still follows India's FDI policy and FEMA rules: sector caps, approval routes and RBI reporting.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/india-new-zealand-fta-business-guide/
 ------------------------------------------------------------------------
 India · Trade agreements
@@ -96,7 +181,7 @@ Key takeaways
 - New Zealand removes duties on all tariff lines for Indian goods that meet rules of origin; India liberalises about 70% of lines (about 95% of NZ exports by value).
 - NZ buyers should verify Indian suppliers and origin; investors should check FDI routes, partners and RBI reporting.
 
-Next read: Due diligence in India for Australian and NZ companies · India-Oman CEPA
+Next read: India's free trade agreements in 2026 · Due diligence in India for Australian and NZ companies
 
 ## Goods: what changed
 
@@ -1136,7 +1221,7 @@ Key takeaways
 - India's Commerce Ministry says 99.38% of India's exports to Oman by value are now duty-free; India excluded dairy, cereals and other sensitive goods.
 - Oman opened 127 services sub-sectors and allows intra-corporate transferees up to four years.
 
-Next read: Due diligence in India for Gulf investors · India-UK CETA in force
+Next read: India's free trade agreements in 2026 · Due diligence in India for Gulf investors
 
 ## Goods: what is now duty-free
 
@@ -11972,7 +12057,7 @@ Key takeaways
 - Confirm today's duty for your HTS code; add a tariff-change clause.
 - Origin, transshipment and forced-labour checks matter either way.
 
-Next read: Indian supplier verification & site visits · UFLPA and Indian suppliers
+Next read: India's free trade agreements in 2026 · Indian supplier verification & site visits
 Quick answer: as of 18 November 2026 the India–US trade agreement has not been signed. A US–India joint statement in February 2026 set out a framework for an interim agreement, and negotiators met in New Delhi on 2–3 November on customs and trade facilitation. On 14 November India’s External Affairs Minister said most issues had been resolved. US tariff rates and their legal basis changed during 2026, so confirm the current duty on your product with your customs broker before pricing any order. Need this for your case? ask Durgesh on WhatsApp.
 
 5 December 2026 update. A further round of talks ended in New Delhi on 2 December and the Ministry of External Affairs said on 4 December that negotiations are at an advanced stage. Reports say the US could cap tariffs on Indian goods at 17% under a deal, rather than raise them to 25%, and an announcement has been suggested around the G20 Leaders' Summit on 14 to 15 December. None of this is final: price on today's duty.
@@ -30999,7 +31084,7 @@ Key takeaways
 - The Double Contributions Convention spares posted employees double social-security contributions for up to 5 years.
 - Income tax still follows the India–UK tax treaty.
 
-Next read: India-Oman CEPA: what it means for business · For clients in the UK
+Next read: India's free trade agreements in 2026 · India-Oman CEPA: what it means for business
 Three months in (October 2026): on 13 October the UK held its first CETA Marketplace in Mumbai — one of its largest business delegations to India, with around 200 UK businesses across advanced manufacturing, clean tech, healthcare, fintech, education, consumer products and infrastructure (report). For UK firms, the next step after a marketplace meeting is checking the Indian partner — see due diligence for UK companies.
 
 ## What happened
