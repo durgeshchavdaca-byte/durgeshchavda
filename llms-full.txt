@@ -78,6 +78,107 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/section-115h-returning-nri-special-tax-rate/
+------------------------------------------------------------------------
+NRI tax · Returning to India
+
+# Moving back to India? Some of your investments can keep the NRI rate
+
+Indian tax law has long had a special regime for NRIs who invest in India with foreign exchange: interest from those investments is taxed at a flat 20%, not at slab rates. When you return and become resident, you normally lose it. Old section 115H lets you keep it for certain assets, if you file a declaration. Under the Income-tax Act 2025 the same rules sit in sections 213 to 217.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min NRI tax call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (26 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- Old section 115H (now section 217 of the Income-tax Act 2025) keeps the 20% rate on investment income from certain foreign exchange assets after an NRI becomes resident.
+- It covers public company debentures and deposits, Central Government securities and notified assets, not shares, and needs a declaration with the return.
+- It lasts until the asset is transferred or converted into money, and is optional.
+
+Next read: NRI Tax & Investment Services · Returning to India from the US
+
+## What the special regime is
+
+Rule | Income-tax Act 1961 | Income-tax Act 2025 | 
+
+Flat rate on investment income and long-term gains from foreign exchange assets | Sections 115D and 115E | Sections 213 and 214 | 
+
+Long-term gains exempt if reinvested within six months (three-year lock-in) | Section 115F | Section 215 | 
+
+No return needed if this is your only income and tax was deducted | Section 115G | Section 216 | 
+
+Benefit continues after you become resident | Section 115H | Section 217 | 
+
+Under the 1961 Act the rates were 20% on investment income, and 10% or 12.5% on long-term capital gains depending on the date of transfer (12.5% for transfers from 23 July 2024). Commentary on the 2025 Act says the regime, including the concessional rates, carries over in substance.
+
+A foreign exchange asset is a specified asset you bought or subscribed to in convertible foreign exchange, for example with money remitted from abroad or from your NRE account.
+
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## Keeping it after you move back (old section 115H)
+
+- Which assets: debentures of, and deposits with, an Indian company that is not a private company; Central Government securities; and any other asset the government notifies. Shares are not included.
+
+- What continues: the concessional tax on investment income from those assets.
+
+- How: a written declaration filed with your return for the first year you are assessable as a resident.
+
+- How long: until the asset is transferred or converted into money.
+
+- A declaration already filed under section 115H stays valid under the 2025 Act.
+
+## Is it worth it?
+
+Only if your slab rate is above 20%. If you are in the 30% bracket after you return, interest on qualifying bonds or company deposits stays at 20% under the regime. If your income in India is modest, normal slab rates may be lower, and the regime can be skipped: it is optional.
+
+## What else to check in the year you return
+
+- Your status: most returning NRIs are RNOR for the first years, so foreign income stays out of Indian tax. See the residential status calculator.
+
+- NRE and FCNR accounts: redesignate them once you become resident; FCNR deposits can run to maturity.
+
+- Foreign assets: once you are resident and ordinarily resident, every foreign account and investment goes in Schedule FA. If earlier years were missed, see FAST-DS for returning NRIs; the scheme closes on 31 December 2026.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Taxmann: NRI residence and section 115H under the Income-tax Act 2025 (18 Nov 2026)
+- Income Tax Department e-filing portal
+
+## Frequently asked questions
+What is section 115H of the Income Tax Act?
+It lets an NRI who becomes resident keep the special 20% rate on investment income from certain foreign exchange assets, such as debentures and deposits of public companies and Central Government securities, by filing a declaration with the return. It continues until the asset is transferred or converted into money.
+
+What is section 115H called under the Income-tax Act 2025?
+Section 217. The related rules in sections 115D to 115G are now sections 213 to 216, and declarations already filed under section 115H stay valid.
+
+Does section 115H apply to shares?
+No. The continuing benefit covers debentures and deposits of Indian companies that are not private companies, Central Government securities and notified assets, but not shares.
+
+What is the tax rate on NRI investment income from foreign exchange assets?
+20% on investment income. Long-term capital gains were taxed at 10% or 12.5% depending on the date of transfer, with 12.5% for transfers from 23 July 2024.
+
+Do I have to use the special NRI rate?
+No, it is optional. If your slab rate is below 20%, normal taxation may cost less.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-bahrain/
 ------------------------------------------------------------------------
 NRI tax · Bahrain
@@ -20786,7 +20887,7 @@ Key takeaways
 - Unreported income after becoming resident: 60% category.
 - Check RNOR years; declare by 31 December 2026.
 
-Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS for OCI holders and foreign citizens
+Next read: Moving back? Keep the NRI rate on Indian bonds and deposits · FAST-DS: 401(k), IRA, UK pension and super
 Returned to India? We review your foreign holdings and file the cheapest correct declaration before 31 December.WhatsApp usBook a 20-min callHow we file
 
 ## The ₹1 lakh route for non-resident years
