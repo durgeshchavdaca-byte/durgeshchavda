@@ -78,6 +78,109 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-401k-ira-foreign-pension/
+------------------------------------------------------------------------
+FAST-DS · Retirement accounts
+
+# FAST-DS and your 401(k), IRA, UK pension or super
+
+Retirement accounts are the foreign assets returning NRIs forget most often. The money sits untouched in a US 401(k) or IRA, a UK workplace pension or an Australian super fund, so nobody thinks of it when filing the Indian return. Once you are resident and ordinarily resident in India, it has to be reported. If it was missed, FAST-DS closes on 31 December 2026.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (26 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- Foreign retirement accounts must be in Schedule FA in every ROR year; not while NRI or RNOR.
+- A missed account funded while non-resident is usually FAST-DS Category B (Rs 1 lakh); unreported taxable income can be Category A.
+- US, UK and Canadian accounts can get tax on growth deferred to withdrawal via Form 10-EE; reporting is still required.
+
+Next read: FAST-DS filing service · FAST-DS for returning NRIs
+
+## When the account must be reported
+
+Your status in the year | Report in Schedule FA? | 
+
+Non-resident (NRI) | No | 
+
+Resident but not ordinarily resident (RNOR), usually the first years back | No | 
+
+Resident and ordinarily resident (ROR) | Yes, every year you hold it, even if nothing was added or withdrawn | 
+
+Check your status year by year with the residential status calculator. Many returning NRIs move from RNOR to ROR after two or three years without noticing.
+
+Three ways to get FAST-DS right before 31 December 2026 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## How FAST-DS treats a missed retirement account
+
+- Built from salary earned abroad while you were non-resident, and only missing from Schedule FA: this is usually the flat Rs 1 lakh category (Category B) for that asset.
+
+- Taxable income that was never reported, for example withdrawals or taxable growth in an ROR year that did not go into the return: that part can fall in the 60% category (Category A).
+
+- Work out each account separately, with statements showing the balance for each year you were ROR. See the documents checklist and the FAST-DS calculator.
+
+## The tax-deferral option for US, UK and Canadian accounts
+
+Indian law has a relief for retirement accounts in notified countries: the United States, the United Kingdom and Canada. A resident can choose to be taxed on the income in the account only when it is withdrawn, instead of each year as it accrues, by filing Form 10-EE (section 89A of the Income-tax Act, 1961). The choice applies to all later years once made. It does not remove the Schedule FA reporting.
+
+Australian super and accounts in other countries are not covered by this notification; their income follows the normal rules.
+
+## What to do before 31 December
+
+- List every retirement account abroad, including old employer plans you have not checked in years.
+
+- Mark each year since your return as NRI, RNOR or ROR.
+
+- For ROR years, check whether the account appeared in Schedule FA, and whether any taxable income from it was reported.
+
+- If it was missed, compare FAST-DS with an updated return (ITR-U) for the years still open. See FAST-DS vs ITR-U.
+NRI Desk on WhatsApp. FAST-DS reminders and rule changes before 31 December, plus new guides, in one free community. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department: Notification 24/2022 (section 89A notified countries)
+- Income Tax Department e-filing portal (Schedule FA, Form 10-EE)
+
+## Frequently asked questions
+Do I need to report my 401(k) in my Indian tax return?
+Yes, in Schedule FA, for every year you are resident and ordinarily resident in India. Not while you are a non-resident or RNOR.
+
+Is a UK pension a foreign asset for FAST-DS?
+Yes. If you were resident and ordinarily resident in India and the pension was not shown in Schedule FA, it is an undisclosed foreign asset that FAST-DS can cover until 31 December 2026.
+
+Which FAST-DS category applies to a 401(k) built from US salary?
+If it was funded from salary earned while you were non-resident and was only missing from Schedule FA, it is usually the flat Rs 1 lakh category. Unreported taxable income from it can fall in the 60% category.
+
+Can I defer Indian tax on my 401(k) growth until withdrawal?
+For retirement accounts in notified countries (the US, UK and Canada), a resident can elect to be taxed on withdrawal instead of on accrual by filing Form 10-EE. Reporting in Schedule FA is still required.
+
+Does this apply to Australian superannuation?
+Super must be reported in Schedule FA in ROR years like any foreign asset. Australia is not among the countries notified for the tax-deferral relief.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/nri-deemed-resident-15-lakh-rule/
 ------------------------------------------------------------------------
 NRI tax · Residency
@@ -1143,7 +1246,7 @@ Key takeaways
 - Bank accounts are valued at total deposits up to 31 March 2026; shares at their 31 March 2026 value.
 - Proof of the source of money decides Category B (Rs 1 lakh) or Category A (60%).
 
-Next read: FAST-DS filing service · FAST-DS calculator
+Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS filing service
 
 ## About you (every case)
 
@@ -8323,7 +8426,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in Ireland · Onsite abroad? Foreign salary, residency and FAST-DS
+Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS for NRIs in Ireland
 Quick answer: FAST-DS is not for everyone who lives in the UK. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -8487,7 +8590,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: Onsite abroad? Foreign salary, residency and FAST-DS · FAST-DS for NRIs abroad
+Next read: FAST-DS: 401(k), IRA, UK pension and super · Onsite abroad? Foreign salary, residency and FAST-DS
 Quick answer: FAST-DS is not for everyone who lives in the USA. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -8816,7 +8919,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
+Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS for NRIs abroad
 Quick answer: FAST-DS is not for everyone who lives in Australia. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -19728,7 +19831,7 @@ Key takeaways
 - Unreported income after becoming resident: 60% category.
 - Check RNOR years; declare by 31 December 2026.
 
-Next read: FAST-DS for OCI holders and foreign citizens · FAST-DS filing service
+Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS for OCI holders and foreign citizens
 Returned to India? We review your foreign holdings and file the cheapest correct declaration before 31 December.WhatsApp usBook a 20-min callHow we file
 
 ## The ₹1 lakh route for non-resident years
