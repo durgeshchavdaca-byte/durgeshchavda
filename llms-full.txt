@@ -78,6 +78,102 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/rule-9-estimating-non-resident-income-india/
+------------------------------------------------------------------------
+India tax · Non-residents
+
+# Rule 9: when India estimates a non-resident’s income
+
+Under the Income-tax Rules, 2026, Rule 9 gives the tax officer a way to estimate the Indian income of a non-resident, such as a foreign company with a business connection in India, or an NRI, when that income cannot be definitely worked out from the records. Commentators describe it as a continuation of the earlier rule rather than a new regime. The practical lesson is the same: if your India numbers are not clear, the officer can pick them for you.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Rule 9 lets the tax officer estimate a non-resident's India income when it cannot be definitely ascertained.
+- Methods described are turnover-based, proportionate-profit or other suitable methods, continuing the earlier Rule 10.
+- Clear PE analysis, India-segment accounts, TRC, Form 41 and no-PE declarations keep estimation out of the picture.
+
+Next read: Form 41, TRC and no-PE declaration · TDS on payments to non-residents
+
+## When Rule 9 applies
+
+It applies where a non-resident’s income from an Indian asset, source, property or business connection cannot be definitely ascertained. Typical situations:
+
+- A foreign company sells into India or serves Indian customers and the tax officer treats part of its profit as arising in India (a business connection or permanent establishment), but the company keeps no India-specific accounts.
+
+- Income is earned through Indian agents, platforms or digital channels, and the split between Indian and foreign activity is not documented.
+
+- An NRI’s India income is not supported by records when a notice is received.
+
+Indian customers asking for treaty documents?
+No-PE Declaration, Form 41 & TRC Kit (6 Word templates). Everything a foreign company or consultant sends an Indian customer so tax is withheld at the treaty rate, updated for the Income-tax Act 2025.
+
+- No-PE and beneficial-ownership declaration for a foreign company, and one for an individual consultant
+- Form 41 information sheet (the successor to Form 10F) and a Tax Residency Certificate checklist for 9 countries
+- Cover email to your Indian customer, a payer checklist (Form 15CA/CB) and a step-by-step guide
+Get the No-PE kit Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## How the income can be estimated
+
+Commentary on Rule 9 describes turnover-based, proportionate-profit or other suitable methods. The earlier Rule 10 of the Income-tax Rules, 1962, which it continues, set out three options for the officer:
+
+Method | How it works | Example | 
+
+Percentage of turnover | A percentage of the India turnover that the officer considers reasonable | India sales of USD 2 million at an assumed 10% margin: USD 200,000 taxed | 
+
+Proportion of global profit | Global profit multiplied by India receipts over total receipts | Global profit USD 5 million, India is 4% of receipts: USD 200,000 | 
+
+Any other manner | Another method the officer considers suitable | Depends on the facts | 
+
+We have not seen the final rule text published with a detailed method list; check the notified Income-tax Rules, 2026 before relying on any one method.
+
+## How to keep Rule 9 out of the picture
+
+- Decide whether you have a permanent establishment in India. If you don’t, document why: the treaty, where contracts are concluded, and what Indian agents or staff actually do.
+
+- Keep India-segment accounts if you do have a taxable presence, with transfer pricing support for intra-group charges.
+
+- Hold the treaty paperwork: a Tax Residency Certificate, Form 41 and a no-PE declaration for each Indian customer who pays you.
+
+- Match the paper trail: contracts, invoices, withholding tax certificates and remittances should tell the same story as your return.
+
+- File and reply on time: estimation is most likely when a notice goes unanswered or accounts are not produced.
+
+Related: Form 41, TRC and no-PE declaration and TDS on payments to non-residents.
+
+## Sources
+
+- Business Today: Income Tax 2026, Rule 9 puts NRI India-linked income under sharper lens (1 Apr 2026)
+- Income Tax Department: Income-tax Act and Rules
+
+## Frequently asked questions
+What is Rule 9 of the Income-tax Rules 2026?
+A rule that lets the tax officer estimate the Indian income of a non-resident when income from an Indian asset, source, property or business connection cannot be definitely ascertained.
+
+How can the tax officer estimate a non-resident's income?
+Commentary describes turnover-based, proportionate-profit or other suitable methods. The earlier Rule 10 allowed a reasonable percentage of India turnover, a share of global profit in the ratio of India receipts to total receipts, or another suitable method.
+
+Is Rule 9 new?
+Commentators describe it as a continuation of the earlier framework (Rule 10 of the 1962 Rules) with clearer guidelines, not a major new departure.
+
+Does Rule 9 apply to NRIs?
+It can apply to any non-resident, including NRIs, whose India income cannot be worked out from records. Clear records and timely replies to notices are the best protection.
+
+How can a foreign company avoid estimated taxation in India?
+Document whether it has a permanent establishment, keep India-segment accounts and transfer pricing support if it does, and hold a TRC, Form 41 and no-PE declaration for treaty claims.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/india-us-dtaa-directors-fees-article-17/
 ------------------------------------------------------------------------
 Tax treaties · India-US
@@ -28878,7 +28974,7 @@ Key takeaways
 - A TRC, Form 41 and a no-PE declaration let an Indian payer apply your treaty rate instead of 20%.
 - If tax was withheld at a lower treaty rate, a foreign company usually still has to file an Indian return.
 
-Next read: India tax for foreign companies · TDS on payments to non-residents
+Next read: Rule 9: how India estimates a non-resident's income · India tax for foreign companies
 Quick answer: Form 41 is the self-declaration a non-resident (for example a foreign company or vendor) gives under the Income-tax Act, 2025 to claim tax-treaty rates on payments from India. It replaced Form 10F. Your Indian customer will usually ask for three things: Form 41, your tax residency certificate (TRC) from your home country, and a no-PE declaration on your letterhead. A free sample no-PE format is below. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What is Form 41 in India?
