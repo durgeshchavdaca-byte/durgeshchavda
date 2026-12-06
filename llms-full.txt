@@ -78,6 +78,113 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/nri-deemed-resident-15-lakh-rule/
+------------------------------------------------------------------------
+NRI tax · Residency
+
+# Deemed resident: the Rs 15 lakh rule for NRIs in the Gulf
+
+Since the Finance Act, 2020, an Indian citizen can be treated as resident in India without spending a single day here. It happens when your Indian income is above Rs 15 lakh in the year and you are not liable to tax in any other country because of your residence. It mainly affects NRIs in the UAE, Saudi Arabia, Qatar, Kuwait, Bahrain and Oman. The good news: it makes you RNOR, not fully resident, so your salary abroad stays out of Indian tax.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min NRI tax call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (26 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- An Indian citizen with Indian income above Rs 15 lakh who is not liable to tax abroad is deemed resident in India.
+- Deemed residents are RNOR: income earned abroad stays untaxed in India and Schedule FA is not required.
+- A large Indian property sale can trigger it for that year; the separate 120-day rule applies to people who visit India.
+
+Next read: NRI Tax & Investment Services · The year you move abroad
+
+## The test
+
+You are deemed resident in India for a tax year if all three apply:
+
+- You are an Indian citizen (OCI holders and foreign citizens are outside this rule).
+
+- Your total income other than income from foreign sources is more than Rs 15 lakh in that year. This counts Indian rent, interest, capital gains and dividends.
+
+- You are not liable to tax in any other country by reason of your domicile or residence.
+
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## What being deemed resident means
+
+Item | Effect | 
+
+Status | Resident but not ordinarily resident (RNOR) | 
+
+Salary and income earned abroad | Not taxed in India, unless it comes from a business controlled in or a profession set up in India | 
+
+Indian income | Taxed as before (it was already taxable as an NRI) | 
+
+Foreign assets (Schedule FA) | Not required for an RNOR year | 
+
+FEMA status, NRE and NRO accounts | Unchanged: FEMA has its own residence test. NRE interest exemption follows FEMA status | 
+
+When the rule was proposed in February 2020, CBDT clarified that it was not meant to bring bona fide Indian workers abroad, including in the Middle East, into the tax net, and that their foreign income would not be taxed unless derived from an Indian business or profession.
+
+## What pushes people over Rs 15 lakh
+
+- Selling property in India: a single long-term gain can exceed Rs 15 lakh for that year. See the NRI property TDS calculator.
+
+- Rent from several Indian properties, or large NRO interest.
+
+- Selling shares or mutual funds with big gains.
+
+## The other Rs 15 lakh rule: 120 days
+
+Separately, an Indian citizen or person of Indian origin who visits India for 120 days or more in a year, has Indian income above Rs 15 lakh and spent 365 days or more in India in the previous four years becomes resident (also RNOR). Visiting for less than 120 days avoids this test; the 182-day test still applies.
+
+## What to do
+
+- Work out your Indian income for the year before 31 March, especially in a year you sell property.
+
+- File your return with the correct status (RNOR), and keep proof of where you live and work.
+
+- If you live in a country that does tax you as a resident (the UK, US, Canada, Australia), the deemed-residency rule does not apply.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Consulate General of India, Dubai: CBDT clarification on deemed tax residency (Feb 2020)
+- Income Tax Department e-filing portal
+
+## Frequently asked questions
+What is the deemed resident rule for NRIs?
+An Indian citizen whose Indian income (income other than from foreign sources) exceeds Rs 15 lakh in a year, and who is not liable to tax in any other country because of residence or domicile, is deemed resident in India for that year.
+
+Does deemed residency make my Dubai salary taxable in India?
+No. A deemed resident is treated as resident but not ordinarily resident (RNOR), so income earned abroad is not taxed in India unless it comes from a business controlled in or a profession set up in India.
+
+Does a property sale count towards the Rs 15 lakh?
+Yes. Capital gains on Indian property are Indian income, so a large sale can take you over Rs 15 lakh for that year.
+
+Do I need to report foreign assets if I am deemed resident?
+Schedule FA is required for residents who are ordinarily resident. A deemed resident is RNOR, so foreign assets are not reported for that year.
+
+Does the rule apply to OCI holders?
+No. It applies only to Indian citizens. The separate 120-day rule can apply to persons of Indian origin who visit India.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/nri-year-of-moving-abroad-tax/
 ------------------------------------------------------------------------
 NRI tax · Moving abroad
@@ -7270,7 +7377,7 @@ Key takeaways
 - Treaty cap on NRO interest: 10% for Saudi Arabia, Qatar, Kuwait and Oman. Bahrain has no treaty.
 - Indian income above Rs 15 lakh brings the 120-day and deemed residency rules into play.
 
-Next read: The year you move abroad: how India taxes your foreign salary · NRI taxation in India: the complete guide
+Next read: The year you move abroad: how India taxes your foreign salary · Deemed resident: the Rs 15 lakh rule for NRIs in the Gulf
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. With a tax residency certificate and Form 41, the treaties with Saudi Arabia, Qatar, Kuwait and Oman cap Indian tax on NRO interest at 10% instead of about 30%. Bahrain has no tax treaty with India, so the full Indian rates apply. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Treaty rates, country by country
@@ -7880,7 +7987,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock treaty rates on interest and dividends.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
-Next read: The year you move abroad: how India taxes your foreign salary · NRI taxation in India: the complete guide
+Next read: The year you move abroad: how India taxes your foreign salary · Deemed resident: the Rs 15 lakh rule for NRIs in the Gulf
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. The UAE taxes none of it. With a UAE tax residency certificate, the India–UAE treaty cuts Indian tax on NRO interest to 12.5% and on dividends to 10%. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Income by income: India vs the UAE
