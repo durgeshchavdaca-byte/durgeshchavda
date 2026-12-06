@@ -78,6 +78,110 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fast-ds-foreign-insurance-savings-plan/
+------------------------------------------------------------------------
+FAST-DS · Insurance and savings plans
+
+# FAST-DS and your offshore savings or insurance plan
+
+Many Indians working in the Gulf, Singapore or the UK signed up for a regular savings plan or investment-linked life policy with an offshore insurer, and kept paying or left it running after moving back to India. These are foreign assets. Once you are resident and ordinarily resident in India, they must be reported, and the Indian return has a separate table for them. If they were missed, FAST-DS closes on 31 December 2026.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min FAST-DS call
+hello@durgeshchavda.com
+
+⏳ FAST-DS closes on 31 December 2026 (26 days left). One flat ₹1 lakh (Category B) or 60% (Category A) now, or up to ₹10 lakh penalty per asset later.Book a 20-min FAST-DS callWhatsApp a questionDo it yourself: kit
+Key takeaways
+- Offshore savings, endowment and investment-linked policies are foreign assets; Schedule FA has a table for them.
+- Report them in every ROR year; not while NRI or RNOR, usually the first years back.
+- A policy funded from salary earned while non-resident and only missed in Schedule FA is usually FAST-DS Category B (Rs 1 lakh).
+
+Next read: FAST-DS filing service · FAST-DS for returning NRIs
+
+## Which plans count
+
+- Regular savings plans and investment-linked (unit-linked) life policies with offshore insurers, often sold to expatriates in the UAE, Qatar, Saudi Arabia, Singapore and Hong Kong.
+
+- Endowment-type policies and annuity contracts held abroad.
+
+- Pure term insurance with no cash or surrender value is different: there is no investment value to report as a cash value contract.
+
+Three ways to get FAST-DS right before 31 December 2026 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+Do it yourself
+FAST-DS 2026 Self-Check Kit
+Instant download
+Get the kit
+Have a CA check it
+FAST-DS Review: written opinion in 48 hours
+Written note in 48 hours
+Get the review
+Both, plus a call
+FAST-DS Complete: Kit + Review + Call
+Kit + review + call
+Get the package
+
+Want us to do all of it? FAST-DS filing service · All toolkits
+
+## When it must be reported
+
+Your status in the year | Report in Schedule FA? | 
+
+Non-resident (NRI) | No | 
+
+Resident but not ordinarily resident (RNOR), usually the first years back | No | 
+
+Resident and ordinarily resident (ROR) | Yes, in the table for cash value insurance contracts and annuity contracts, for every year you hold the policy | 
+
+Schedule FA covers assets held at any time during the calendar year, so a policy surrendered during the year still has to be shown for that year.
+
+## If it was missed: how FAST-DS treats it
+
+- Premiums paid from salary earned abroad while you were non-resident, and the policy only missing from Schedule FA: usually the flat Rs 1 lakh category (Category B).
+
+- Premiums paid from income that was taxable in India but never taxed, or taxable income from the policy that was not reported: that part can fall in the 60% category (Category A).
+
+- Get the policy statements showing premiums paid by year and the surrender value; the insurer’s annual statement is usually enough. See the documents checklist and the FAST-DS calculator.
+
+## What to do before 31 December
+
+- Find every offshore policy you hold or held since returning, including ones you stopped paying.
+
+- Mark each year since your return as NRI, RNOR or ROR (residential status calculator).
+
+- Check whether the policy appeared in Schedule FA for each ROR year.
+
+- If only FY 2025-26 is affected, a revised return may be enough; for earlier years compare FAST-DS with an updated return. See FAST-DS vs ITR-U.
+NRI Desk on WhatsApp. FAST-DS reminders and rule changes before 31 December, plus new guides, in one free community. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department e-filing portal (ITR-2, Schedule FA)
+
+## Frequently asked questions
+Is a foreign savings or insurance plan a foreign asset for Indian tax?
+Yes, if it has a cash or surrender value. Residents who are ordinarily resident report it in Schedule FA, in the table for cash value insurance contracts and annuity contracts.
+
+Do I need to report my Gulf savings plan after moving back to India?
+Not while you are RNOR, usually your first years back. Once you are resident and ordinarily resident, it must be reported every year you hold it.
+
+Which FAST-DS category applies to an offshore policy?
+If the premiums were paid from salary earned while you were non-resident and the policy was only missing from Schedule FA, it is usually the flat Rs 1 lakh category. Unreported taxable income can fall in the 60% category.
+
+I surrendered the policy during the year. Do I still report it?
+Yes. Schedule FA covers assets held at any time during the calendar year, so a policy surrendered during the year is still shown for that year.
+
+Does term life insurance need to be reported?
+Pure term insurance with no cash or surrender value is not a cash value contract. Savings, endowment and investment-linked policies are.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-italy/
 ------------------------------------------------------------------------
 NRI tax · Italy
@@ -1437,7 +1541,7 @@ Key takeaways
 - Bank accounts are valued at total deposits up to 31 March 2026; shares at their 31 March 2026 value.
 - Proof of the source of money decides Category B (Rs 1 lakh) or Category A (60%).
 
-Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS filing service
+Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS: foreign savings and insurance plans
 
 ## About you (every case)
 
@@ -2213,7 +2317,7 @@ Key takeaways
 - The year you moved is the one to check: 182 days or more in India makes Gulf salary and accounts reportable in India.
 - Fix it by 31 December 2026: compare FAST-DS Category A (60%) with ITR-U; NRI years and RNOR years are generally outside Schedule FA.
 
-Next read: FAST-DS filing service · FAST-DS for NRIs in the UAE
+Next read: FAST-DS: foreign savings and insurance plans · FAST-DS filing service
 In the UAE? See the UAE guide.
 
 ## The common pattern
@@ -8947,7 +9051,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain · FAST-DS for NRIs abroad
+Next read: FAST-DS: foreign savings and insurance plans · FAST-DS for NRIs in Qatar, Saudi, Oman, Kuwait, Bahrain
 Quick answer: FAST-DS is not for everyone who lives in the UAE and the Gulf. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
