@@ -78,6 +78,88 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/india-new-zealand-fta-business-guide/
+------------------------------------------------------------------------
+India · Trade agreements
+
+# India-New Zealand FTA: in force since 20 October 2026
+
+India and New Zealand signed their free trade agreement in New Delhi on 27 April 2026, both sides ratified it, and it entered into force on 20 October 2026. It is India’s 17th operational free trade agreement. Here is what changed, and what New Zealand companies buying from or investing in India, and Indian exporters selling to New Zealand, should do now.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- The India-New Zealand FTA was signed on 27 April 2026 and has been in force since 20 October 2026.
+- New Zealand removes duties on all tariff lines for Indian goods that meet rules of origin; India liberalises about 70% of lines (about 95% of NZ exports by value).
+- NZ buyers should verify Indian suppliers and origin; investors should check FDI routes, partners and RBI reporting.
+
+Next read: Due diligence in India for Australian and NZ companies · India-Oman CEPA
+
+## Goods: what changed
+
+- Indian exports to New Zealand: New Zealand removes customs duties on 100% of its tariff lines for Indian goods, from entry into force, provided the goods meet the agreement’s rules of origin.
+
+- New Zealand exports to India: India liberalises about 70% of its tariff lines, covering about 95% of New Zealand’s exports by value. The rest stay protected; check the schedule for your product.
+
+- Proof of origin is what unlocks the lower duty: keep the certificate or declaration of origin and the cost workings behind it.
+
+## For New Zealand buyers and investors looking at India
+
+Plan | Check in India first | 
+
+Sourcing from an Indian supplier | That the goods qualify as Indian origin under the agreement, the supplier’s GST and IEC registrations, capacity and a site visit, litigation and promoter checks | 
+
+Joint venture or investment | The FDI route and sector cap, the partner’s accounts and tax record, related-party dealings, valuation and RBI reporting | 
+
+Distribution of Indian products in New Zealand | Exclusivity, pricing and payment terms, product registrations, and who holds the trademark | 
+
+We do this on the ground in India for overseas companies: supplier and partner checks, site visits and FDI paperwork. See due diligence in India for Australian and New Zealand companies.
+
+## For Indian exporters
+
+- Claim the zero duty only with valid proof of origin; keep records that support it.
+
+- Realise export proceeds within the FEMA time limit. See FEMA export rules.
+
+- Setting up in New Zealand? Check the India-New Zealand tax treaty and transfer pricing before moving staff or profits.
+
+## People and mobility
+
+The agreement also includes provisions on business mobility. Check the official text for the categories and conditions that apply to your staff before relying on them. For individuals, see Indian tax for NRIs in New Zealand.
+
+## Sources
+
+- New Zealand MFAT: New Zealand-India Free Trade Agreement
+- All India Radio: India-New Zealand FTA comes into force on 20 October (21 Sep 2026)
+- ThePrint: India-New Zealand trade pact kicks in
+
+## Frequently asked questions
+When did the India-New Zealand FTA come into force?
+On 20 October 2026. It was signed in New Delhi on 27 April 2026 and ratified by both countries.
+
+Are Indian exports duty-free in New Zealand?
+Yes. New Zealand removes customs duties on 100% of its tariff lines for Indian goods, provided they meet the agreement's rules of origin.
+
+What did India open to New Zealand?
+India liberalises about 70% of its tariff lines, covering about 95% of New Zealand's exports to India by value. The remaining lines stay protected.
+
+What should a New Zealand company check before buying from an Indian supplier?
+That the goods qualify as Indian origin under the agreement, and the supplier's registrations, capacity, finances and litigation, ideally with a site visit.
+
+Is the India-New Zealand FTA India's first with New Zealand?
+Yes, it is the first bilateral free trade agreement between the two countries and India's 17th operational FTA.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-foreign-insurance-savings-plan/
 ------------------------------------------------------------------------
 FAST-DS · Insurance and savings plans
@@ -5140,7 +5222,7 @@ Key takeaways
 - New arrivals: about 48 months of NZ exemption on most foreign investment income.
 - After that, Indian funds can fall under NZ's FIF rules, taxed on a deemed 5% a year.
 
-Next read: Residential status: NRI, RNOR or resident? · ITR-U time limit and extra tax (2026)
+Next read: India-New Zealand FTA: what it means for business · Residential status: NRI, RNOR or resident?
 Quick answer: if you live in New Zealand and spend fewer than 182 days a year in India, you are usually a non-resident in India, so India taxes only your Indian income: NRO interest, dividends, rent and gains on Indian shares, funds and property. Under the India-New Zealand treaty, Indian tax is capped at 10% on interest and 15% on dividends, but banks usually deduct about 30% on NRO interest, so a return is often how you get money back. In New Zealand, new residents are usually transitional residents for about four years, with most foreign investment income exempt; after that, Indian income is taxed in New Zealand, and Indian funds can fall under the FIF rules. Missed Indian years: FY 2025-26 can still be filed until 31 December 2026. WhatsApp what you hold in India and Durgesh will tell you what needs doing.
 
 ## What India taxes while you live in New Zealand
