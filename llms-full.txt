@@ -22125,8 +22125,9 @@ NRI tax · 2026-27
 
 NRIs pay Indian tax only on income earned or received in India, at the same slab rates as residents, with two big differences: no ₹12 lakh rebate, and TDS that is usually far higher than the tax actually due.
 
-By CA Durgesh Chavda·Last reviewed 3 December 2026·4 min read
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
 
+Calculate your tax ↓
 Claim your NRI refund
 hello@durgeshchavda.com
 
@@ -22180,6 +22181,9 @@ NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators 
 - Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
 Get the NRI pack Instant download · on Topmate · All toolkits
 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## NRI income tax calculator
+Enter your Indian income to see the tax at NRI slab rates, and compare it with the TDS already deducted. Full version: NRI income tax calculator.
 
 ## AY 2026-27 or AY 2027-28: which slab applies?
 Year | Income earned | Slabs | Return deadline | 
