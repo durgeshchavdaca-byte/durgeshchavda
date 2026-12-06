@@ -799,6 +799,9 @@ NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators 
 Get the NRI pack Instant download · on Topmate · All toolkits
 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
 
+## Moved abroad to study, or to join a spouse?
+The relief from the 60-day test applies to Indian citizens who leave India for employment abroad (and crew of Indian ships). If you moved for another reason, such as a master’s degree, joining your spouse or starting a business, the second test can still apply: 60 days or more in India in the year plus 365 days or more in the previous four years makes you resident. So someone who left in July for a university course is usually resident for that whole year, and the foreign student account opened that year belongs in Schedule FA. See FAST-DS for students abroad.
+
 ## What that means for the year
 
 - Foreign salary for the months after you left is included in your Indian income for that year.
@@ -840,6 +843,9 @@ Yes, if you were resident and ordinarily resident that year. It goes in Schedule
 
 I moved to Dubai. Can I claim foreign tax credit?
 No, because the UAE does not tax salary, there is no foreign tax to credit. The exact day count and the India-UAE treaty position matter most.
+
+I moved abroad in July to study. Was I non-resident that year?
+Probably not. The relief from the 60-day test is only for Indian citizens leaving for employment. If you were in India 60 days or more that year and 365 days or more in the previous four years, you were resident for the year of the move.
 
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
