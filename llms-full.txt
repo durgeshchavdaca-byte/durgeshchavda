@@ -78,6 +78,97 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/uk-company-incorporation/
+------------------------------------------------------------------------
+UK incorporation
+
+# Register a UK limited company from India, with both sides handled
+
+You do not need to live in the UK to own or run a UK company. What you need is a clean Companies House filing, verified directors, a UK registered office, and, if you are in India, the RBI overseas investment filings done on time. We handle the UK registration, the India side and the yearly filings that follow.
+
+Plan your UK company
+hello@durgeshchavda.com
+
+In one line: CA Durgesh Chavda’s team registers UK private limited companies for founders in India, the Gulf and elsewhere, and handles the ODI filings in India and the UK accounts and tax returns afterwards.
+Next read: Overseas Company Incorporation from India · For clients in the UK
+
+## What we do
+
+Stage | Included | 
+
+Before you register | Choice of structure (UK Ltd, or a UK company under an Indian parent), shareholding, place of effective management, and whether India’s ODI rules apply | 
+
+Registration | Companies House incorporation, articles, share capital, people with significant control, director identity verification guidance, UK registered office | 
+
+Getting operational | UTR and Corporation Tax registration, VAT and PAYE registration where needed, support with opening a business account | 
+
+Every year | Bookkeeping, statutory accounts, confirmation statement, CT600 Corporation Tax return; and in India, the Annual Performance Report and Schedule FA | 
+
+## UK rules in 2026
+
+- Fee: £100 for digital incorporation (£124 on paper) from 1 February 2026; the confirmation statement costs £50 a year.
+
+- Identity verification: since 18 November 2025 directors must verify their identity before incorporation, and people with significant control within 14 days. Non-UK residents can verify through GOV.UK One Login with a biometric passport, or through an authorised corporate service provider.
+
+- Registered office must be in the UK. One director is enough; a company secretary is optional.
+
+- Corporation tax: 19% on profits up to £50,000, 25% above £250,000, with marginal relief in between.
+
+## After incorporation: the yearly UK filings
+
+- Confirmation statement at least once every 12 months.
+
+- Statutory accounts to Companies House, and a CT600 return to HMRC within 12 months of the year end; for most small companies, Corporation Tax is payable 9 months and 1 day after the year end.
+
+- VAT registration once taxable turnover passes £90,000 in a rolling 12 months, or earlier by choice.
+
+- We keep the books and prepare these from India, and can coordinate with a UK accountant if you already have one. See bookkeeping for UK small businesses.
+
+## The India side
+
+| Resident individual (founder) | Indian company | 
+
+Route | ODI within the Liberalised Remittance Scheme | ODI under the automatic route | 
+
+Limit | USD 250,000 per financial year (all LRS remittances together) | Up to 400% of net worth; RBI approval above USD 1 billion in a year | 
+
+What you can invest in | Only an operating foreign company, not in financial services, and — if you control it — one with no subsidiaries of its own | Operating companies and, with conditions, holding structures | 
+
+Reporting | Form FC through your bank; Annual Performance Report by 31 December | Form FC; Annual Performance Report by 31 December | 
+
+Tax side | 20% TCS on remittances above ₹10 lakh a year (creditable); disclose in Schedule FA | Transfer pricing on dealings with the subsidiary | 
+
+Run the UK company from India and it may be treated as resident in India under the place of effective management test. Plan where board decisions are taken before you start. See overseas company incorporation from India and our UK company guide.
+
+## Frequently asked questions
+Can I register a UK company from India?
+Yes. You do not need to live in the UK or have a UK-resident director. Directors must verify their identity with Companies House, and the company needs a UK registered office. If you are resident in India, the investment is overseas direct investment and must be reported to the RBI through your bank.
+
+How much does it cost to register a UK limited company in 2026?
+The Companies House fee is £100 for digital incorporation from 1 February 2026 (£124 on paper), plus £50 a year for the confirmation statement. Registered office, accounting and tax filings are additional.
+
+What does a UK company have to file every year?
+A confirmation statement, statutory accounts to Companies House and a CT600 Corporation Tax return to HMRC. VAT returns apply once it is VAT-registered.
+
+What is the UK corporation tax rate?
+19% on profits up to £50,000 and 25% on profits above £250,000, with marginal relief in between.
+
+Do Indian residents need RBI approval to set up a UK company?
+Most cases fall under the automatic route of India's overseas investment rules, so no prior approval is needed, but the investment must be reported through an authorised dealer bank, and an Annual Performance Report filed every year.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+On this page
+
+- What we do
+- UK rules in 2026
+- After incorporation
+- The India side
+- FAQ
+
+Ask Durgesh
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/section-115h-returning-nri-special-tax-rate/
 ------------------------------------------------------------------------
 NRI tax · Returning to India
@@ -23418,7 +23509,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (26 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
-Next read: NRI Tax & Investment Services · For clients in the UK
+Next read: UK company incorporation from India · NRI Tax & Investment Services
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
