@@ -78,6 +78,106 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-choose-due-diligence-firm-india/
+------------------------------------------------------------------------
+Due diligence · Choosing a firm
+
+# Choosing a due diligence firm in India: what you should get for your money
+
+A due diligence report is only as good as its sources. For a foreign company, the risk is paying for a summary of a website and a company registry printout. Here is what a proper India check covers, the questions that separate firms, and what the report should look like.
+
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Match the due diligence scope to the deal: supplier, distributor, joint venture or acquisition.
+- Ask about sources, site visits, who reviews the financials, anti-bribery checks and a sample report.
+- A useful report ties every finding to a source and date and states what was not checked.
+
+Next read: Due diligence in India · Sample India due diligence report
+
+## Match the scope to the deal
+
+Your plan | Scope that usually fits | 
+
+Importing from a new supplier | Company and director records, GST and import-export registrations, filed accounts, litigation search, and a site visit | 
+
+Appointing a distributor or agent | The above plus reputation checks and anti-bribery red flags, because you can be liable for what an agent does | 
+
+Joint venture or minority investment | Financial and tax diligence, related-party dealings, statutory compliance, FEMA history and valuation | 
+
+Acquisition | Full financial, tax, legal and commercial diligence, with HR and IT where they matter | 
+
+## Questions to ask a due diligence firm
+
+- Which sources will you use? Expect company registry filings and charges, GST returns, court records, filed financial statements and director histories, not only online searches.
+
+- Will someone visit the premises? Photographs, capacity, staff and stock seen in person often matter more than any document.
+
+- Who reviews the financials? Reading filed accounts for red flags (related-party sales, unexplained loans, auditor remarks) needs an accountant.
+
+- How do you handle anti-bribery and sanctions? Ask what they check and how findings are reported.
+
+- Can I see a sample report? See our sample India due diligence report.
+
+- What is the timeline and fixed fee for this scope? And what happens if a finding needs deeper work.
+
+- Who signs off, and are you independent of the target?
+
+## What a useful report contains
+
+- A one-page summary: red, amber and green findings, and what to do about each.
+
+- Every finding tied to a source and a date.
+
+- Clear limits: what was not available or not checked.
+
+- Next steps for the contract: conditions, warranties, payment terms or further checks.
+
+## Red flags in a firm
+
+- A report delivered in a day for a full-company check, with no site visit.
+
+- No named reviewer, or no sources listed.
+
+- A firm that also acts for the other side.
+
+## How we work
+
+We are Chartered Accountants doing due diligence in India for foreign companies, investors and importers, from records and financials to site visits and written reports in English. See due diligence in India, the due diligence checklist and anti-bribery law for foreign companies.
+
+## Sources
+
+- Ministry of Corporate Affairs (MCA)
+- eCourts Services
+- GST portal: search taxpayer
+
+## Frequently asked questions
+How do I choose a due diligence firm in India?
+Ask which sources they use (registry filings, GST returns, court records, filed accounts), whether they visit the premises, who reviews the financials, how they handle anti-bribery checks, and ask for a sample report, fixed fee and timeline.
+
+What does due diligence on an Indian supplier include?
+Company and director records, GST and import-export registrations, filed accounts, litigation searches and a site visit, with a written report of findings and their sources.
+
+Is a site visit necessary for due diligence in India?
+For suppliers and partners it is often the most useful single step: it confirms the premises, capacity, staff and stock that documents cannot.
+
+How long does due diligence on an Indian company take?
+A focused supplier or partner check usually takes days; financial, tax and legal diligence for an investment or acquisition takes weeks, depending on access to information.
+
+What should a due diligence report contain?
+A summary of red, amber and green findings, each tied to a source and date, the limits of the work, and recommended contract protections or next steps.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/us-company-year-end-checklist-indian-founders/
 ------------------------------------------------------------------------
 US company · Year end
@@ -26275,7 +26375,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 In one line: foreign companies use us as their independent eyes and ears in India — checking a prospective partner’s identity, finances, tax and regulatory standing, owners and premises before money or IP changes hands.
-Next read: Due diligence in India · Indian supplier verification & site visits
+Next read: Choosing a due diligence firm in India · Due diligence in India
 
 Also in Français · Español · Deutsch · 日本語 · 한국어.
 
@@ -27806,7 +27906,7 @@ Quick answers
 
 - Who does it: Chartered Accountants, usually alongside lawyers for legal diligence. We do it remotely and on the ground, reporting in English.
 
-Next read: Your team on the ground in India · Due diligence checklist for Indian companies
+Next read: Choosing a due diligence firm in India · Your team on the ground in India
 Due diligence on Indian companies for foreign investors, sized for small and mid-size deals. CA Durgesh Chavda’s team is a partner-led Indian chartered accountant practice that does financial, tax, FEMA and background due diligence on Indian targets, partners and suppliers for investors and companies abroad, with site visits from Ahmedabad, Mumbai, Bengaluru, Rajkot and Dubai and a written report in English. For legal due diligence we work alongside your Indian counsel; for very large multi-country deals, a Big Four firm may suit better (how to choose).
 
 ## Who it’s for
@@ -30371,7 +30471,7 @@ Key takeaways
 - Reconcile GST returns with the books and input credit with supplier filings.
 - Pull open income-tax demands and TDS defaults from the government portals — they transfer with the company.
 
-Next read: Due diligence in India · Acquiring a company in India as a foreign buyer
+Next read: Choosing a due diligence firm in India · Due diligence in India
 Quick answer: due diligence on an Indian company covers seven areas: financial, income tax and GST, FEMA and foreign investment, corporate records and cap table, labour and payroll, contracts and IP, and debt. Start with what the company has filed with the government (accounts, GST status, charges), then test the company’s own records against it. What you find goes into the price, the escrow and the indemnities. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Day-one document request list
