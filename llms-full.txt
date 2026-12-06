@@ -78,6 +78,97 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-choose-startup-advisor-india/
+------------------------------------------------------------------------
+Startups · Choosing an adviser
+
+# Choosing a startup advisor: match the adviser to your stage
+
+A founder raising a first cheque needs different help from one closing a Series A or setting up a US holding company. The best startup advisor for you is the one who has done your next step many times, can show the work, and is clear about what they do not do.
+
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Match the startup adviser to your next stage: incorporation, angel round, foreign investors, Series A or going global.
+- Ask about recent similar rounds, valuation rules, bookkeeping, sample reports and fee structure.
+- Red flags: paid investor introductions, no written scope, or advice to skip FEMA filings.
+
+Next read: Fractional CFO for Startups with an India Team · Startup fundraising advisory
+
+## What you need at each stage
+
+Stage | Finance and compliance work | 
+
+Starting up | Entity choice, incorporation, founder shareholding and vesting, DPIIT recognition, bookkeeping from day one | 
+
+Angel or pre-seed round | Instrument choice (equity, CCPS, convertible notes or SAFE-style notes), valuation, term sheet review, filings after allotment | 
+
+Foreign investors on the cap table | FEMA pricing and valuation, FC-GPR within 30 days of allotment, the annual FLA return | 
+
+Seed to Series A | Financial model, investor reporting, monthly MIS, due diligence readiness, an ESOP plan | 
+
+Going global | US or UK holding company, Delaware flip, transfer pricing between entities | 
+
+## Questions to ask
+
+- How many rounds like mine have you worked on in the last year? Ask about the instrument, the investor type and what went wrong.
+
+- Who does the valuation, and under which rules? Tax and FEMA pricing rules can both apply to the same round.
+
+- Will you keep the books, or only advise? Investor diligence starts with clean books and a reconciled cap table.
+
+- What do monthly reports look like? Ask for a sample MIS or investor update.
+
+- How are you paid? A monthly retainer, a fixed fee per deliverable, or a success fee. Be clear about equity or success fees before you start.
+
+- What do you not do? Legal drafting and court matters sit with lawyers; a good adviser coordinates with them.
+
+## Red flags
+
+- A promise of investor introductions in exchange for a large upfront fee.
+
+- No written scope, or a success fee with no defined event.
+
+- Advice to skip FEMA filings or valuation because “it is a small round”.
+
+- No one who will actually keep the books after the round closes.
+
+## How we work
+
+We are Chartered Accountants working as virtual CFO and finance advisers to startups in India and Indian founders abroad, from incorporation to Series A and cross-border structures. See fractional CFO for startups, fundraising advisory and startup valuation.
+
+## Sources
+
+- Startup India: DPIIT recognition
+- Reserve Bank of India: FIRMS portal
+
+## Frequently asked questions
+How do I choose a startup advisor in India?
+Pick someone who has done your next stage many times: ask how many similar rounds they worked on recently, who does the valuation, whether they keep the books, what their monthly reports look like and how they are paid.
+
+What does a virtual CFO do for a startup?
+Keeps the books and monthly MIS, builds and updates the financial model, prepares investor reporting, manages valuation, FEMA and tax filings around fundraising, and gets the company ready for due diligence.
+
+Should a startup advisor be paid in equity?
+It can work for a long-term role, but agree the scope, vesting and exit in writing first. For defined work, a fixed fee or retainer is cleaner.
+
+Do Indian startups with foreign investors need FEMA filings?
+Yes. Shares issued to a non-resident must be priced under FEMA rules and reported in FC-GPR within 30 days of allotment, and an FLA return is filed every year.
+
+When should a startup hire a virtual CFO?
+Usually before the first institutional round, when investors start asking for a model, monthly reports and clean books, or when foreign entities or investors are involved.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/how-to-choose-uk-company-formation-service-india/
 ------------------------------------------------------------------------
 UK company · Choosing a provider
@@ -23391,7 +23482,7 @@ Key takeaways
 - Check ICAI/ICSI membership and the MCA record; ask who does the work and who signs.
 - Avoid anyone who promises to 'settle' things with officials or won't give a written engagement letter.
 
-Next read: Choosing a US company formation service from India · Choosing an NRI tax consultant in India
+Next read: Choosing a startup advisor or virtual CFO in India · Choosing a US company formation service from India
 
 ## Which kind of advisor do you need?
 
@@ -29594,7 +29685,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Burn rate & runway calculator — Net burn, months of runway and your zero-cash date — with growth built in.
-Next read: Virtual CFO vs full-time CFO · Fundraising & Data Room
+Next read: Choosing a startup advisor or virtual CFO in India · Virtual CFO vs full-time CFO
 
 ## What a Virtual CFO does for you
 
@@ -29879,7 +29970,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Equity dilution calculator — See founder dilution, price per share and the option-pool shuffle for your next round.
-Next read: SAFE notes for India-based founders · Valuation & Due Diligence
+Next read: Choosing a startup advisor or virtual CFO in India · SAFE notes for India-based founders
 
 ## What’s covered
 
