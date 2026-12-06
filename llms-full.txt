@@ -78,6 +78,100 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/us-company-year-end-checklist-indian-founders/
+------------------------------------------------------------------------
+US company · Year end
+
+# Indian founder with a US company? Your December checklist
+
+December is when two calendars collide. The US year ends on 31 December for most startups, and in India the same day is the deadline for the Annual Performance Report on your overseas investment, the belated income-tax return and FAST-DS. Here is what to do now, and what comes next.
+
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Before 31 December: APR on the US company, belated FY 2025-26 return with Schedule FA, FAST-DS for earlier years, US books reconciled.
+- After: 1099-NEC 1 Feb 2027; Delaware franchise tax 1 March; Form 1120 + 5472 15 April; Delaware LLC $400 by 1 June.
+- The US return, the APR and the Indian return all use the same numbers, so close them together.
+
+Next read: US tax filing for foreign-owned companies · APR filing and ODI regularisation
+
+## Before 31 December: the India side
+
+What | Who | Deadline | 
+
+Annual Performance Report (APR) on the US company | Indian resident founders and Indian parent companies with overseas direct investment | 31 December | 
+
+Belated income-tax return for FY 2025-26, with the US shares in Schedule FA | Resident founders who missed the original due date | 31 December 2026 | 
+
+Revised return for FY 2025-26, if Schedule FA was left out | Founders who filed without it | 31 March 2027 | 
+
+FAST-DS for earlier years when the US holding was never reported | Resident and ordinarily resident founders | 31 December 2026 | 
+
+See missed APRs for past years and ODI and APR filing.
+
+## Before 31 December: the US books
+
+- Reconcile every account (bank, cards, Stripe or other payouts) to the end of November, so December is the only month left.
+
+- Record related-party transactions properly: capital from founders, loans, payments to the Indian subsidiary. They drive Form 5472 and transfer pricing.
+
+- Collect W-9s from US contractors now. Forms 1099-NEC are needed for payments of $2,000 or more made in 2026.
+
+- Agree intercompany balances with the Indian subsidiary’s books before both sets close.
+
+See US bookkeeping for Indian founders.
+
+## After 31 December: the US filing dates
+
+Date | What is due | 
+
+Monday 1 February 2027 | Forms 1099-NEC and W-2 | 
+
+1 March 2027 | Delaware annual report and franchise tax (corporations): file using the Assumed Par Value Capital method to avoid an inflated bill | 
+
+Thursday 15 April 2027 | Form 1120 with Form 5472 (calendar-year C-Corps), or the pro forma Form 1120 with Form 5472 for a foreign-owned single-member LLC; Form 7004 extends filing, not payment | 
+
+1 June 2027 | Delaware LLC flat annual tax: $400 from the 2026 tax year | 
+
+Form 5472 penalties start at $25,000 per form. See the Delaware franchise tax guide, Form 5472 and the full US company compliance calendar.
+
+## Doing both sides together
+
+The same numbers feed the US return, the APR and your Indian return. Closing them together avoids mismatches that are hard to explain later. See US tax filing for foreign-owned companies.
+
+## Sources
+
+- IRS: Publication 509, Tax Calendars
+- Delaware Division of Corporations: franchise tax
+- IRS: About Form 5472
+
+## Frequently asked questions
+What must an Indian founder with a US company do before 31 December?
+File the Annual Performance Report on the overseas investment, file a belated income-tax return for FY 2025-26 if one was missed (showing the US shares in Schedule FA), consider FAST-DS for earlier unreported years, and get the US books reconciled and W-9s collected.
+
+When is the APR due for a US subsidiary?
+By 31 December every year, filed through the authorised dealer bank, based on the US company's accounts.
+
+When is Delaware franchise tax due?
+Corporations file the annual report and pay franchise tax by 1 March. Delaware LLCs pay a flat annual tax, $400 from the 2026 tax year, by 1 June.
+
+When are Form 1120 and Form 5472 due for 2026?
+Thursday 15 April 2027 for calendar-year companies. Form 7004 extends the filing date by six months, but tax is still due by the original date.
+
+Do I need to issue 1099s from my US company?
+Yes, for US contractors paid $2,000 or more in 2026 (the threshold rose from $600). Forms 1099-NEC are due on Monday 1 February 2027.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/how-to-choose-startup-advisor-india/
 ------------------------------------------------------------------------
 Startups · Choosing an adviser
@@ -553,7 +647,7 @@ Sort out your US filings
 hello@durgeshchavda.com
 
 In one line: CA Durgesh Chavda’s team keeps the books of US companies owned from India and abroad and prepares their US federal returns, Form 5472 and year-end pack, together with the owner’s Indian filings.
-Next read: US Company Registration from India · Form 5472 for foreign-owned US LLCs
+Next read: Year-end checklist for Indian founders with a US company · US Company Registration from India
 
 ## What we prepare
 
@@ -14996,7 +15090,7 @@ hello@durgeshchavda.com
 
 ⏳ APR for overseas subsidiaries is due 31 December 2026 (25 days left). File it with the foreign entity's accounts for the year. A late APR attracts a late submission fee and blocks further investment in that entity until it is regularised.Book a 20-min APR callWhatsApp a questionAPR filing service
 Quick answer: the APR for each overseas entity is due by 31 December 2026, filed through your authorised dealer bank. If you control the entity, the APR must generally be based on audited financial statements, even where the host country (for example Delaware or Dubai) doesn’t require an audit. Missing it means a late submission fee and possible restrictions on further remittances. Need this for your case? ask Durgesh on WhatsApp.
-Next read: APR for an overseas subsidiary: is an audit needed? · India tax for foreign companies
+Next read: Year-end checklist for Indian founders with a US company · APR for an overseas subsidiary: is an audit needed?
 
 ## Who must file
 
