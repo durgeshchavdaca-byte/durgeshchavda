@@ -78,6 +78,102 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/indian-tax-for-nri-in-france/
+------------------------------------------------------------------------
+NRI tax · France
+
+# In France with money in India? The 10% treaty rate and your refund
+
+If you live in France and still have NRO deposits, rent, shares or property in India, two tax systems apply. India taxes the Indian income first, and France taxes you on your worldwide income with credit for the Indian tax. The India-France tax treaty caps Indian tax on interest and dividends at 10%, but Indian banks routinely deduct about 31.2% on NRO interest. Here is how to line the two up.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min NRI tax call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (26 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- The India-France treaty caps Indian tax on interest and dividends at 10%; banks often deduct about 31.2% on NRO interest.
+- A French tax residency certificate, Form 41 and PAN get the treaty rate; an Indian return recovers excess TDS.
+- A revised treaty signed on 18 February 2026 is not yet in force; French residents must declare Indian accounts on form 3916.
+
+Next read: NRI Tax & Investment Services · Indian tax guides by country
+
+## Treaty rates for a French resident
+
+Indian income | Indian tax under the treaty | What banks often deduct | 
+
+Interest (NRO deposits, bonds) | 10% of the gross amount | About 31.2% without treaty documents | 
+
+Dividends from Indian companies | 10% of the gross amount | 20% plus surcharge and cess | 
+
+Rent from Indian property | Taxable in India at slab rates | About 31.2% if the tenant deducts TDS | 
+
+Capital gains on Indian property | Taxable in India (12.5% long-term) | TDS on the full sale price | 
+
+The interest rate in the treaty was originally 15% and was brought down to 10% through the treaty’s most-favoured-nation protocol, which France applies. A revised India-France treaty was signed on 18 February 2026 but is not yet in force; until it is, the rates above apply.
+
+Work out your own numbers
+NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+
+- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
+- NRO interest: how much of the 31.2% TDS comes back as a refund
+- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
+- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
+Get the NRI pack Instant download · on Topmate · All toolkits
+★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+
+## Getting the treaty rate, or the excess back
+
+- Get a tax residency certificate from the French tax office (attestation de résidence fiscale).
+
+- Give your Indian bank or payer the certificate, Form 41 and your PAN, so it deducts at 10% going forward.
+
+- For TDS already deducted at a higher rate, file an Indian return to claim the excess. For FY 2025-26 the belated return closes on 31 December 2026. See TDS on NRO interest.
+
+## The French side
+
+- France taxes residents on worldwide income, so declare the Indian interest, dividends and rent in your French return; the treaty gives credit for the Indian tax.
+
+- Declare your Indian bank accounts in France each year on form 3916, including NRO and NRE accounts. Missing it can mean a fixed penalty per account.
+
+- Indian mutual funds and other investment products can be treated differently in France; check before you invest more.
+
+## If you lived in India before moving
+
+The year you left India may have been a resident year in India, which means foreign accounts opened in France that year should have been in Schedule FA. If they were not, FAST-DS closes on 31 December 2026. See the year you move abroad.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department: India-France DTAA
+- impots.gouv.fr: amending convention with India signed 18 Feb 2026, not yet in force
+- BOFiP: India-France convention (MFN reduction of interest rate)
+
+## Frequently asked questions
+What is the Indian tax rate on NRO interest for a resident of France?
+10% of the gross interest under the India-France tax treaty, if you give the bank a French tax residency certificate, Form 41 and your PAN. Without them banks deduct about 31.2%.
+
+What is the treaty rate on Indian dividends for French residents?
+10% of the gross dividend under the current India-France treaty.
+
+Has the India-France tax treaty changed?
+A revised treaty was signed on 18 February 2026 but had not entered into force as of December 2026, so the existing rates still apply.
+
+How do I get back excess TDS deducted in India?
+File an Indian income tax return claiming the treaty rate and the TDS shown in Form 26AS. For FY 2025-26 the belated return closes on 31 December 2026.
+
+Do I need to declare my NRO account in France?
+Yes. French residents declare foreign bank accounts each year on form 3916, including NRO and NRE accounts in India.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fast-ds-401k-ira-foreign-pension/
 ------------------------------------------------------------------------
 FAST-DS · Retirement accounts
@@ -4636,7 +4732,7 @@ Key takeaways
 - Treaty rates on Indian interest and dividends differ by country; claim them with a TRC and Form 10F.
 - Belated FY 2025-26 returns and FAST-DS both close on 31 December 2026.
 
-Next read: Residential status: NRI, RNOR or resident? · NRI income tax return: who files and how
+Next read: In France with money in India? · Residential status: NRI, RNOR or resident?
 Quick answer: if you live abroad and spend fewer than 182 days a year in India, you are usually a non-resident: India taxes only your Indian income (NRO interest, rent, dividends, gains on Indian shares, funds and property). What changes by country is the treaty rate, how your new country taxes the same income, and the paperwork for property sales and transfers. FY 2025-26 belated returns and FAST-DS both close on 31 December 2026. Tell Durgesh where you live on WhatsApp.
 
 ## Guides by country
@@ -7950,7 +8046,7 @@ Key takeaways
 - A tax residency certificate and Form 41 unlock the treaty rate.
 - File an Indian return to recover excess TDS; 31 December 2026 for FY 2025-26.
 
-Next read: NRI taxation in India: the complete guide · FAST-DS for Indians in Europe
+Next read: In France with money in India? · NRI taxation in India: the complete guide
 Quick answer: India taxes only your Indian income: rent, NRO interest, dividends and gains on Indian assets. By default, banks deduct about 30% on NRO interest and companies 20% on dividends. With a tax residency certificate from your European country and Form 41, the treaty rate applies instead: 10% for Germany, the Netherlands, Ireland, France and Sweden, and 15% for Spain. NRE and FCNR interest is tax-free in India while you are an NRI. File an Indian return to get back excess TDS. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Treaty rates by country
@@ -9246,7 +9342,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs in Sweden, Norway, Denmark, Finland · FAST-DS for NRIs in Germany
+Next read: In France with money in India? · FAST-DS for NRIs in Sweden, Norway, Denmark, Finland
 Quick answer: FAST-DS is not for everyone who lives in Europe. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
