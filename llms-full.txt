@@ -78,6 +78,97 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-choose-fema-consultant-india/
+------------------------------------------------------------------------
+FEMA · Choosing an adviser
+
+# Choosing a FEMA consultant: deadlines are short, and mistakes cost fees
+
+FEMA work is mostly reporting to the RBI through your bank, against short deadlines. Miss one and you pay a late submission fee; get the structure wrong and you may need compounding. A good FEMA consultant knows the filings, the bank’s process and the tax side that goes with them.
+
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- FEMA work is RBI reporting against short deadlines: FC-GPR in 30 days, FC-TRS in 60 days, FLA by 15 July, APR by 31 December.
+- Missed filings are usually regularised by a late submission fee; beyond that, compounding.
+- Ask about recent experience with the exact form, valuation, sector caps and the tax side.
+
+Next read: FEMA / RBI Compliance · FC-GPR filing: the 30-day checklist
+
+## What a FEMA consultant should handle
+
+Who you are | Typical FEMA work | Deadline | 
+
+Indian company receiving foreign investment | FC-GPR on the RBI’s FIRMS portal, with valuation and the bank’s KYC | Within 30 days of allotment | 
+
+Share transfer between a resident and a non-resident | FC-TRS | Within 60 days of transfer or of receipt/remittance of funds, whichever is earlier | 
+
+Company with foreign investment or overseas investment | Annual FLA return | By 15 July every year | 
+
+Indian company or resident with an overseas entity | Overseas direct investment reporting and the Annual Performance Report | APR by 31 December | 
+
+NRI moving money out of India | Repatriation from NRO accounts within USD 1 million a year, with the CA certificate in Form 146 | Before the remittance | 
+
+Anyone who missed a filing | Late submission fee, or compounding with the RBI | As soon as it is found | 
+
+## Questions to ask
+
+- Have you filed this exact form before, recently? FIRMS, ODI and APR processes change; ask what the bank asked for last time.
+
+- Who does the valuation? FDI and ODI pricing needs a valuation by the right professional for the instrument.
+
+- Is my sector on the automatic route, and is there a cap? Some sectors need government approval, and investment from countries sharing a land border with India needs approval in every sector.
+
+- Will you check the tax side? Share pricing, transfer pricing and withholding on remittances sit next to every FEMA filing.
+
+- If something was missed, can it be fixed by a late submission fee, or does it need compounding? Ask for the estimate in writing. See the late submission fee calculator.
+
+- Will you track next year’s filings? FLA and APR come every year.
+
+## Red flags
+
+- “The bank will handle it.” Banks process filings; they do not prepare them for you.
+
+- Structures routed through a third country with no clear reason: the round-tripping rules may apply. See round-tripping and the two-layer rule.
+
+- No written list of deadlines after the first filing.
+
+## How we work
+
+We are Chartered Accountants handling FDI, ODI and NRI FEMA work with the tax side, for Indian companies, foreign investors and NRIs. See FEMA and RBI compliance, the FC-GPR guide and FLA return guide.
+
+## Sources
+
+- Reserve Bank of India: FIRMS portal
+- Reserve Bank of India: Master Directions
+
+## Frequently asked questions
+What does a FEMA consultant do?
+Prepares and files the RBI reporting for foreign investment into India (FC-GPR, FC-TRS, FLA), overseas investment by Indian residents (ODI forms and the Annual Performance Report), NRI repatriation, and regularises missed filings through late submission fees or compounding.
+
+What is the deadline for FC-GPR?
+Within 30 days of allotment of shares or other capital instruments to a person resident outside India, on the RBI's FIRMS portal.
+
+When is the FLA return due?
+By 15 July every year, for Indian entities that have received foreign investment or made overseas investment.
+
+What happens if a FEMA filing is late?
+It can usually be regularised by paying a late submission fee based on the amount and the delay, within the window the RBI allows. Beyond that, compounding may be needed.
+
+Do NRIs need a FEMA consultant?
+Often, when moving money out of NRO accounts, selling property, or investing in Indian companies. Repatriation from NRO accounts is limited to USD 1 million a year and needs a CA certificate.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/how-to-choose-nri-tax-consultant-india/
 ------------------------------------------------------------------------
 NRI tax · Choosing an adviser
@@ -21482,7 +21573,7 @@ Key takeaways
 - ODI cases routed by UIN; borrowing and guarantees by registered office; multi-category or no-UIN cases stay central.
 - Late reports within the window: late fee. Beyond it, or substantive breaches: compounding.
 
-Next read: Indian subsidiary compliance · APR for an overseas subsidiary: is an audit needed?
+Next read: Choosing a FEMA consultant in India · Indian subsidiary compliance
 Have an old FEMA default? We work out whether a late fee is enough or compounding is needed, and prepare the application.Book a 20-min callWhatsApp
 
 Already own a US LLC without Form FC? How to regularise it, step by step.
@@ -29531,7 +29622,7 @@ New: FEMA compounding moves to RBI regional offices (Oct 2026).
 Due 31 December: APR for overseas subsidiaries.
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: FEMA late submission fee calculator — LSF for late FC-GPR, FC-TRS, ODI and other filings under RBI's formula.
-Next read: FC-GPR filing: the 30-day checklist · FEMA, ODI & tax rules when Indians own a US company
+Next read: Choosing a FEMA consultant in India · FC-GPR filing: the 30-day checklist
 
 ## Filings we handle
 
