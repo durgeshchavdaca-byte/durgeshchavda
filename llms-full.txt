@@ -78,6 +78,95 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/india-us-dtaa-directors-fees-article-17/
+------------------------------------------------------------------------
+Tax treaties · India-US
+
+# India-US DTAA directors’ fees: Article 17, not Article 16
+
+In the India-US tax treaty, directors’ fees are dealt with in Article 17. Article 16 covers salaries from employment. The confusion comes from the OECD Model Convention, where directors’ fees are Article 16. Here is the text of both articles and what they mean for a US resident who sits on the board of an Indian company.
+
+By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- In the India-US DTAA, directors' fees are Article 17; Article 16 covers salaries.
+- India may tax fees an Indian company pays a US-resident director, wherever the board work is done; the US also taxes and gives a foreign tax credit.
+- Article 16 exempts short-stay salary only if all three conditions are met, including no more than 183 days in the year.
+
+Next read: India-US DTAA · Resident director for a foreign company's Indian subsidiary
+
+## Article 17: the text
+
+Directors’ fees and similar payments derived by a resident of a Contracting state in his capacity as a member of the board of directors of a company which is a resident of the other Contracting state may be taxed in that other state.
+
+Source: Convention between India and the United States for the avoidance of double taxation (1989), Article 17.
+
+## What it means
+
+- India can tax the fees an Indian company pays to a US-resident director, and the US Treasury’s Technical Explanation says this applies regardless of where the services are performed. Attending board meetings by video from the US does not take the fees out of Indian tax.
+
+- It is not an exclusive right. The US can also tax the fees; double taxation is relieved by a foreign tax credit in the US for the Indian tax.
+
+- US citizens: under the treaty’s saving clause, the US taxes a US citizen’s full director remuneration from an Indian company, subject to the foreign tax credit.
+
+- Fixed base and the 183-day test do not matter for directors’ fees: Article 17 overrides the general rules for independent and dependent personal services.
+
+- The same rule works the other way: a US company can be taxed in the US on fees it pays to an India-resident director.
+
+## Article 16: dependent personal services (salaries)
+
+Article 16 applies to salaries and wages from employment, subject to Article 17 and the other special articles. Salary of a US resident for work done in India can be taxed in India, unless all three conditions are met:
+
+- the employee is in India for no more than 183 days in aggregate in the relevant taxable year;
+
+- the salary is paid by, or on behalf of, an employer who is not resident in India; and
+
+- the salary is not borne by a permanent establishment, fixed base or business the employer has in India.
+
+If a US director is also an employee (for example a whole-time director on the Indian payroll), the salary for the employment falls under Article 16 and the board fees under Article 17.
+
+## In practice for the Indian company
+
+- Deduct TDS before paying fees to a non-resident director and deposit it; give the director the TDS certificate.
+
+- Keep the director’s PAN, Tax Residency Certificate and Form 41 (earlier Form 10F) on file if any treaty position is taken.
+
+- The director may need to file an Indian return to report the fees and claim the TDS, and uses the TDS certificate to claim the US foreign tax credit.
+
+- See the India-US DTAA guide and Form 41, TRC and no-PE declaration.
+
+## Sources
+
+- India-US income tax convention (1989), IRS-hosted text
+- US Treasury Technical Explanation of the India-US convention
+
+## Frequently asked questions
+Which article of the India-US DTAA covers directors' fees?
+Article 17. Article 16 covers dependent personal services (salaries). In the OECD Model, directors' fees are Article 16, which is why the numbers are often confused.
+
+Can India tax directors' fees paid to a US resident?
+Yes. Under Article 17, India may tax fees paid by an Indian company to a US-resident director, and the US Technical Explanation says this applies regardless of where the services are performed.
+
+Does the US also tax the directors' fees?
+Yes. Article 17 does not give India an exclusive right. The US taxes its residents and citizens and gives a foreign tax credit for the Indian tax.
+
+Does the 183-day rule apply to directors' fees?
+No. The 183-day test is in Article 16 for employment income. Directors' fees are covered by Article 17, which has no day count.
+
+What is the 183-day rule in Article 16 of the India-US DTAA?
+Salary for work in the other country is taxable only in the home country if the employee is there for no more than 183 days in the taxable year, the employer is not resident there, and the salary is not borne by a permanent establishment there.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/can-oci-buy-property-in-india/
 ------------------------------------------------------------------------
 OCI · Property
@@ -21525,7 +21614,7 @@ Key takeaways
 - Nationality doesn't matter; the other directors can live abroad.
 - Limit authority, agree indemnity and keep filings current — 3 years of missed filings disqualifies directors for 5 years.
 
-Next read: Set Up a Company in India · Indian subsidiary compliance
+Next read: India-US DTAA: directors' fees (Article 17) · Set Up a Company in India
 Step by step: how a foreign company sets up a subsidiary in India, and how long it takes.
 
 ## The rule
@@ -29168,7 +29257,7 @@ Quick answers
 - Royalties and fees for included services: generally 15% (10% for certain equipment royalties).
 - To claim it: a US tax residency certificate (IRS Form 6166) and India’s Form 41.
 
-Next read: Setting up a US subsidiary of an Indian company · FEMA, ODI & tax rules when Indians own a US company
+Next read: India-US DTAA: directors' fees (Article 17) · Setting up a US subsidiary of an Indian company
 
 ## What the India–US DTAA does
 
