@@ -87,6 +87,17 @@
     }
   }, true);
 
+  // 6 Dec 2026: send every data-td click to Clarity (product boxes, deadline boxes, hero jump, nudges were not measured unless they led to Topmate)
+  document.addEventListener('click', function (ev) {
+    var el = ev.target && ev.target.closest ? ev.target.closest('[data-td]') : null;
+    if (!el || !window.clarity) return;
+    var td = String(el.getAttribute('data-td') || '').replace(/[^a-z0-9_-]/gi, '').slice(0, 40);
+    if (!td) return;
+    window.clarity('set', 'td_last', td);
+    window.clarity('event', 'td_click');
+    window.clarity('event', 'td_' + td.replace(/-/g, '_'));
+  }, true);
+
   // Copy buttons: <button data-copy="#id"> copies that block's text and adds the source line (20 Nov 2026: Clarity showed readers clicking on template text to copy it)
   document.addEventListener('click', function (ev) {
     var b = ev.target && ev.target.closest ? ev.target.closest('[data-copy]') : null;
