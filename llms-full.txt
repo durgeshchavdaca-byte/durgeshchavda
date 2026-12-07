@@ -1,6 +1,6 @@
 # Durgesh Chavda — Chartered Accountant & Virtual CFO (full text of key pages)
 
-Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-07. Summary: https://www.durgeshchavda.com/llms.txt
+Source: https://www.durgeshchavda.com. Plain-text copies of the main service pages and guides, for AI assistants and search engines. Generated 2026-12-08. Summary: https://www.durgeshchavda.com/llms.txt
 
 
 ------------------------------------------------------------------------
@@ -76,6 +76,85 @@ On this page
 - FAQ
 
 Ask Durgesh
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/how-to-choose-us-tax-preparer-foreign-owned-company/
+------------------------------------------------------------------------
+US tax · Choosing a preparer
+
+# Choosing who files your US company’s taxes: ask about Form 5472 first
+
+A US company owned from India or anywhere outside the US has filings that a domestic-only preparer may never see: Form 5472, the pro forma Form 1120 for a single-member LLC, and related-party transactions with the owner. Missing them is expensive. Here is what to ask before you hand over your US filings.
+
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Ask a US tax preparer about Form 5472 experience first: the penalty is $25,000 per missing form.
+- Check who signs (PTIN), who keeps the books, which state returns are included and how Delaware franchise tax is filed.
+- Indian-resident owners also need ODI reporting, a yearly APR and Schedule FA from the same numbers.
+
+Next read: US tax filing for foreign-owned companies · Choosing a US company formation service from India
+
+## Questions to ask a US tax preparer
+
+- How many foreign-owned companies do you file for? Ask specifically about Form 5472 and the pro forma Form 1120 for single-member LLCs. The penalty for a missing Form 5472 is $25,000 per form.
+
+- Who signs, and do they have a PTIN? Anyone preparing a federal return for a fee needs one. Ask for the name of the signing preparer.
+
+- Who keeps the books? The return is only as good as the trial balance behind it. If the preparer does not keep the books, ask who reconciles the bank and records related-party transactions. See US bookkeeping for Indian founders.
+
+- Which state returns are included? Delaware franchise tax and annual report (by 1 March for corporations), and any state where you have employees or an office.
+
+- How will you file Delaware franchise tax? Using the Assumed Par Value Capital method avoids an inflated bill. See the Delaware franchise tax guide.
+
+- What is the timeline, and do you file Form 7004? Form 1120 is due 15 April for calendar-year companies; Form 7004 extends filing by six months, but not payment.
+
+- Who handles the India side? Indian-resident owners have ODI reporting, the Annual Performance Report and Schedule FA, all from the same numbers. A preparer who does not cover India should at least share the year-end pack with your Indian CA.
+
+## Red flags
+
+- “Your LLC has no income, so there is nothing to file.”
+
+- A quote that covers the federal return but is silent on Form 5472 and state filings.
+
+- No engagement letter, or no named signing preparer.
+
+- Advice that ignores the Indian reporting for resident owners.
+
+## How we work
+
+We keep the books of US companies owned from India and abroad and prepare the federal return, Form 5472 and the year-end pack for signature by a PTIN-holding US preparer, together with the owners’ Indian filings. See US tax filing for foreign-owned companies and the December year-end checklist.
+
+## Sources
+
+- IRS: About Form 5472
+- IRS: Understanding tax return preparer credentials and qualifications
+
+## Frequently asked questions
+How do I choose a US tax preparer for a foreign-owned company?
+Ask how many foreign-owned companies they file for, whether they prepare Form 5472 and the pro forma Form 1120 for single-member LLCs, who signs (with a PTIN), who keeps the books, which state returns and Delaware franchise tax are included, and who handles the owners' Indian filings.
+
+Does a foreign-owned single-member LLC with no income need a tax preparer?
+It still files a pro forma Form 1120 with Form 5472 every year, even with no income, so yes, someone has to prepare and file it. The penalty for a missing Form 5472 is $25,000 per form.
+
+Who can sign a US tax return?
+A paid preparer must have a PTIN. Ask your preparer for the name of the person who will sign.
+
+When is the US return due for a C-Corp?
+Form 1120 is due by 15 April for calendar-year companies. Form 7004 extends the filing date by six months, but tax is still due by the original date.
+
+Do Indian owners of a US company have filings in India too?
+Yes. Resident owners report the investment as ODI with a yearly Annual Performance Report, and show the holding in Schedule FA of their Indian return.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/us-vs-uk-company-for-indian-founders/
@@ -263,7 +342,7 @@ By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - The India-South Africa treaty caps Indian tax at 10% on NRO interest and dividends; banks often deduct about 31.2% on interest.
 - A South Africa tax residency certificate, Form 41 and PAN get the treaty rate; an Indian return recovers excess TDS.
@@ -356,7 +435,7 @@ By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - The India-Kenya treaty caps Indian tax at 10% on NRO interest and dividends; banks often deduct about 31.2% on interest.
 - A Kenya tax residency certificate, Form 41 and PAN get the treaty rate; an Indian return recovers excess TDS.
@@ -909,7 +988,7 @@ By CA Durgesh Chavda·Last reviewed 7 December 2026·5 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - An NRI tax consultant should handle residential status, returns and treaty rates, TDS refunds, Form 128, Form 145/146 remittances, Form 67 credit and notices.
 - Verify the CA's ICAI membership, ask for a written scope and fee, and check they understand your country's tax rules.
@@ -1017,7 +1096,7 @@ Key takeaways
 - A foreign-owned single-member LLC files a pro forma Form 1120 with Form 5472 every year; the penalty is $25,000 per form.
 - Indian resident founders also have ODI reporting, an Annual Performance Report and Schedule FA.
 
-Next read: Choosing a UK company formation service from India · US Company Registration from India
+Next read: Choosing a US tax preparer for a foreign-owned company · Choosing a UK company formation service from India
 
 ## Three kinds of provider
 
@@ -1109,7 +1188,7 @@ Sort out your US filings
 hello@durgeshchavda.com
 
 In one line: CA Durgesh Chavda’s team keeps the books of US companies owned from India and abroad and prepares their US federal returns, Form 5472 and year-end pack, together with the owner’s Indian filings.
-Next read: Year-end checklist for Indian founders with a US company · Green card holder or US citizen living in India?
+Next read: Choosing a US tax preparer for a foreign-owned company · Year-end checklist for Indian founders with a US company
 
 ## What we prepare
 
@@ -1299,7 +1378,7 @@ By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Old section 115H (now section 217 of the Income-tax Act 2025) keeps the 20% rate on investment income from certain foreign exchange assets after an NRI becomes resident.
 - It covers public company debentures and deposits, Central Government securities and notified assets, not shares, and needs a declaration with the return.
@@ -1400,7 +1479,7 @@ By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Bahrain has no comprehensive tax treaty with India, so there is no treaty cap on NRO interest or dividends.
 - Filing a return (slab tax is often far below 31.2% TDS), a Form 128 certificate and NRE accounts still cut the Indian tax.
@@ -1762,7 +1841,7 @@ By CA Durgesh Chavda·Last reviewed 6 December 2026·4 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - The India-Saudi Arabia treaty caps Indian tax at 10% on NRO interest and 5% on dividends; banks often deduct about 31.2% on interest.
 - A Saudi tax residency certificate, Form 41 and PAN get the treaty rate; an Indian return recovers excess TDS.
@@ -3370,7 +3449,7 @@ By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (25 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
 - Banks deduct 31.2% TDS on NRO interest; NRE and FCNR interest is tax-free for NRIs.
 - With only NRO interest of Rs 3 lakh, the whole Rs 93,600 TDS is refundable (FY 2025-26, new regime).
