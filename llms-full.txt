@@ -31617,6 +31617,7 @@ Everything a non-resident Indian needs to know about Indian tax in one place —
 
 By CA Durgesh Chavda·Last reviewed 6 December 2026·11 min read
 
+Calculate your NRI tax ↓
 Talk to a CA about NRI tax
 hello@durgeshchavda.com
 
@@ -31715,6 +31716,9 @@ Above ₹24 lakh | 30% |
 - The old regime (nil to ₹2.5 lakh, 5%, 20%, 30%) is also available; NRIs don’t get the higher senior-citizen exemption limits.
 
 - Plus surcharge above ₹50 lakh and 4% cess. Compare both regimes in the income tax calculator (choose “Non-resident”).
+
+### Calculate your tax at NRI slab rates
+Enter your Indian income to see the tax under both regimes and compare it with the TDS already deducted. Full slab tables: NRI income tax slab 2026-27.
 
 ## Tax rates for NRIs
 
