@@ -78,6 +78,134 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/fbar-for-indian-bank-accounts-nre-nro/
+------------------------------------------------------------------------
+US tax · Indians in the US
+
+# Indian accounts and the FBAR: the $10,000 test counts all of them together
+
+If you live in the US on an H-1B, L-1 or green card, or are a US citizen, and you still have bank, fixed deposit or demat accounts in India, you probably need to file an FBAR every year. The test is easy to cross without noticing, because it adds up the highest balance of every foreign account you have, including joint accounts with your parents. Here is how it works for Indian accounts, and what to do if you have missed past years.
+
+By CA Durgesh Chavda·Last reviewed 8 December 2026·6 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- US persons file an FBAR if all foreign accounts together went over $10,000 at any time in the calendar year; NRE, NRO, FDs, demat and joint accounts all count.
+- For 2026 it is due 15 April 2027, automatically extended to 15 October 2027, filed with FinCEN, not the IRS return.
+- Form 8938 is separate, with higher thresholds; missed years can usually be fixed through the delinquent FBAR or Streamlined procedures.
+
+Next read: NRIs in the US: Indian tax, FBAR, FATCA & PFIC · NRE vs NRO vs FCNR accounts
+
+## The short answer
+
+If you are a US person and the combined highest balances of all your accounts outside the US went over $10,000 at any point in the year, you file an FBAR (FinCEN Form 114). For calendar year 2026 it is due on 15 April 2027, with an automatic extension to 15 October 2027. It is filed online with FinCEN through the BSA E-Filing System, separately from your tax return. There is no tax on filing it; it is a disclosure.
+
+## Who is a US person for FBAR
+
+- US citizens, including those living in India.
+
+- Green card holders.
+
+- Anyone who is a US tax resident under the substantial presence test, which covers most H-1B and L-1 workers after their first months in the US.
+
+Students on F-1 visas are usually exempt from the substantial presence test for their first five calendar years, so many do not need an FBAR in those years. Check your own day count.
+
+## Which Indian accounts count
+
+Account in India | Goes into the $10,000 test and the FBAR? | 
+
+NRE and NRO savings accounts, resident savings accounts not yet converted | Yes | 
+
+Fixed deposits (NRE FD, NRO FD, FCNR) | Yes, each one as a separate account if the bank lists it separately | 
+
+Demat and broking accounts, mutual fund folios | Yes. The mutual funds may also be PFICs: see PFIC rules for Indian mutual funds | 
+
+Joint accounts with parents or a spouse in India | Yes, at the full balance, not your share | 
+
+Accounts where you only have signing authority, such as a parent's account | Yes, reported as signature authority | 
+
+Life insurance or ULIP with a cash or surrender value | Generally yes | 
+
+PPF and EPF | Treatment is debated; many advisers report PPF, and EPF is less settled. Decide with your US tax preparer and stay consistent | 
+
+Property, gold, or shares held as physical certificates | No (not financial accounts) | 
+
+## How to work out the numbers
+
+- For each account, find the highest balance during the calendar year (January to December, not the Indian April to March year).
+
+- Convert each to dollars at the US Treasury reporting rate for 31 December of that year.
+
+- Add them up. If the total went over $10,000, report every account, including small ones.
+
+Indian banks do not show a maximum balance on the statement, so pull 12 months of statements and note the peak. A large one-off credit, such as the sale proceeds of a flat or a gift from parents, often pushes people over the line.
+
+## Form 8938 is a separate form
+
+FATCA reporting on Form 8938 goes with your Form 1040 and has higher thresholds. For a single filer living in the US it applies above $50,000 on the last day of the year or $75,000 at any time; for married filing jointly, $100,000 and $150,000. Many Indians in the US need both forms. See US tax for green card holders living in India for the abroad thresholds.
+
+## Missed FBARs for past years
+
+- All income was reported, only the FBAR was missed: the IRS delinquent FBAR submission procedures let you file the late FBARs with a statement explaining why.
+
+- Indian interest or gains were also left off your US return: the Streamlined Filing Compliance Procedures (three years of amended returns, six years of FBARs; a 5% penalty for US residents under the domestic version) are the usual route for non-wilful cases.
+
+- Non-wilful penalties are capped per annual report, not per account (US Supreme Court, Bittner v. United States, 2023). Wilful cases are far more serious, so take advice before filing anything.
+
+## The India side
+
+- Once you are a non-resident in India, resident savings accounts must be redesignated as NRO. See NRE vs NRO vs FCNR.
+
+- NRO interest suffers TDS in India; the US taxes it too, with a foreign tax credit for the Indian tax. Getting the TDS certificates and statements right helps your US preparer.
+
+- Planning to move back to India? Your US accounts then become foreign assets for Indian Schedule FA once you are resident and ordinarily resident. See returning NRI tax rules.
+
+## How we help
+
+We handle the India side for Indians living in the US: account redesignation, NRO to NRE transfers, TDS refunds, Indian returns, and year-end statements with peak balances and interest, so your US preparer can file the FBAR, Form 8938 and Form 1040 correctly. We do not sign US individual returns; we work alongside your US CPA or enrolled agent.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- IRS: Report of Foreign Bank and Financial Accounts (FBAR)
+- FinCEN: BSA E-Filing System (FinCEN Form 114)
+- IRS: Comparison of Form 8938 and FBAR requirements
+- IRS: Streamlined Filing Compliance Procedures
+- Supreme Court: Bittner v. United States (2023)
+
+## Frequently asked questions
+Do H-1B holders need to file an FBAR for Indian bank accounts?
+Usually yes. Most H-1B workers become US tax residents under the substantial presence test, and a US resident must file an FBAR if the combined highest balances of all foreign accounts exceeded $10,000 at any time in the calendar year.
+
+Do NRE and NRO accounts count for FBAR?
+Yes. NRE and NRO savings accounts and fixed deposits are foreign financial accounts. Add the highest balance of each during the calendar year, converted at the Treasury year-end rate, to see whether the total crossed $10,000.
+
+Do I report a joint account with my parents in India?
+Yes, at the full account balance, not just your share. If you only have signing authority over a parent's account, that is reported as well.
+
+When is the FBAR for 2026 due?
+15 April 2027, with an automatic extension to 15 October 2027. It is filed online with FinCEN through the BSA E-Filing System, not with your tax return.
+
+Is FBAR the same as Form 8938?
+No. FBAR goes to FinCEN with a $10,000 aggregate test. Form 8938 goes with your Form 1040 and has higher thresholds, such as $50,000 at year-end or $75,000 at any time for a single filer living in the US. Many people file both.
+
+I never filed FBARs for my Indian accounts. What now?
+If all income was reported, the delinquent FBAR submission procedures usually apply. If Indian interest or gains were also left off your US returns, the Streamlined Filing Compliance Procedures are the usual route for non-wilful cases. Take advice before filing.
+
+Does PPF need to be reported on FBAR?
+It is debated. Many advisers report PPF as a foreign financial account; EPF is less settled. Decide with your US tax preparer and treat it the same way every year.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/boi-report-for-indian-owned-us-company/
 ------------------------------------------------------------------------
 US company · FinCEN
@@ -659,7 +787,7 @@ Key takeaways
 - The foreign earned income exclusion or the foreign tax credit prevents double tax on the US side; not both on the same income.
 - Once resident and ordinarily resident in India, US accounts go in Schedule FA and worldwide income is taxed in India too.
 
-Next read: US tax filing for foreign-owned companies · Indian mutual funds and PFIC
+Next read: FBAR for Indian bank accounts (NRE, NRO, FDs, demat) · US tax filing for foreign-owned companies
 
 ## What the US expects every year
 
@@ -8094,7 +8222,7 @@ Key takeaways
 - Indian shares held directly and bank deposits are not funds.
 - On redemption in India the fund house deducts TDS; the Indian tax can usually be credited in the US.
 
-Next read: Green card holder or US citizen living in India? · NRIs in the US: Indian tax, FBAR, FATCA & PFIC
+Next read: FBAR for Indian bank accounts (NRE, NRO, FDs, demat) · Green card holder or US citizen living in India?
 Quick answer: if you are a US tax resident (green card holder, US citizen, or on a work visa and meeting the US residence test), your Indian mutual funds are almost always PFICs. Each fund may need Form 8621 every year, and gains on sale are taxed under punitive default rules unless an election was made. Indian shares held directly and bank deposits are not funds and avoid this. Many people redeem or switch before or soon after becoming US resident. Take US advice on the US side; we handle the redemption, Indian tax, TDS and repatriation. Need this for your case? ask Durgesh on WhatsApp.
 
 ## Why the US treats Indian funds as PFICs
@@ -11306,7 +11434,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: Green card holder or US citizen living in India? · FAST-DS: 401(k), IRA, UK pension and super
+Next read: FBAR for Indian bank accounts (NRE, NRO, FDs, demat) · Green card holder or US citizen living in India?
 Quick answer: FAST-DS is not for everyone who lives in the USA. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -21065,7 +21193,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent to the US freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. On the US side, gifts or inheritances from non-US persons above USD 100,000 in a year are reported on Form 3520; reporting is not a tax, but missing it carries steep penalties. Need this for your case? ask Durgesh on WhatsApp.
-Next read: NRI money transfer help · NRI money transfer checker
+Next read: FBAR for Indian bank accounts (NRE, NRO, FDs, demat) · NRI money transfer help
 Key takeaways
 - NRO to US: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - Gifts or inheritances from India over US$100,000 a year: Form 3520.
@@ -25227,7 +25355,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
-Next read: NRI Tax & Investment Services · For clients in the US
+Next read: FBAR for Indian bank accounts (NRE, NRO, FDs, demat) · NRI Tax & Investment Services
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
