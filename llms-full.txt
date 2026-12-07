@@ -78,6 +78,96 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/indian-ca-for-nris-in-uk/
+------------------------------------------------------------------------
+NRIs in the UK · Indian CA
+
+# Living in the UK, money in India: what an Indian CA does for you
+
+Most UK-based Indians need an Indian chartered accountant for a few specific jobs: moving money out of an NRO account, filing an Indian return, claiming back excess TDS, selling property, or sorting out foreign assets from years when they were still resident in India. Here is what each involves, what it needs from you, and the deadlines that matter this winter.
+
+By CA Durgesh Chavda·Last reviewed 8 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
+Key takeaways
+- Moving NRO money: Form 145 for every transfer, plus a Form 146 CA certificate above Rs 5 lakh a year; up to USD 1 million a year after tax.
+- NRE interest is exempt in India but generally taxable in the UK; treaty rates on NRO interest need an HMRC certificate of residence and Form 41.
+- 31 December 2026: FAST-DS and belated returns. 31 January 2027: UK Self Assessment. 31 March 2027: revised Indian returns.
+
+Next read: NRI Tax & Investment Services · NRI money transfer help
+
+## What we handle for people in the UK
+
+You want to | What is involved | Read more | 
+
+Move money from NRO to NRE or to the UK | Form 145 (formerly 15CA) every time. A CA certificate in Form 146 (formerly 15CB) is needed above Rs 5 lakh in a financial year. The limit is USD 1 million per financial year, once tax is paid. | NRO to NRE transfer · India to UK transfers | 
+
+Get back excess TDS on NRO interest | Banks deduct 30% plus surcharge and cess by default. The India-UK treaty rate needs an HMRC certificate of residence and Form 41; otherwise, file a return to claim the refund. | TDS on NRO interest refund | 
+
+File an Indian return | Needed for Indian income above the exemption limit, capital gains, or a refund claim. A belated FY 2025-26 return can be filed until 31 December 2026, and a revised return until 31 March 2027. | Indian tax for NRIs in the UK | 
+
+Sell property in India | The buyer deducts TDS. A lower-deduction certificate can cut it, and the sale proceeds can be repatriated with Form 145/146. | Selling property from the UK | 
+
+Fix foreign assets missed while you were resident | If you held a UK account in a year you were resident and ordinarily resident in India, Schedule FA applied. FAST-DS closes on 31 December 2026. | FAST-DS for NRIs in the UK | 
+
+Own or run a UK company from India | Companies House identity verification, the Indian overseas investment filings (Form FC and the yearly APR) and Schedule FA. | Companies House ID verification · UK company incorporation | 
+
+## Dates this winter
+
+- 31 December 2026: FAST-DS closes; last date for a belated FY 2025-26 Indian return.
+
+- 31 January 2027: UK Self Assessment for 2025-26. Indian income, including NRE interest, goes on it if you are UK resident, with relief for Indian tax paid. See the 31 January checklist.
+
+- 31 March 2027: last date to revise a FY 2025-26 Indian return.
+
+## What to send us first
+
+- PAN, and your Indian return acknowledgements for recent years
+
+- NRO statements, and what the money is from: rent, interest, a sale, a gift, or savings from before you left
+
+- Your India travel days for each year, if residency is in question
+
+- Any income tax or FAST-DS email or notice
+
+## How we work
+
+We work online with clients across the UK: video calls, a shared document folder, and filings in India under your PAN. Fees are agreed before any work starts. See NRI tax services and NRI money transfer service.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+
+## Sources
+
+- Income Tax Department: e-filing portal (Forms 145 and 146)
+- GOV.UK: Self Assessment tax returns
+- RBI: Master Direction on Remittance of Assets
+
+## Frequently asked questions
+Do I need an Indian CA if I live in the UK?
+For specific jobs, yes. These include Form 146 certificates for NRO transfers above Rs 5 lakh a year, Indian tax returns, TDS refunds, property sales, FAST-DS for foreign assets from resident years, and the Indian filings for a UK company owned from India.
+
+Do I need Form 145 or Form 146 to move money from NRO to NRE?
+Form 145 (formerly 15CA) is filed for every transfer. A CA certificate in Form 146 (formerly 15CB) is generally needed when the amount is above Rs 5 lakh in a financial year, though some banks ask for it even below that. The overall limit is USD 1 million per financial year, after tax.
+
+Is NRE interest taxable in the UK?
+NRE interest is exempt in India while you are an NRI, but it is generally taxable in the UK if you are UK resident, and it goes on your Self Assessment return.
+
+What is the last date for a belated Indian return for FY 2025-26?
+31 December 2026. A revised return can be filed until 31 March 2027.
+
+Can I work with an Indian CA from the UK online?
+Yes. Everything can be done online: video calls, documents shared securely, and filings in India under your PAN.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/companies-house-identity-verification-directors-in-india/
 ------------------------------------------------------------------------
 UK company · Directors outside the UK
@@ -10958,7 +11048,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS: 401(k), IRA, UK pension and super · FAST-DS for NRIs in Ireland
+Next read: Indian CA for NRIs in the UK · FAST-DS: 401(k), IRA, UK pension and super
 Quick answer: FAST-DS is not for everyone who lives in the UK. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -15019,7 +15109,7 @@ Key takeaways
 - Form 145 always; Form 146 CA certificate above Rs 5 lakh a year.
 - Limit is per person per financial year, across all banks.
 
-Next read: TDS on NRO interest: getting the 31.2% back · RBI repo hike to 6%: what it means for NRIs
+Next read: Indian CA for NRIs in the UK · TDS on NRO interest: getting the 31.2% back
 Quick answer: you can move up to USD 1 million per financial year (April to March) from NRO to NRE or abroad, once tax on the money has been paid. You file Form 145 (formerly 15CA) online. For amounts above ₹5 lakh in a financial year, a chartered accountant’s certificate in Form 146 (formerly 15CB) is generally needed too; below that, Form 145 alone is usually enough, though some banks still ask for the certificate. Current income such as rent, interest, dividends and pension can be repatriated after tax. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What you can move
@@ -18162,7 +18252,7 @@ Key takeaways
 - UK: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
-Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
+Next read: Indian CA for NRIs in the UK · NRI property sale: tax, TDS and repatriation
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. UK may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -20760,7 +20850,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. In the UK, receiving money or a gift is not itself taxed. Indian income and gains of a UK resident are taxable in the UK (the remittance basis ended in April 2025), with credit for Indian tax. Need this for your case? ask Durgesh on WhatsApp.
-Next read: NRI money transfer help · NRI money transfer checker
+Next read: Indian CA for NRIs in the UK · NRI money transfer help
 Key takeaways
 - NRO to UK: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - No UK tax on a gift from parents; Indian interest, rent and gains are taxable in the UK since April 2025.
@@ -23453,7 +23543,7 @@ Key takeaways
 - Payments on account: half of last year's bill on 31 January and 31 July if the bill was £1,000 or more.
 - Late filing: £100, then £10 a day after three months, then 5% or £300 at six and 12 months.
 
-Next read: Outsourced accounting for UK practices · MTD for Income Tax: 7 November 2026 update
+Next read: Indian CA for NRIs in the UK · Outsourced accounting for UK practices
 
 ## Key dates for 2025-26 returns
 
@@ -24929,7 +25019,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
-Next read: UK company incorporation from India · NRI Tax & Investment Services
+Next read: Indian CA for NRIs in the UK · UK company incorporation from India
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
