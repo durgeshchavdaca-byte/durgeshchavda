@@ -78,6 +78,90 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/us-vs-uk-company-for-indian-founders/
+------------------------------------------------------------------------
+Overseas company · US or UK
+
+# US or UK company? Start from who pays you and who invests
+
+Indian founders setting up abroad usually choose between a Delaware C-Corp, a US LLC and a UK private limited company. The right answer depends less on tax rates than on where your investors and customers are. Here is how the three compare, and the India-side rules that apply whichever you pick.
+
+By CA Durgesh Chavda·Last reviewed 7 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Delaware C-Corp for US venture investors; US LLC for services/SaaS to US clients without investors; UK Ltd for UK/European customers or team.
+- US: 21% federal tax, Form 1120/5472, Delaware franchise tax. UK: 19% to 25% corporation tax, CT600 and accounts, £100 setup fee.
+- For Indian residents, all three need ODI reporting, a yearly APR and Schedule FA, and carry place-of-effective-management risk.
+
+Next read: US Company Registration from India · UK company incorporation from India
+
+## The three options side by side
+
+| Delaware C-Corp | US LLC (single member) | UK private limited company | 
+
+Best fit | Raising from US venture investors | Services, SaaS or ecommerce selling to US customers, no outside investors | UK and European customers, UK investors or a UK team | 
+
+Company-level tax | 21% federal plus state taxes | Treated as owned directly by you; US tax depends on whether the income is connected with a US business | Corporation tax 19% up to £50,000 profit, 25% above £250,000, marginal relief between | 
+
+Setup | State filing, registered agent, EIN | State filing, registered agent, EIN | Companies House, £100 digital fee; directors verify identity first | 
+
+Yearly filings | Form 1120 (with Form 5472 if 25% foreign-owned); Delaware franchise tax by 1 March | Pro forma Form 1120 with Form 5472 every year; Delaware LLC tax $400 by 1 June | Accounts and CT600 to HMRC; confirmation statement; VAT once turnover passes £90,000 | 
+
+Biggest trap | Franchise tax filed on the wrong method | Missing Form 5472: $25,000 penalty per form | Missing the first accounts deadline (21 months after incorporation) | 
+
+## The India side: the same for all three
+
+- Overseas direct investment: if you are resident in India, your investment is reported through your bank, and an Annual Performance Report is due every year by 31 December.
+
+- Schedule FA: the shares or LLC interest go in your Indian return every year you are resident and ordinarily resident.
+
+- Place of effective management: run the company from India, and India may treat it as Indian-resident for tax. Plan where decisions are taken.
+
+- An Indian subsidiary or team brings transfer pricing between the two companies.
+
+## A simple way to decide
+
+- Raising from US funds in the next two years: Delaware C-Corp. See C-Corp vs LLC.
+
+- Selling services or software to US clients with no investors: a US LLC is simpler, but budget for Form 5472 every year.
+
+- Customers or team in the UK or Europe: UK Ltd. See UK company incorporation.
+
+- Still unsure: a short call on your customers, investors and where you will live usually settles it.
+
+## Sources
+
+- GOV.UK: Set up a private limited company
+- IRS: About Form 5472
+- Delaware Division of Corporations: franchise tax
+
+## Frequently asked questions
+Should an Indian founder choose a US or UK company?
+Start from investors and customers. US venture investors usually want a Delaware C-Corp; a services or SaaS business selling to US clients without investors may prefer a US LLC; customers or a team in the UK or Europe point to a UK private limited company.
+
+What is the corporate tax rate in the US and the UK?
+US C-Corps pay 21% federal tax plus state taxes. UK companies pay corporation tax at 19% on profits up to £50,000 and 25% above £250,000, with marginal relief in between.
+
+Does a US LLC owned by an Indian have to file anything?
+Yes. A foreign-owned single-member LLC files a pro forma Form 1120 with Form 5472 every year, even with no income. The penalty for missing Form 5472 is $25,000 per form.
+
+Do I need RBI reporting for a US or UK company?
+Yes, if you are resident in India. It is overseas direct investment reported through your bank, with an Annual Performance Report every year, and the holding goes in Schedule FA of your Indian return.
+
+Can I run my US or UK company from India?
+You can, but if the key decisions are taken in India, the company may be treated as resident in India for tax under the place of effective management test. Plan board decisions accordingly.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/us-tax-for-green-card-holders-living-in-india/
 ------------------------------------------------------------------------
 US tax · Living in India
@@ -1119,7 +1203,7 @@ Plan your UK company
 hello@durgeshchavda.com
 
 In one line: CA Durgesh Chavda’s team registers UK private limited companies for founders in India, the Gulf and elsewhere, and handles the ODI filings in India and the UK accounts and tax returns afterwards.
-Next read: Choosing a UK company formation service from India · Overseas Company Incorporation from India
+Next read: US or UK company for an Indian founder? · Choosing a UK company formation service from India
 
 ## What we do
 
@@ -29402,7 +29486,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Delaware franchise tax calculator — Both methods side by side — see why the Assumed Par Value Capital method usually wins.
-Next read: Choosing a US company formation service from India · US tax filing for foreign-owned companies
+Next read: US or UK company for an Indian founder? · Choosing a US company formation service from India
 
 ## Why Indian founders incorporate in the US
 
