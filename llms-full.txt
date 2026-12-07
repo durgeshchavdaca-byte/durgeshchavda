@@ -2813,7 +2813,7 @@ NRI tax · Moving abroad
 
 Indian residency is decided for the whole tax year, from April to March. There is no split year. So if you leave in, say, December for a job in Dubai, London or New York, you were probably in India for 182 days or more that year, which makes you resident for the entire year, including the months you were already working abroad. Here is how that works and what can reduce the bill.
 
-By CA Durgesh Chavda·Last reviewed 6 December 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 8 December 2026·5 min read
 
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
@@ -2853,6 +2853,7 @@ NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators 
 - Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
 Get the NRI pack Instant download · on Topmate · All toolkits
 ★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+Schedule FA follows the calendar year, not April to March. Recent ITR forms ask for foreign assets held at any time in the calendar year ending 31 December. So if you left India in, say, December and opened a bank account abroad that month, it belongs in that year’s Schedule FA, as long as you were resident and ordinarily resident for that financial year. Accounts first opened in January to March may fall into the next calendar year instead, which usually means no Schedule FA if you were an NRI by then. Older ITR forms used slightly different wording, so check the year in question. Missed it? FAST-DS closes on 31 December 2026. Check it yourself: Self-Check Kit Book a 20-min call
 
 ## Moved abroad to study, or to join a spouse?
 The relief from the 60-day test applies to Indian citizens who leave India for employment abroad (and crew of Indian ships). If you moved for another reason, such as a master’s degree, joining your spouse or starting a business, the second test can still apply: 60 days or more in India in the year plus 365 days or more in the previous four years makes you resident. So someone who left in July for a university course is usually resident for that whole year, and the foreign student account opened that year belongs in Schedule FA. See FAST-DS for students abroad.
@@ -2901,6 +2902,9 @@ No, because the UAE does not tax salary, there is no foreign tax to credit. The 
 
 I moved abroad in July to study. Was I non-resident that year?
 Probably not. The relief from the 60-day test is only for Indian citizens leaving for employment. If you were in India 60 days or more that year and 365 days or more in the previous four years, you were resident for the year of the move.
+
+I left India in December and opened a foreign account that month. Does it go in Schedule FA?
+Usually yes, if you were resident and ordinarily resident for that financial year. Recent ITR forms ask for foreign assets held at any time in the calendar year ending 31 December, so an account opened in December falls in that year's Schedule FA. If it was missed, FAST-DS (by 31 December 2026) is the way to regularise it.
 
 Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
 
