@@ -78,6 +78,100 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/boi-report-for-indian-owned-us-company/
+------------------------------------------------------------------------
+US company · FinCEN
+
+# Indian-owned US company: no BOI report needed any more
+
+Many founders in India formed a Delaware or Wyoming LLC or C-corp and then spent 2024 and early 2025 worrying about the Beneficial Ownership Information (BOI) report under the Corporate Transparency Act. FinCEN has now settled it with a final rule: a company formed in the US does not file, whoever owns it. The report survives only for companies formed outside the US that register to do business in a US state.
+
+By CA Durgesh Chavda·Last reviewed 8 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- US-formed companies, including Delaware and Wyoming LLCs owned from India, no longer file BOI reports (FinCEN final rule, in force 14 August 2026).
+- Only companies formed outside the US that register in a US state still file, within 30 days of registration.
+- Form 5472, Delaware franchise tax and Indian ODI filings are unaffected.
+
+Next read: Form 5472 for foreign-owned US LLCs · US Company Registration from India
+
+## The short answer
+
+Formed in the US (Delaware, Wyoming, any state)? No BOI report, even if every owner lives in India. FinCEN's final rule, issued on 11 August 2026 and in force from 14 August 2026, permanently exempts all US-formed companies and all US persons. Nothing to file, update or correct, and FinCEN says it will delete BOI already reported by US persons.
+
+## Who files what after the 2026 rule
+
+Your structure | BOI report to FinCEN? | 
+
+Delaware or Wyoming LLC owned by Indian residents | No. It is a US-formed (domestic) company | 
+
+Delaware C-corp owned by an Indian company (US subsidiary) | No | 
+
+Indian private limited company registered to do business in a US state (foreign qualification) | Yes. It is a foreign reporting company | 
+
+Indian company with a US sales office but no state registration | No BOI report; check whether the state requires registration | 
+
+## If your Indian company registered in a US state
+
+A company formed under Indian law that files with a US secretary of state to do business there is a foreign reporting company. It must file a BOI report within 30 calendar days after notice that its US registration is effective, unless an exemption applies. It reports its foreign beneficial owners (generally anyone with 25% or more ownership or substantial control) but does not have to report beneficial owners who are US persons. Many Indian groups avoid this by doing US business through a US subsidiary instead, which is exempt.
+
+## What still applies to a US company owned from India
+
+- US bank and payment accounts: banks still collect beneficial ownership details under FinCEN's separate Customer Due Diligence rule. The 2026 rule does not change that.
+
+- State laws: the federal rule does not override state reporting. New York's LLC Transparency Act took effect on 1 January 2026; check it if your LLC is formed in or registered to do business in New York.
+
+- IRS: a foreign-owned single-member LLC or a C-corp still files Form 5472 (with a pro forma Form 1120 for the LLC) by 15 April 2027 for calendar 2026. The penalty for missing it is $25,000. See Form 5472 for foreign-owned companies.
+
+- State upkeep: Delaware franchise tax and annual report by 1 March for corporations; LLC annual tax by 1 June; registered agent renewals. See Delaware franchise tax.
+
+- India side: the Indian owner's ODI filings (Form FC, the annual performance report) or, for individuals, Schedule FA in the ITR. See US LLC without Form FC.
+
+## Watch for BOI fee emails
+
+Founders still receive letters and emails demanding a BOI filing fee or threatening penalties. FinCEN never charged a fee for BOI filing, and a US-formed company has nothing to file now. Do not pay or share passport details in reply to these messages.
+
+## How we help
+
+We handle the year-round compliance of US companies owned from India and abroad: bookkeeping, Form 1120 and 5472, Delaware filings, and the matching Indian ODI and income tax filings, so the two sides agree. See US company incorporation and US tax filing for foreign-owned companies.
+
+## Sources
+
+- Troutman Pepper Locke: FinCEN permanently ends BOI reporting for US companies (19 August 2026)
+- Harvard Law School Forum on Corporate Governance: FinCEN permanently eliminates BOI reporting (27 August 2026)
+- KPMG: CTA beneficial ownership final rule
+- FinCEN: Beneficial ownership information
+
+## Frequently asked questions
+Does my Delaware LLC owned from India need to file a BOI report?
+No. Under FinCEN's final rule in force from 14 August 2026, all companies formed in the US are permanently exempt, whoever owns them. No new, updated or corrected BOI reports are needed.
+
+Who still has to file a BOI report?
+Only foreign reporting companies: entities formed under the law of another country, such as an Indian private limited company, that have registered to do business in a US state by filing with a secretary of state. They file within 30 calendar days of the registration becoming effective.
+
+Does an Indian company with a US subsidiary need to file BOI?
+No. The US subsidiary is a US-formed company and is exempt. Only an Indian company that itself registers in a US state is a foreign reporting company.
+
+What happens to BOI I already filed?
+FinCEN has said it will delete BOI previously reported by US persons, who are now exempt. Nothing needs to be withdrawn or updated by a US-formed company.
+
+Do I still need Form 5472 for my US LLC?
+Yes. The BOI change does not affect IRS filings. A foreign-owned single-member LLC files Form 5472 with a pro forma Form 1120, due 15 April 2027 for calendar 2026, and the penalty for missing it is $25,000.
+
+Is there any state-level beneficial ownership filing?
+The federal rule does not override state laws. New York's LLC Transparency Act took effect on 1 January 2026, so check it if your LLC is formed in or registered in New York.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/indian-ca-for-nris-in-uk/
 ------------------------------------------------------------------------
 NRIs in the UK · Indian CA
@@ -29883,7 +29977,7 @@ hello@durgeshchavda.com
 
 Talk it through first. Book a 20-minute first call with Durgesh to scope your requirement, timeline and fee.Book a 20-min first call
 Free tool: Delaware franchise tax calculator — Both methods side by side — see why the Assumed Par Value Capital method usually wins.
-Next read: US or UK company for an Indian founder? · Choosing a US company formation service from India
+Next read: US or UK company for an Indian founder? · BOI report for an Indian-owned US company: still needed?
 
 ## Why Indian founders incorporate in the US
 
