@@ -78,6 +78,111 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/companies-house-identity-verification-directors-in-india/
+------------------------------------------------------------------------
+UK company · Directors outside the UK
+
+# Director of a UK company, living in India: have you verified your identity?
+
+Since 18 November 2025, everyone who becomes a director or a person with significant control (PSC) of a UK company must verify their identity with Companies House. Existing directors and PSCs had a 12-month transition, which ended in November 2026. Living in India does not exempt you: a director of a UK company must verify wherever they live.
+
+By CA Durgesh Chavda·Last reviewed 8 December 2026·4 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- Every director of a UK company must verify with Companies House, including directors living in India. The 12-month transition for existing directors ended in November 2026.
+- Verify through GOV.UK One Login or through an Authorised Corporate Service Provider; you then get a personal code for company filings.
+- Acting as a director without verifying can be an offence. Verify now, then make sure the next filing confirms it.
+
+Next read: UK company incorporation from India · UK company from India
+
+## Who must verify
+
+- Directors of UK companies, including directors who live in India.
+
+- People with significant control (PSCs): broadly, anyone holding more than 25% of the shares or votes, or who otherwise controls the company.
+
+- LLP members, and directors of overseas companies registered in the UK.
+
+- Not yet covered: corporate directors, corporate LLP members and officers of corporate PSCs. Companies House says these will come later.
+
+Running or setting up a UK company from India? Structure, bank account, FEMA (ODI) and tax in India and abroad, covered in a 20-minute first call. Book a 20-min call
+
+## How to verify from India
+
+- Directly on GOV.UK One Login (free). Use the “Verify your identity for Companies House” service. You can use the app or answer security questions online; a third route through a UK Post Office is not practical from India. A chipped biometric passport is the document most people outside the UK use.
+
+- Through an Authorised Corporate Service Provider (ACSP). This can be an accountant or solicitor registered with Companies House and supervised by a UK anti-money-laundering body. GOV.UK says you can do this “from any country”. ACSPs may charge a fee. If you do not live in the UK, at least one of your documents must be issued by a government.
+
+Once verified, you receive a Companies House personal code. It belongs to you, not the company. Share it only with people you trust, such as the agent filing for your company.
+
+## When it was due
+
+Who | Deadline | 
+
+New director (from 18 November 2025) | Before incorporation or appointment. The personal code goes on the filing. | 
+
+Existing director | With the company’s first confirmation statement filed during the 12-month transition | 
+
+Existing PSC who is also a director | Within 14 days of the company’s confirmation statement date | 
+
+Existing PSC who is not a director | Within 14 days from the first day of their birth month, as shown on the register | 
+
+New PSC (registered after 18 November 2025) | Within 14 days of registration | 
+
+## If you have not verified yet
+
+Companies House’s guidance says a director who keeps acting without verifying commits an offence, and that the company and the other directors may also be committing one. The penalty can be a fine through the courts or a financial penalty. Companies House also says it will add a note against unverified names on the public register. An unverified person will not be able to become a director of another company, register a new company or become an ACSP. Its stated approach to enforcement is proportionate. Do not rely on that, though: verify now, and then file anything that is outstanding.
+
+- Verify through One Login or an ACSP and get your personal code.
+
+- Give the code to whoever files for the company. Make sure the next confirmation statement or PSC statement confirms that you are verified.
+
+- Check the other directors and PSCs. Each needs their own code.
+
+## The India side
+
+An Indian resident who owns a UK company holds an overseas investment. That means a Form FC filing through your bank, a yearly Annual Performance Report and Schedule FA in your Indian return. Companies House verification does not cover any of these. If the company was set up without Form FC, see how to fix a missed Form FC; the same steps apply to a UK company.
+
+## How we help
+
+We handle UK company registration from India, the confirmation statement and accounts, and the India filings that go with them. We also tell you which identity route suits each director. See UK company incorporation and registering a UK company from India.
+
+## Sources
+
+- GOV.UK: Verifying your identity for Companies House
+- GOV.UK: Companies House confirms identity verification rollout from 18 November 2025
+- GOV.UK: How to meet the Companies House identity verification standard
+
+## Frequently asked questions
+Do directors living in India need Companies House identity verification?
+Yes. Every director of a UK company must verify their identity, wherever they live. Since 18 November 2025 new directors verify before appointment. Existing directors had a 12-month transition that ended in November 2026.
+
+How can I verify my identity for Companies House from India?
+Either directly on GOV.UK One Login, using the app or online security questions (free), or through an Authorised Corporate Service Provider such as a UK accountant or solicitor. GOV.UK says the agent route works from any country. A chipped biometric passport is the usual document.
+
+What is a Companies House personal code?
+It is the unique code you receive after verifying. It is personal to you, not the company. You give it when you are appointed or when the company's filing confirms your verification.
+
+What happens if a director has not verified?
+Companies House guidance says continuing to act as a director without verifying is an offence, possibly also for the company and the other directors, with a court fine or a financial penalty. Unverified people also cannot be appointed to other companies or register new ones.
+
+Do people with significant control need to verify too?
+Yes. Existing PSCs had a 14-day window tied to either the confirmation statement date (if they were also directors) or their birth month. New PSCs have 14 days from registration.
+
+Does Companies House verification cover my Indian filings?
+No. An Indian resident owner of a UK company still needs Form FC, the yearly Annual Performance Report and Schedule FA in the Indian return.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/1099-for-contractors-in-india-us-company/
 ------------------------------------------------------------------------
 US tax · Paying people in India
@@ -284,7 +389,7 @@ Key takeaways
 - US: 21% federal tax, Form 1120/5472, Delaware franchise tax. UK: 19% to 25% corporation tax, CT600 and accounts, £100 setup fee.
 - For Indian residents, all three need ODI reporting, a yearly APR and Schedule FA, and carry place-of-effective-management risk.
 
-Next read: US Company Registration from India · UK company incorporation from India
+Next read: Companies House ID verification for directors in India · US Company Registration from India
 
 ## The three options side by side
 
@@ -927,7 +1032,7 @@ Key takeaways
 - First accounts are due 21 months after incorporation; Corporation Tax registration within 3 months of starting to trade.
 - Indian resident founders also report the UK company as ODI, with a yearly APR and Schedule FA.
 
-Next read: UK company incorporation from India · UK company from India
+Next read: Companies House ID verification for directors in India · UK company incorporation from India
 
 ## Questions to ask before you pay
 
@@ -1393,7 +1498,7 @@ Plan your UK company
 hello@durgeshchavda.com
 
 In one line: CA Durgesh Chavda’s team registers UK private limited companies for founders in India, the Gulf and elsewhere, and handles the ODI filings in India and the UK accounts and tax returns afterwards.
-Next read: US or UK company for an Indian founder? · Choosing a UK company formation service from India
+Next read: Companies House ID verification for directors in India · US or UK company for an Indian founder?
 
 ## What we do
 
