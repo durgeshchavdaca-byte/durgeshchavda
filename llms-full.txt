@@ -78,6 +78,113 @@ On this page
 Ask Durgesh
 
 ------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/t1135-for-indian-assets-canada/
+------------------------------------------------------------------------
+NRI tax · Canada
+
+# Canada and your Indian assets: T1135 above CAD 100,000 of cost
+
+Indians who move to Canada usually keep bank accounts, fixed deposits, mutual funds and often a flat in India. Once you are a Canadian tax resident, the Canada Revenue Agency (CRA) wants to know about those assets on Form T1135 if their total cost went over CAD 100,000 at any time in the year. It is a disclosure form, separate from the tax on the income, and the late-filing penalties add up quickly.
+
+By CA Durgesh Chavda·Last reviewed 8 December 2026·5 min read
+
+Book a 20-min call
+hello@durgeshchavda.com
+
+Key takeaways
+- File T1135 if your Indian and other foreign assets cost more than CAD 100,000 at any time in the year; bank accounts, FDs, shares, mutual funds and rental property count.
+- For 2026 it is due with your return on 30 April 2027 (15 June if self-employed); not required in your first year of residence.
+- Late filing costs CAD 25 a day up to CAD 2,500; the income itself is taxed separately with credit for Indian tax.
+
+Next read: NRIs in Canada: Indian tax and Canadian tax · FBAR for Indian bank accounts (NRE, NRO, FDs, demat)
+
+## The short answer
+
+If the total cost of your specified foreign property was more than CAD 100,000 at any time in the year, file Form T1135 with your Canadian return. For 2026 that is 30 April 2027 (15 June 2027 if you or your spouse are self-employed). You do not file it for the year you first became resident in Canada.
+
+## What counts from India
+
+Asset in India | Specified foreign property? | 
+
+NRE, NRO and savings accounts, fixed deposits, FCNR | Yes | 
+
+Indian shares, demat holdings and mutual funds | Yes | 
+
+A flat or plot in India that you rent out or hold as an investment | Yes | 
+
+A home in India used mainly for your personal use | No (personal-use property). Where relatives live in it, check the facts with your adviser | 
+
+Shares of a company in India where you run an active business | Property used in an active business is excluded; investment holdings are not | 
+
+PPF, EPF, insurance with a cash value | Generally treated as foreign property; confirm the treatment with your Canadian preparer | 
+
+## Cost, not market value
+
+The test uses the cost amount, converted to Canadian dollars at the exchange rate when you acquired each asset. For a bank account, cost is in practice the balance. Add up everything at its highest point in the year. A large deposit, such as the proceeds of selling a flat or an inheritance, can push you over CAD 100,000 even for a few weeks.
+
+## Simplified or detailed reporting
+
+- Under CAD 250,000 all year: the simplified method. Tick the type of property, the countries and the total income or gains.
+
+- CAD 250,000 or more at any time: the detailed method. Each account or asset is listed with its country, maximum cost in the year, year-end cost, income and gain or loss.
+
+## The income is taxed separately
+
+T1135 is only a disclosure. As a Canadian resident you are taxed on worldwide income, so NRO interest, NRE and FD interest, dividends, rent and capital gains from India go on your Canadian return, with a foreign tax credit for Indian tax paid. NRE interest that is tax-free in India is still taxable in Canada.
+
+## Missed T1135 in past years
+
+- The CRA's late-filing penalty is CAD 25 a day, up to CAD 2,500 per return, with heavier penalties for knowingly not filing.
+
+- Late T1135s can keep the assessment period open for the related income, so fix them before the CRA asks.
+
+- The CRA's Voluntary Disclosures Program is the usual route when income was also left out. Take advice before filing.
+
+## The India side
+
+- Redesignate resident accounts as NRO once you become a non-resident in India, and move eligible money to NRE: see NRO to NRE transfer.
+
+- Selling a flat in India brings TDS on the buyer's side and Form 15CA/15CB to send the money out: see selling property in India from Canada.
+
+- Year-end statements with balances, interest and TDS make the T1135 and the foreign tax credit easier for your Canadian preparer.
+
+## How we help
+
+We handle the India side for Indians in Canada: account redesignation, repatriation, property sales, TDS refunds and Indian returns, plus a clear statement of what you hold in India, so your Canadian accountant can file T1135 and claim the right credits. We do not file Canadian returns; we work alongside your Canadian preparer.
+
+## Sources
+
+- Canada Revenue Agency: Questions and answers about Form T1135
+- Canada Revenue Agency: Form T1135 Foreign Income Verification Statement
+- Canada Revenue Agency: Voluntary Disclosures Program
+
+## Frequently asked questions
+Do I need to file T1135 for my bank accounts in India?
+Yes, if the total cost of all your specified foreign property, including Indian bank accounts and fixed deposits, was more than CAD 100,000 at any time in the year. You file it with your Canadian return.
+
+Does a flat in India count for T1135?
+A flat you rent out or hold as an investment counts. A home used mainly for your personal use does not. Where relatives live in it, check the facts with your adviser.
+
+When is T1135 due for 2026?
+With your 2026 return: 30 April 2027, or 15 June 2027 if you or your spouse are self-employed.
+
+Do newcomers to Canada file T1135?
+Not for the year you first become resident in Canada. From the following year, if your Indian assets cost more than CAD 100,000 at any time, you file.
+
+Is NRE interest taxable in Canada?
+Yes. NRE interest is tax-free in India for NRIs, but a Canadian resident is taxed on worldwide income, so it goes on the Canadian return.
+
+What is the penalty for a late T1135?
+CAD 25 a day, up to CAD 2,500 per return, with heavier penalties for knowingly failing to file. The Voluntary Disclosures Program is the usual route when related income was also missed.
+
+Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+
+Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+About the author
+CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
+Full profile · LinkedIn · WhatsApp
+
+------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/fbar-for-indian-bank-accounts-nre-nro/
 ------------------------------------------------------------------------
 US tax · Indians in the US
@@ -10632,7 +10739,7 @@ Key takeaways
 - Flat Rs 1 lakh where the asset came from taxed or non-resident income.
 - File online from abroad by 31 December 2026.
 
-Next read: FAST-DS for NRIs abroad · FAST-DS email but you were an NRI?
+Next read: T1135 for assets in India: Canada's foreign property form · FAST-DS for NRIs abroad
 Quick answer: FAST-DS is not for everyone who lives in Canada. It applies if you were resident in India in a year when you held a foreign account or asset and did not report it: usually the year you moved, years before you moved, or years after you returned. Where the asset came from money already taxed or earned while you were non-resident, the cost is a flat ₹1 lakh. The window closes on 31 December 2026. If you were non-resident in every year you held the asset, you have nothing to declare. Need this for your case? Check your FAST-DS cost or ask Durgesh on WhatsApp.
 
 ## Do you need FAST-DS? Check your years
@@ -18259,7 +18366,7 @@ Key takeaways
 - Canada: taxed again at home, with credit for the Indian tax.
 - Plan the certificate, exemptions and US$1 million repatriation route before signing.
 
-Next read: NRI property sale: tax, TDS and repatriation · TDS on sale of property by an NRI
+Next read: T1135 for assets in India: Canada's foreign property form · NRI property sale: tax, TDS and repatriation
 Quick answer: India taxes the gain first (12.5% on long-term gains plus surcharge and cess) and the buyer deducts TDS, usually on the whole price unless you get a lower TDS certificate. Canada may also tax the gain, with credit for the Indian tax. Plan the certificate and the transfer before you sign. Need this for your case? ask Durgesh on WhatsApp.
 
 ## The India side (same wherever you live)
@@ -21318,7 +21425,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. In Canada, gifts and inheritances you receive are not taxed. If your foreign property, including Indian accounts and investments, cost more than C$100,000 at any time in the year, file Form T1135. Need this for your case? ask Durgesh on WhatsApp.
-Next read: NRI money transfer help · NRI money transfer checker
+Next read: T1135 for assets in India: Canada's foreign property form · NRI money transfer help
 Key takeaways
 - NRO to Canada: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
 - No Canadian tax on gifts or inheritances; T1135 above CAD 100,000 of foreign property.
@@ -25145,7 +25252,7 @@ hello@durgeshchavda.com
 
 ⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (24 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Hold anything abroad? FAST-DS 2026 closes on 31 December: a one-time chance to declare foreign accounts, RSUs and assets missed in your returns, from a flat ₹1 lakh. Check what you would pay or get it filed.
-Next read: NRI Tax & Investment Services · For clients in Canada
+Next read: T1135 for assets in India: Canada's foreign property form · NRI Tax & Investment Services
 
 Quick reference: NRI income tax slab 2026-27 (no ₹12 lakh rebate, refund example).
 Key takeaways
