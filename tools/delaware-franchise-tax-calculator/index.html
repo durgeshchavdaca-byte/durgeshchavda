@@ -301,6 +301,23 @@
 </header>
 <div class="page-g" style="grid-template-columns:minmax(0,1fr)">
   <article class="prose" style="max-width:none">
+<form class="calc" id="dlc" onsubmit="return false" aria-label="Delaware LLC tax calculator">
+<h3>Delaware LLC tax calculator</h3>
+<div class="g">
+<label>Entity<select id="dl_e"><option value="llc">LLC</option><option value="lp">LP or GP</option></select></label>
+<label>Tax year<select id="dl_y"><option value="2026" selected>2026 (due 1 June 2027)</option><option value="2025">2025 (was due 1 June 2026)</option></select></label>
+<label>Months paid late<small>0 if paid on time; count a part month as a full month</small><input type="number" id="dl_m" min="0" step="1" value="0"/></label>
+</div>
+<div class="res" id="dl_out" aria-live="polite"></div>
+</form>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};function d(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})}
+function calc(){var y=$('dl_y').value,m=Math.max(0,Math.floor(+$('dl_m').value||0)),tax=y==='2025'?300:400,pen=m>0?200:0,int=m>0?(tax+pen)*0.015*m:0,tot=tax+pen+int;
+$('dl_out').innerHTML='<h3>Amount to pay</h3><div class="big">'+d(tot)+'</div><div class="rows"><div><span>Annual tax ('+y+')</span><b>'+d(tax)+'</b></div>'
++(m>0?'<div><span>Late penalty</span><b>'+d(pen)+'</b></div><div><span>Interest (1.5% a month x '+m+')</span><b>'+d(int)+'</b></div>':'')
++'<div><span>Due date</span><b>1 June '+(+y+1)+'</b></div></div><p class="note">Flat tax: shares, assets and income do not matter, and no annual report is filed. Paid online with your Delaware file number. Corporation? Use the calculator below.</p>'}
+['dl_e','dl_y','dl_m'].forEach(function(i){$(i).addEventListener('input',calc);$(i).addEventListener('change',calc)});calc()})();
+</script>
 <form class="calc" id="dfc" onsubmit="return false" aria-label="Delaware franchise tax calculator">
 <div class="g">
 <label>Authorized common shares<input type="number" id="df_a1" min="0" step="1" value="10000000"/></label>
