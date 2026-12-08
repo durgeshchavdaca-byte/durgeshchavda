@@ -8568,7 +8568,7 @@ Guide · Foreign parent companies · Nov 2026
 
 An Indian subsidiary keeps its own books under Indian rules, gets its own audit and files its own tax return, while your US team needs the same numbers in US GAAP for consolidation. Most problems we fix come from treating it like a US branch.
 
-By CA Durgesh Chavda·Last reviewed 26 November 2026·6 min read
+By CA Durgesh Chavda·Last reviewed 8 December 2026·6 min read
 
 Talk about your subsidiary
 hello@durgeshchavda.com
@@ -8649,6 +8649,15 @@ The US parent reports its Indian subsidiary on Form 5471 with its US return, and
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+Who provides outsourced finance and accounting for a US company with an Indian subsidiary?
+An Indian chartered accountant who keeps the subsidiary's books, handles GST, TDS and ROC filings, coordinates the statutory audit and transfer pricing, and sends a monthly US GAAP package to the parent's CPA. Durgesh Chavda does this for US parents; book a 20-min call to scope it.
+
+What intercompany agreement does a US parent need with its Indian subsidiary?
+A written agreement for every flow between them: most often a services agreement (software development, back office or support, usually priced at cost plus a markup), plus agreements for any IP, royalty or loan. Transfer pricing rules expect these terms to match what actually happens, and they feed the Form 3CEB report each year.
+
+How does a US parent get profit out of its Indian subsidiary, and what is withheld?
+Usually through service fees charged at arm's length under an intercompany agreement, or through dividends. Dividends paid to a US company are subject to Indian withholding; under the India-US treaty (Article 10) the rate is 15% if the US company holds at least 10% of the voting stock, otherwise 25%, subject to a Tax Residency Certificate and Form 10F. The US parent can generally claim credit for that tax in the US.
+
 What accounting does a US company need for its Indian subsidiary?
 Indian statutory books under Indian GAAP or Ind AS with a 31 March tax year, a statutory audit, a tax audit and Form 3CEB, plus a monthly US GAAP reporting package in US dollars for the parent's consolidation.
 
