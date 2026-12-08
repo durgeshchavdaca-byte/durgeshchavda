@@ -24303,6 +24303,42 @@ Have a question about your own case? Get clear answers and next steps from Durge
 
 - Businesses whose books are months behind, or whose current bookkeeper has left.
 
+## Bookkeeping for a US LLC or C-corp owned from outside the US
+
+If the owner lives outside the US, the books do more than support a tax return. A US company that is 25% or more foreign-owned, and a single-member LLC owned by a non-US person, must file Form 5472 reporting every transaction with the foreign owner and related parties: capital put in, loans, fees, reimbursements and money taken out. The IRS penalty is $25,000 per form, and the company must keep records that support every figure.
+
+- A separate ledger account for each related party, so owner contributions, loans and drawings are never mixed with sales or expenses.
+
+- Intercompany invoices and a written agreement for any India-US service fees, so the figures match on both sides and support transfer pricing.
+
+- The year-end figures your CPA needs for Form 1120 (or the pro forma 1120 for a single-member LLC) and Form 5472, ready by February.
+
+## Tax-season deadlines your books must be ready for (tax year 2026)
+
+Filing | Who | Due | 
+
+Form 1099-NEC to contractors and the IRS | Any US business that paid a US contractor $2,000 or more in 2026 (was $600 up to 2025) | 1 February 2027 (31 January is a Sunday) | 
+
+Delaware annual report and franchise tax | Delaware corporations | 1 March 2027 | 
+
+Form 1065 or 1120-S | Multi-member LLCs (partnerships) and S-corps | 15 March 2027 | 
+
+Form 1120 + Form 5472 | C-corps and foreign-owned single-member LLCs (calendar year) | 15 April 2027 | 
+
+Six-month extensions are available for the income tax returns, not for 1099s. If your 2026 books are behind, start the catch-up in December so your CPA has a clean trial balance by February. Delaware company? Check the bill with our Delaware franchise tax calculator.
+
+## The year-end pack your CPA receives
+
+- Trial balance, general ledger and closing balance sheet at 31 December.
+
+- Bank, card and payment-platform reconciliations for every month.
+
+- Fixed asset list with additions and disposals.
+
+- Contractor list with W-9 or W-8 status and totals paid (for 1099-NEC and 1042-S).
+
+- Related-party schedule for Form 5472, and loan balances with the owner or parent.
+
 ## How it works
 
 01
@@ -24321,6 +24357,15 @@ Freelancer or SaaS exporter? EDF rules from October 2026.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+Can you catch up bookkeeping for past years?
+Yes. We rebuild past months or years from bank and card statements and payment-platform exports, then reconcile them, so your CPA can file late or amended returns from clean books.
+
+When must my 2026 US books be ready?
+Contractor 1099-NEC forms are due by 1 February 2027. Partnership and S-corp returns are due 15 March 2027, and C-corp returns with Form 5472 by 15 April 2027. Aim for closed books and a trial balance for your CPA by February.
+
+Does a foreign-owned single-member LLC need bookkeeping?
+Yes. A US single-member LLC owned by a non-US person must file a pro forma Form 1120 with Form 5472 each year, reporting every transaction with its owner and related parties, and keep records that support those figures. The penalty for a missing or incomplete Form 5472 is $25,000.
+
 Can I outsource my bookkeeping to India?
 Yes. A bookkeeping team in India can keep your QuickBooks Online or Xero books up to date through user access you grant and can remove at any time, without needing your bank login. Your own CPA or accountant still files your tax returns.
 
@@ -24339,6 +24384,9 @@ On this page
 
 - What you get
 - Who it suits
+- Foreign-owned US companies
+- 2027 deadlines
+- Year-end pack
 - How it works
 - FAQ
 
