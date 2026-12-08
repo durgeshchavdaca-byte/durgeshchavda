@@ -884,7 +884,7 @@ US tax · Living in India
 
 The United States taxes its citizens and green card holders on their worldwide income, wherever they live. Moving back to India does not change that while you hold the passport or the card. India, meanwhile, taxes you as a resident once you have been back long enough. Here is what each side expects, and how the two fit together so you do not pay twice.
 
-By CA Durgesh Chavda·Last reviewed 7 December 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 8 December 2026·5 min read
 
 Book a 20-min call
 hello@durgeshchavda.com
@@ -909,6 +909,28 @@ Form 8938 | Living abroad: foreign financial assets above $200,000 at year end o
 Form 8621 | Indian mutual funds, which the US treats as PFICs | With Form 1040 | 
 
 See Indian mutual funds and PFIC.
+
+## Can you file US tax returns from India? Yes: how it works
+
+Your situation | US form | 
+
+US citizen or green card holder living in India | Form 1040 every year, on worldwide income | 
+
+Moved from the US to India during the year (H-1B, L-1 and similar) | Usually a dual-status return for that year (resident part on 1040, nonresident part on 1040-NR) | 
+
+Not a US person, but with US rent, a US business or other US-source income | Form 1040-NR | 
+
+- Filing: returns can be e-filed with an Indian address through IRS-authorised software or a paid preparer (who must hold a PTIN). Paper filing by post also works but is slow.
+
+- Dates for the 2026 tax year: due 15 April 2027; if you live abroad on that date you get an automatic extension to 15 June 2027 (interest still runs from 15 April); Form 4868 extends filing to 15 October 2027.
+
+- FBAR: filed separately on FinCEN’s BSA E-Filing site, due 15 April with an automatic extension to 15 October.
+
+- Paying: easiest from a US bank account if you kept one; otherwise follow the IRS instructions for international payments.
+
+- The India side: your Indian return reports the same income; claim credit for US tax with Form 67 so you are not taxed twice.
+
+We handle the India side (residential status, ITR, Schedule FA, Form 67) and coordinate the US return with a US preparer, so both use the same numbers. Book a 20-min call.
 
 ## Not paying tax twice
 
@@ -939,6 +961,9 @@ Living in India for long periods can put green card status at risk; that is an i
 - FinCEN: Report of Foreign Bank and Financial Accounts (FBAR)
 
 ## Frequently asked questions
+Can I file US tax returns from India?
+Yes. US citizens and green card holders living in India file Form 1040 every year, and nonresidents with US income file Form 1040-NR. You can e-file with an Indian address through IRS-authorised software or a paid preparer. If you live abroad on 15 April you get an automatic extension to 15 June (interest runs from 15 April), and Form 4868 extends filing to 15 October. The FBAR is filed separately on FinCEN's BSA E-Filing site.
+
 Do green card holders living in India have to file US taxes?
 Yes. While you hold a green card, the US treats you as a tax resident and taxes your worldwide income, so you file Form 1040 if your income is above the filing threshold, plus FBAR and Form 8938 where they apply.
 
