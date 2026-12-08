@@ -22841,7 +22841,7 @@ FAST-DS · Returning NRIs
 
 Once you become resident again, everything you hold abroad (bank accounts, 401(k) or pension, brokerage accounts, a home) has to be shown in Schedule FA every year. Many returning NRIs miss this for a few years. FAST-DS has a category built for exactly that.
 
-By CA Durgesh Chavda·Last reviewed 22 November 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 8 December 2026·5 min read
 
 Regularise your foreign assets
 hello@durgeshchavda.com
@@ -22926,6 +22926,9 @@ Living abroad now? FAST-DS for NRIs in the UK, US, Canada and Australia.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+I am an OCI holder who moved back to India. Do I report my foreign rented house and US stocks?
+Yes, once you are resident and ordinarily resident (ROR). Your OCI card does not change this; your residential status for the year decides it. As ROR, the foreign house, brokerage account and shares go in Schedule FA every year, and the rent, dividends and gains are taxable in India, with credit for tax paid abroad claimed through Form 67. In RNOR years, foreign income is generally not taxed in India. If you missed Schedule FA, assets bought while you were a non-resident can go in FAST-DS Category B (one flat ₹1 lakh fee, total within ₹5 crore); unreported income earned after you became resident falls in Category A at 60%. FAST-DS closes on 31 December 2026.
+
 Can returning NRIs use FAST-DS?
 Yes. Assets acquired while you were a non-resident and not shown in Schedule FA after you became resident fall in the ₹1 lakh category, as long as your foreign assets total up to ₹5 crore as on 31 March 2026.
 
