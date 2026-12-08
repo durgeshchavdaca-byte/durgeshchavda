@@ -21965,7 +21965,7 @@ NRI · Investments
 
 You do not need to sell your Indian shares or mutual funds when you move abroad. But a resident demat account cannot simply carry on, and every mutual fund folio needs your new status, address and bank. Here is the order to do it in.
 
-By CA Durgesh Chavda·Last reviewed 5 November 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 8 December 2026·5 min read
 
 Get your NRI conversion done
 hello@durgeshchavda.com
@@ -22032,6 +22032,22 @@ Dividends | TDS at 20%, or the lower treaty rate if you give a Tax Residency Cer
 
 Refund of excess TDS | Only by filing an Indian return; see ITR for NRIs | 
 
+## Moved back to India: NRI to resident
+
+The same steps run in reverse when you return. Under FEMA you become a resident again as soon as you come back for a job, a business or to stay, so your accounts should be updated soon after you land, not at the end of the tax year.
+
+- Bank first. NRO and NRE accounts must be redesignated as resident accounts once you return for good. Every mandate below depends on this.
+
+- Mutual funds. Send each fund house or its registrar (CAMS or KFintech) a change of status request: tax status to resident individual, Indian address, updated KYC and FATCA, and a resident bank mandate. SIPs can continue once the mandate is moved.
+
+- Demat. An NRE (PIS) or NRO demat cannot carry on as it is. Ask the broker to convert it, or open a resident demat and move the holdings off-market, then close the PIS link.
+
+- Tax. Once the folio shows you as resident, the fund house stops deducting NRI TDS on gains. As a resident you pay tax on gains through advance tax and your return, and dividends from a fund house above ₹10,000 a year carry 10% TDS. Your cost and holding period do not reset.
+
+Your income-tax status is a separate test from FEMA: most returning NRIs are RNOR for a year or two, which keeps foreign income out of Indian tax. See returning NRI tax rules, and if you hold assets abroad that were never shown in Schedule FA, FAST-DS for returning NRIs before 31 December 2026.
+
+Moving back and unsure what to change first? Book a 20-min call.
+
 ## Checklist
 
 - Bank: redesignate to NRO, and open an NRE account if you will invest from abroad.
@@ -22056,6 +22072,12 @@ NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes,
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+Does TDS on mutual funds stop after I return to India?
+NRI TDS on redemption gains stops once the folio shows you as a resident; you then pay tax on gains through advance tax and your return. Dividends from a fund house above ₹10,000 a year carry 10% TDS for residents.
+
+How do I change my status from NRI to resident in mutual funds?
+Get your NRO or NRE account redesignated as a resident account first. Then send each fund house or its registrar (CAMS or KFintech) a change of status request with your Indian address, updated KYC and FATCA, and the resident bank mandate. SIPs continue once the mandate is moved.
+
 Can I keep my Indian shares after becoming an NRI?
 Yes. You do not need to sell. Move them from your resident demat to an NRO non-PIS demat account by an off-market transfer, then close the resident demat or ask your depository participant to change its status.
 
