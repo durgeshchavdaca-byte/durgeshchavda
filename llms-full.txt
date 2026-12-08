@@ -6561,7 +6561,7 @@ Bank lending · Due diligence · Updated 3 December 2026
 
 If your company borrows from more than one bank, the banks ask for a Diligence Report every half year. Here is what RBI's format covers, who signs it, and a ready Word template updated for the Companies Act, 2013.
 
-By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 8 December 2026·5 min read
 
 Get help with bank reports
 hello@durgeshchavda.com
@@ -6581,6 +6581,8 @@ Quick answer: the RBI diligence report is a half-yearly report on a borrower com
 When a company borrows from several banks, no single bank sees the whole picture. RBI therefore asked banks lending under consortium or multiple banking arrangements to obtain a diligence report on the borrower, in a set format, so each bank gets the same independent confirmation of the company's governance, borrowings and compliance. RBI first set the formats in its circular of 19 September 2008 (DBOD.No.BP.BC.46/08.12.001/2008-09) and revised them on 8 December 2008, telling banks to use the revised formats with immediate effect.
 
 It is not the same as buyer or investor due diligence. If you are a foreign company checking an Indian partner, see our sample India due diligence report instead.
+
+Annex III: bankers often call this the “Annexure III report”, because RBI’s circulars on lending under consortium and multiple banking arrangements (8 December 2008, format revised 10 February 2009) set out the diligence report in Annex III. The ICSI Guidance Note on Diligence Report for Banks reproduces the same format with a paragraph-by-paragraph checklist.
 
 ## The 21 items in the format
 
@@ -6653,6 +6655,9 @@ Need the supporting records, bank certificates or a finance clean-up before the 
 ## Frequently asked questions
 What is the RBI due diligence report format?
 It is the half-yearly Diligence Report in Annex III, Part I of RBI circular DBOD.No.BP.BC.94/08.12.001/2008-09 dated 8 December 2008, which banks obtain on borrowers under consortium or multiple banking arrangements. It has 21 items covering the board, shareholding, borrowings, charges, defaults, statutory dues, insurance and use of funds.
+
+What is the RBI Annexure III due diligence report?
+It is the diligence report format that RBI prescribed in Annex III of its circulars on lending under consortium and multiple banking arrangements (December 2008, revised February 2009). A company secretary in practice certifies the borrower company's statutory compliance on that format; chartered accountants and company secretaries give the related certificates in Part II of the same annex.
 
 Is the RBI diligence report format available in Word?
 Yes. This page has a free Word (.docx) template based on the RBI format, with the Companies Act 1956 references updated to the 2013 Act. Check your bank's sanction letter in case the bank uses its own version.
