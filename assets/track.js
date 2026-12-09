@@ -138,7 +138,8 @@
 (function () {
   var p = location.pathname.toLowerCase();
   var T = null, BOOK = 'https://topmate.io/cadurgesh_chavda/741484';
-  if (/fast-ds|foreign-asset|schedule-fa|black-money|rsu|espp/.test(p)) T = {
+  var ttl = (document.title || '').toLowerCase();
+  if (/fast-ds|foreign-asset|schedule-fa|black-money|rsu|espp/.test(p) || /fast-ds|schedule fa/.test(ttl)) T = {
     k: 'fastds', head: 'FAST-DS closes on 31 December 2026',
     body: 'After that date the scheme is gone and undisclosed foreign assets fall back under the Black Money Act. A 20-min call tells you whether you need it, which category applies and what it will cost.',
     cta: 'Book a 20-min FAST-DS call', alt: ['Or check it yourself: FAST-DS Self-Check Kit', 'https://topmate.io/cadurgesh_chavda/2442166'] };
