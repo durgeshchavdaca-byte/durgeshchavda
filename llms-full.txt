@@ -23466,7 +23466,7 @@ FEMA · ODI · Due 31 December
 
 If an Indian company or resident owns a foreign company, it must file an Annual Performance Report (APR) with its bank every year. The question that trips most groups up: does the foreign subsidiary need audited accounts when its own country does not require an audit?
 
-By CA Durgesh Chavda·Last reviewed 2 December 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 10 December 2026·5 min read
 
 Get your APR done before 31 December
 hello@durgeshchavda.com
@@ -23512,6 +23512,30 @@ Wholly owned or controlled subsidiary, host country requires audit (for example 
 Wholly owned or controlled subsidiary, no audit required locally (for example most Delaware corporations) | Audited statements still needed; a special purpose audit for APR is common | 
 
 Minority stake without control, no local audit requirement | Unaudited statements certified by the Indian entity’s statutory auditor or a CA | 
+
+## Which countries require a statutory audit for small foreign-owned subsidiaries?
+
+The local rule decides whether the subsidiary must be audited under its own law. The key trap: in most countries the small-company exemption is tested on the whole group, so a small subsidiary of a mid-sized Indian group often cannot use it.
+
+Country | Small foreign-owned subsidiary: local audit? | The catch | 
+
+United States | No statutory audit for privately held companies under federal or state company law. | Banks, investors or the APR may still need audited accounts. | 
+
+United Kingdom | Exempt if small: two of turnover up to £15m, balance sheet up to £7.5m, 50 employees (years from 6 April 2025). | The group must also be small. A subsidiary of a larger Indian group is usually audited. | 
+
+Singapore | Exempt if a small private company: two of revenue up to S$10m, assets up to S$10m, 50 employees. | Tested on the consolidated group, so the Indian parent's numbers count. | 
+
+UAE | Generally yes: mainland companies appoint an auditor and most free zones require audited accounts. | Corporate tax also needs audited statements above AED 50m revenue and for qualifying free zone persons. | 
+
+Canada | Not compulsory for a private (non-distributing) corporation if all shareholders consent to waive the audit (CBCA s.163). | The waiver must be renewed for each year. | 
+
+Australia | Usually yes: a small proprietary company controlled by a foreign company lodges audited reports. | ASIC relief applies only if the company is not part of a large group. | 
+
+Germany | Exempt if a small GmbH: two of balance sheet up to €7.5m, revenue up to €15m, 50 employees (HGB s.267). | Annual accounts must still be filed with the company register. | 
+
+For the APR, a local exemption is not the end of it. Where the Indian entity controls the subsidiary, the APR is normally based on audited accounts even if local law does not require an audit, as explained above. Plan the audit before 31 December, not after.
+
+Sources: HGB s.267, UK SI 2024/1303, ACRA audit exemptions, CBCA s.163, ASIC Instrument 2017/204. Thresholds checked 10 December 2026.
 
 ## How groups get it done
 
@@ -23571,6 +23595,9 @@ Four deadlines on one day: 31 December 2026 checklist.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+Which countries require a statutory audit for small foreign-owned subsidiaries?
+Among common destinations for Indian groups: the US has no statutory audit for private companies; the UK, Singapore and Germany exempt small companies, but the UK and Singapore test the whole group, so subsidiaries of larger Indian groups are usually audited; most UAE companies need audited accounts; Canada allows a unanimous shareholder waiver; and Australia requires audited reports from small foreign-controlled companies unless they are outside a large group. For the APR, a controlled subsidiary normally needs audited accounts anyway.
+
 Is a UK compilation report enough for the APR of a UK subsidiary?
 No, if the Indian company controls the UK company. Under Regulation 10(4) of the FEMA (Overseas Investment) Regulations, 2022, the APR must be based on audited financial statements. Unaudited accounts are allowed only where the Indian entity does not control the foreign entity and the host country does not require an audit. A compilation report by a UK accountant is not an audit report.
 
