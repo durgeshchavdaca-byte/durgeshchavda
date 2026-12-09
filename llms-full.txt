@@ -32393,7 +32393,7 @@ Foreign vendor guide
 
 Indian customers withhold tax from many payments to foreign suppliers. These three documents are how you get your treaty rate instead of 20% — here’s what each one is and how to get it right.
 
-By CA Durgesh Chavda·Last reviewed 5 December 2026·6 min read
+By CA Durgesh Chavda·Last reviewed 9 December 2026·6 min read
 
 Get your vendor pack ready
 hello@durgeshchavda.com
@@ -32443,6 +32443,8 @@ Beneficial ownership declaration | That you are the beneficial owner of the inco
 PAN | Indian tax ID: helps avoid higher withholding and is needed to file an Indian return. Not needed for Form 41, which can be filed without a PAN. | Indian income-tax department, on application | 
 
 ## Form 41: the new name for Form 10F (what the official FAQ says)
+Update, 4 December 2026: Rule 75 replaced. CBDT Notification No. 161/2026 substitutes Rule 75 of the Income-tax Rules, 2026 and the treaty-relief forms. As reported: a tax residency certificate is needed in every case; Form 41 covers most income, including gains on investments made on or after 1 April 2017; a new Form 41A covers gains on investments made before 1 April 2017. If the Assessing Officer has reason to suspect a tax-avoidance arrangement, or that the treaty conditions are not met, they can ask for more information, but must record reasons and get the Commissioner’s approval. Notification No. 162/2026 applies the same rule to pending assessments for AY 2026-27 and earlier years, with Form 41A read as the old Form 10F, and allows a reasonable time to furnish missing documents.
+What to do: before your Indian customer’s next payment, file the current version of the form on the e-filing portal (the form itself was replaced, so an old draft may not match) and keep your TRC valid for the whole tax year. Not sure which form applies to you? Book a 20-min call.
 
 - From 1 April 2026, Form 10F (section 90(5) of the 1961 Act, Rule 21AB) became Form 41, a self-declaration under section 159(8) of the Income-tax Act, 2025 and Rule 75 of the Income-tax Rules, 2026. Indian payers may still say “10F”.
 
@@ -32504,6 +32506,7 @@ We can prepare this pack for you — India tax for foreign companies.
 
 ## Sources
 
+- CBDT Notification No. 161/2026 (Income-tax (Eleventh Amendment) Rules, 2026) and No. 162/2026, both dated 4 December 2026, as reported by ANI, Taxscan, TAXAJ and Taxguru (full text of 162/2026).
 - Income Tax Department — Form 41 FAQs
 - Income Tax Department — Form 41 note
 Licensing instead of selling? How royalties from India are taxed and paid.
@@ -32511,6 +32514,9 @@ People or agents in India? Check your permanent establishment (PE) risk.
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone. For foreign companies and investors.Book a 20-min call
 
 ## Frequently asked questions
+What changed for Form 41 and treaty relief on 4 December 2026?
+CBDT Notification 161/2026 replaced Rule 75 of the Income-tax Rules, 2026 and the treaty-relief forms. A tax residency certificate is needed in every case, Form 41 covers most income including gains on investments made on or after 1 April 2017, and a new Form 41A covers gains on investments made before 1 April 2017. The Assessing Officer can ask for more only with recorded reasons and the Commissioner's approval. Notification 162/2026 applies the rule to pending assessments for AY 2026-27 and earlier.
+
 Is there a no-PE declaration format in Word?
 Yes. This page has the format to copy, and a free Word (.docx) version to download, updated for the Income-tax Act 2025. Put it on your company letterhead, fill in the brackets, and send it with your Tax Residency Certificate and Form 41. Sign it only if every statement is true for your company.
 
