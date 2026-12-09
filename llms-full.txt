@@ -22648,7 +22648,7 @@ FAST-DS · Employees of foreign companies
 
 If you work in India for a US or European company, you probably hold RSUs or ESPP shares in a brokerage account abroad. The tax on vesting is usually deducted through your Indian payroll, but the shares themselves often never make it into Schedule FA. FAST-DS is the cheapest way to fix that.
 
-By CA Durgesh Chavda·Last reviewed 1 December 2026·5 min read
+By CA Durgesh Chavda·Last reviewed 9 December 2026·5 min read
 
 Fix your RSU reporting
 hello@durgeshchavda.com
@@ -22742,6 +22742,12 @@ NRI Desk on WhatsApp. FAST-DS reminders and rule changes before 31 December, plu
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+I filed ITR-1 but held ESPP or RSU shares abroad. What should I do?
+ITR-1 cannot be used by a resident who held any asset outside India during the year. File a revised return in ITR-2 with Schedule FA. For FY 2025-26 (AY 2026-27) a revised return can be filed until 31 March 2027, and it is free until 31 December 2026. If FY 2025-26 is the only year affected, the official FAST-DS FAQs (Q68) say the revised return is enough and FAST-DS is not needed; earlier years are where FAST-DS comes in, by 31 December 2026.
+
+My ESPP fractional shares were refunded through payroll and my broker shows nothing. Do I report them in Schedule FA?
+Schedule FA covers foreign assets held at any time in the calendar year. If the fraction was never credited to your broker account and was settled in cash at purchase, there is a reasonable view that you never held a foreign asset. The cautious view is that you held a fractional interest in a foreign company's shares, even briefly. Because the fix is cheap, the cautious route is usually better: show it in Schedule FA. Since 1 October 2024 the Rs 10 lakh Black Money Act penalty does not apply where foreign assets other than immovable property total Rs 20 lakh or less, but the asset still has to be reported.
+
 Do I need FAST-DS for RSUs from a foreign employer?
 If the RSU shares or the brokerage account were never shown in Schedule FA, FAST-DS is the way to regularise them before 31 December 2026. Where the vesting was taxed through Indian payroll, the shares came from taxed income, which fits the ₹1 lakh category (up to ₹5 crore); unreported dividends or gains are undisclosed foreign income at 60%.
 
