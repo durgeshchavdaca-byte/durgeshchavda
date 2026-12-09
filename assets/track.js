@@ -132,3 +132,46 @@
   function tagAll() { var as = document.querySelectorAll('a[href*="topmate.io"],a[href*="calendly.com"]'); for (var i = 0; i < as.length; i++) tag(as[i]); }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tagAll); else tagAll();
 })();
+
+/* 10 Dec 2026: deadline countdown box under the page intro on FAST-DS, belated ITR and APR/ODI pages.
+   Days are counted to the end of 31 December 2026 in India time; the box disappears once the date passes. */
+(function () {
+  var p = location.pathname.toLowerCase();
+  var T = null, BOOK = 'https://topmate.io/cadurgesh_chavda/741484';
+  if (/fast-ds|foreign-asset|schedule-fa|black-money|rsu|espp/.test(p)) T = {
+    k: 'fastds', head: 'FAST-DS closes on 31 December 2026',
+    body: 'After that date the scheme is gone and undisclosed foreign assets fall back under the Black Money Act. A 20-min call tells you whether you need it, which category applies and what it will cost.',
+    cta: 'Book a 20-min FAST-DS call', alt: ['Or check it yourself: FAST-DS Self-Check Kit', 'https://topmate.io/cadurgesh_chavda/2442166'] };
+  else if (/belated|itr-|-itr|income-tax-return|tax-refund|nri-tax|nri-income-tax|tds-refund/.test(p)) T = {
+    k: 'belated', head: 'Belated ITR for FY 2025-26: last date 31 December 2026',
+    body: 'Missed the July deadline? A belated return, with your refund claim, can be filed only until 31 December 2026. Book a 20-min call and we will tell you what to file.',
+    cta: 'Book a 20-min call', alt: ['Ask on WhatsApp', 'https://wa.me/917801887130?text=' + encodeURIComponent('Hi Durgesh, I need to file my belated ITR before 31 December.')] };
+  else if (/apr-|-apr|annual-performance-report|odi|form-fc|overseas-subsidiary|us-llc|wholly-owned-subsidiary-abroad/.test(p)) T = {
+    k: 'apr', head: 'Annual Performance Report (APR) due 31 December 2026',
+    body: 'Indian residents with an overseas company or LLC must file the APR through their bank by 31 December each year. A late filing needs a late submission fee, and no further overseas investment is allowed until it is filed.',
+    cta: 'Book a 20-min call', alt: ['Ask on WhatsApp', 'https://wa.me/917801887130?text=' + encodeURIComponent('Hi Durgesh, I need help with the APR for my overseas company before 31 December.')] };
+  if (!T) return;
+  var end = Date.UTC(2026, 11, 31, 18, 30); // 1 Jan 2027 00:00 IST
+  var days = Math.ceil((end - Date.now()) / 86400000);
+  if (days < 1) return;
+  function run() {
+    var host = document.querySelector('.phero .hero-ctas') || document.querySelector('.phero .lead');
+    if (!host || document.getElementById('dl-box')) return;
+    var d = document.createElement('div');
+    d.id = 'dl-box';
+    d.setAttribute('style', 'margin:18px 0 4px;padding:16px 18px;border:2px solid #111;border-radius:14px;background:#fff7d6;max-width:640px;box-shadow:4px 4px 0 #111');
+    var left = days === 1 ? 'Last day today' : days + ' days left';
+    d.innerHTML = '<div style="font:600 .78rem/1.2 \'Geist Mono\',monospace;letter-spacing:.06em;text-transform:uppercase;color:#b42318">&#9201; ' + left + '</div>' +
+      '<div style="font:700 1.12rem/1.3 Geist,system-ui,sans-serif;margin:6px 0 6px">' + T.head + '</div>' +
+      '<div style="font:400 .95rem/1.45 Geist,system-ui,sans-serif;color:#333">' + T.body + '</div>' +
+      '<div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:12px;align-items:center">' +
+      '<a data-dl="book" href="' + BOOK + '" target="_blank" rel="noopener" style="background:#111;color:#fff;padding:10px 16px;border-radius:999px;font:600 .95rem Geist,system-ui,sans-serif;text-decoration:none">' + T.cta + ' &rarr;</a>' +
+      '<a data-dl="alt" href="' + T.alt[1] + '" target="_blank" rel="noopener" style="color:#111;font:500 .9rem Geist,system-ui,sans-serif;text-decoration:underline">' + T.alt[0] + '</a></div>';
+    host.parentNode.insertBefore(d, host.nextSibling);
+    d.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[data-dl]') : null;
+      if (a && window.clarity) { window.clarity('set', 'dl_topic', T.k); window.clarity('event', 'deadline_box_' + a.getAttribute('data-dl')); }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
+})();
