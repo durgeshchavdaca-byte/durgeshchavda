@@ -7940,7 +7940,7 @@ NRI · Germany · Updated 28 November 2026
 
 Indians working in Munich, Berlin, Frankfurt, Stuttgart and Hamburg often keep NRO deposits, mutual funds, shares or a flat in India. Germany taxes that income too, and gives credit for only part of the Indian tax. The rest is lost unless you reclaim it in India. Here is how both sides work.
 
-By CA Durgesh Chavda·Last reviewed 28 November 2026·6 min read
+By CA Durgesh Chavda·Last reviewed 9 December 2026·6 min read
 
 Recover your Indian TDS from Germany
 hello@durgeshchavda.com
@@ -7997,6 +7997,16 @@ Get the NRI pack Instant download · on Topmate · All toolkits
 
 A German Steuerberater files the German return; we prepare the Indian return, the TDS refund and the Indian tax documents your Steuerberater needs.
 
+## Investing in India from Germany: what you can do
+Option | How | Tax in India | Tax in Germany | 
+NRE fixed deposit | Fund from your German account; principal and interest freely repatriable | Interest exempt | Interest taxable as capital income (Anlage KAP) | 
+NRO fixed deposit | For income earned in India (rent, pension, old savings) | Taxable; bank deducts TDS (treaty cap 10% with TRC and Form 41) | Taxable; credit for Indian tax up to the treaty rate | 
+Mutual funds | Through an NRE or NRO account, with KYC updated to NRI status | Capital gains tax on sale; TDS for NRIs | Foreign investment fund rules, including the yearly Vorabpauschale | 
+Listed shares | NRI demat and trading account linked to an NRE or NRO account | Capital gains and dividends taxable; TDS | Dividends and gains taxable; treaty credit | 
+Property | Residential or commercial (not agricultural land or farmhouses) | Rent and gains taxable; buyer deducts TDS when you sell | Rent taxable with credit for Indian tax | 
+
+Tip: before investing, tell your Indian bank and fund houses that you live in Germany, so your accounts and KYC show NRI status. Investing as a “resident” while living abroad is a FEMA problem. Step by step: NRE vs NRO vs FCNR, demat and mutual funds after becoming an NRI and the NRI mutual fund tax calculator.
+
 ## Missed Indian returns? How to catch up
 
 Year | Route | Points to know | 
@@ -8010,7 +8020,7 @@ Older years | No voluntary filing | Update KYC and residential status with banks
 ## Moving back from Germany?
 
 In the first years after returning you may be RNOR, and income earned abroad stays outside Indian tax. Once fully resident, German accounts, shares, pension rights (including Riester or company pensions) must go in Schedule FA. Missed it in a resident year? FAST-DS closes on 31 December 2026: check the cost. See also FAST-DS for Indians in Europe and tax rules for returning NRIs.
-NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk communityRedeeming Indian mutual funds from abroad? The NRI mutual fund tax calculator shows the Indian tax, the TDS and any refund.
+NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
 
 ## Sources
 
@@ -8021,6 +8031,9 @@ NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes,
 Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
 
 ## Frequently asked questions
+How can an NRI living in Germany invest in India?
+Through NRE or NRO bank accounts: NRE fixed deposits (interest exempt in India but taxable in Germany), mutual funds and listed shares through an NRI demat account with KYC updated to NRI status, and residential or commercial property. India taxes gains, dividends and NRO interest, usually with TDS; Germany taxes your worldwide capital income and treats Indian mutual funds as foreign investment funds, including the yearly Vorabpauschale.
+
 Do I pay tax in both India and Germany on NRO interest?
 Yes, but with relief. India can tax it at up to 10% under the treaty, and Germany taxes it as capital income with credit for that 10%. Indian banks usually deduct about 30%, so the difference has to be claimed back through an Indian return.
 
