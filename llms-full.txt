@@ -21418,112 +21418,129 @@ NRIs in Canada · Money transfers
 
 Bringing your Indian savings to Canada, receiving help from your parents, or selling property back home? Here is what India allows and what the CRA expects you to report.
 
-By CA Durgesh Chavda·Last reviewed 1 December 2026·6 min read
+By Durgesh Chavda · Updated 19 December 2026
 
-Get your transfer done right
-hello@durgeshchavda.com
+Is there tax on sending money from India to Canada? There is no single tax-free transfer limit. Moving your own savings generally creates no new Indian income, but the underlying interest, rent or sale gain may be taxable. Indian savings arriving in Canada are different from income earned while Canadian resident. Canada generally does not tax the receipt of a genuine gift or inheritance. Income earned on it can be taxable. Check T1135 separately.
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (22 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
-Quick answer: there is no Indian tax on the transfer itself. Tax applies to the income or gain that created the money, and once that is paid the money can move. Funds in an NRE account can be sent abroad freely. From an NRO account, an NRI can remit up to USD 1 million per financial year after Indian taxes are paid, with the CA certificate and declaration the bank asks for. In Canada, gifts and inheritances you receive are not taxed. If your foreign property, including Indian accounts and investments, cost more than C$100,000 at any time in the year, file Form T1135. Need this for your case? ask Durgesh on WhatsApp.
-Next read: T1135 for assets in India: Canada's foreign property form · NRI money transfer help
-Key takeaways
-- NRO to Canada: up to USD 1 million a year after Indian tax, with Forms 145 and 146.
-- No Canadian tax on gifts or inheritances; T1135 above CAD 100,000 of foreign property.
-- NRE interest and Indian rent are taxable in Canada.
+Find your transfer limit (https://www.durgeshchavda.com/insights/transfer-money-india-to-canada/#out) · Buying a home in Canada? (https://www.durgeshchavda.com/insights/transfer-money-india-to-canada/#down-payment) · Check reporting in Canada (https://www.durgeshchavda.com/insights/transfer-money-india-to-canada/#local) · Prepare bank documents (https://www.durgeshchavda.com/insights/transfer-money-india-to-canada/#steps)
 
-Moving a large amount? We prepare Form 145 and the CA certificate, handle TDS on property sales and talk to your bank.WhatsApp usBook a 20-min callTransfer checker
+If you moved to Canada this year, keep the value of your Indian assets on the day you first became a Canadian tax resident. That date matters even if you wire the money much later.
 
-Is there tax on sending money from India to Canada? Not on the transfer itself. Money that has already been taxed in India can go abroad: from an NRO account up to US$1 million a financial year with Form 145 and usually a CA certificate in Form 146, and from NRE or FCNR accounts without a limit. Residents sending money under the LRS pay TCS of 20% above ₹10 lakh a year (lower for education and medical), which is adjusted against their tax. Canada doesn't tax you on bringing your own savings, a gift or an inheritance into the country. Income and gains earned on Indian assets are taxable if you are Canadian resident, and foreign property costing over C$100,000 goes on Form T1135.
+Has the bank asked for proof? Start with the source of funds, account type and destination country. Keep account numbers and documents out of the first message. See what to prepare for a transfer review (https://www.durgeshchavda.com/nri-money-transfer-service/#documents).
 
 ## India to Canada: what can go, and how
-Money in India | Can it go abroad? | Limit and paperwork | 
 
-NRE or FCNR deposit | Yes, freely | No limit. No Indian tax on NRE interest | 
+- Source of money — Route to check — Records to have ready
 
-NRO balance: rent, dividends, pension, savings from before you left | Yes, after Indian tax | Up to USD 1 million per financial year, with Form 145 and usually a CA certificate in Form 146 | 
+- NRE or FCNR(B) funds — Freely repatriable — Deposit statement and beneficiary details
 
-Sale of a flat or land | Yes, after TDS and tax | Within the USD 1 million. Proceeds of up to two homes bought with foreign money or NRE funds can go back up to the amount you paid. A lower TDS certificate (Form 128) stops excess TDS | 
+- Current rent, pension, dividends or interest — Ask the bank to identify current income separately from accumulated savings — Income statement, matching credits and tax records
 
-Inheritance from parents | Yes | Within the USD 1 million, with the will or succession papers. India has no inheritance tax | 
+- Eligible NRO savings or inherited assets — Up to USD 1 million in total per April to March financial year under the assets route, across eligible assets and accounts — Statements, earlier transfers this year, succession documents if inherited and applicable tax evidence
 
-Gift from your parents in India | Yes, they send it under LRS | Up to USD 250,000 per parent per year. TCS of 20% above ₹10 lakh, which they can adjust against their tax | 
+- Property sale proceeds — Check how you funded the purchase before applying the assets limit. A separate route may apply. — Purchase and sale deeds, original funding, buyer payments and TDS records
 
-What will India tax you on rent, NRO interest or gains? See the NRI income tax slab 2026-27 and work out the figure with the NRI income tax calculator.
-For Indians in Canada: Indian tax guide · Selling property in India from Canada · FAST-DS: who must file by 31 December
-Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
-Work out your own numbers
-NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+- Gift from a parent resident in India — The donor’s Liberalised Remittance Scheme (LRS) allowance is generally USD 250,000 per financial year across permitted uses. Check tax collection at source (TCS) separately. — Gift letter, donor’s earlier LRS use and bank trail
 
-- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
-- NRO interest: how much of the 31.2% TDS comes back as a refund
-- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
-- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
-Get the NRI pack Instant download · on Topmate · All toolkits
-★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+## Can my parents in India help with a Canadian down payment?
+
+Yes, a genuine family gift can form part of a down payment if the lender accepts it. Before anyone transfers money, ask the Canadian lender for its gift letter, required statement period and deadline for cleared funds. Separately, ask the Indian bank which remittance route and documents apply to the sender.
+
+First, identify whose money it is. If you saved it yourself, keep the statement showing how the balance built up. For a gift, keep the donor’s source records and signed letter. If repayment is expected, disclose the terms to the lender and have the Indian bank review the proposed arrangement before sending anything. Do not describe a loan as a gift.
+
+For a gift sent directly abroad by a parent resident in India, check the parent’s remaining LRS allowance and gift paperwork (https://www.durgeshchavda.com/insights/gift-from-parents-in-india-to-nri-child/) with the bank. A transfer of your own NRO funds requires a separate check. If the money came from a property sale, match the name on the sale deed to the account that received the proceeds.
+
+### Example of savings plus a gift from Gujarat
+
+Suppose a buyer in Canada needs CAD 60,000 for the down payment. The buyer has CAD 35,000 in savings. A parent in Rajkot intends to give the remaining CAD 25,000 from a matured Indian deposit.
+
+- Trace the two sources separately. Keep the buyer’s savings statements and the parent’s deposit maturity advice, corresponding bank credit and gift letter.
+
+- Match what arrived. Keep the Indian bank’s debit and remittance advice with the Canadian credit. If conversion and charges leave CAD 24,850, only CAD 59,850 is available. The buyer is CAD 150 short before closing costs.
+
+- Confirm what the lender will accept. Ask how to document the difference and whether the lender needs translated statements or proof of the original deposit. Confirm the date the money must be available with the professional handling closing.
+કેનેડામાં ઘર ખરીદવા માટે માતા-પિતા પૈસા મોકલે છે? રકમ મોકલતાં પહેલાં કેનેડાની બેંક પાસેથી ભેટપત્રનો નમૂનો અને કેટલા મહિનાનાં સ્ટેટમેન્ટ જોઈએ તે જાણી લો. જો પૈસા પાછા આપવાના હોય તો તેને ભેટ ગણાવશો નહીં.
+
+Must the money sit in Canada for 90 days? Ask your lender for its written requirements. A request for several months of statements is different from a minimum time the money must stay in a Canadian account. Waiting alone does not explain a deposit. CMHC’s mortgage checklist (https://www.cmhc-schl.gc.ca/professionals/industry-innovation-and-leadership/industry-expertise/resources-for-mortgage-professionals/mortgage-application-tips-what-your-mortgage-professional-needs-to-know) covers statements and a signed letter confirming the gift’s purpose and that it does not need to be repaid. TD’s homebuyer checklist (https://www.td.com/ca/en/personal-banking/products/mortgages/first-time-home-buyer) gives a lender example.
+
+For an Indian bank documentation question, ask Durgesh Chavda (https://www.durgeshchavda.com/insights/transfer-money-india-to-canada/#ask-form) with the source of funds, account type and closing month. Keep statements, account numbers and tax IDs out of the initial enquiry.
+
+What will India tax you on rent, NRO interest or gains? See the NRI income tax slab 2026-27 (https://www.durgeshchavda.com/insights/nri-income-tax-slab-2026-27/) and work out the figure with the NRI income tax calculator (https://www.durgeshchavda.com/tools/nri-income-tax-calculator/).
+For Indians in Canada: Indian tax guide (https://www.durgeshchavda.com/insights/nri-in-canada-indian-tax-guide/) · Selling property in India from Canada (https://www.durgeshchavda.com/insights/nri-selling-property-in-india-from-canada/) · Transferring an inheritance (https://www.durgeshchavda.com/insights/transfer-inheritance-from-india-abroad/)
+
 
 ## Canada to India: where to send it
-Send it to | Best for | Indian tax | 
 
-NRE account | Savings you may want to take back later | Interest tax-free in India (but taxable where you live) | 
+- Send it to — Best for — Indian tax
 
-NRO account | Paying Indian bills, EMIs, joint use with Indian income | Interest taxable in India, TDS deducted | 
+- NRE account — Savings you may want to take back later — Check eligibility for the Indian interest exemption and tax in your country of residence
 
-Your parents’ account | Supporting family | Gifts to relatives are not taxed in India | 
+- NRO account — Paying Indian bills, EMIs, joint use with Indian income — Interest taxable in India, TDS deducted
 
-Property, mutual funds, shares | Investing in India through NRE or NRO | Gains taxed in India; NRIs cannot buy farm land | 
+- Your parents’ account — Supporting family — Keep evidence of the family relationship and the gift
+
+- Property, mutual funds, shares — Investing in India through NRE or NRO — Check investment eligibility and tax on gains
 
 ## What Canada taxes and reports
 
-- Gifts and inheritances: Canada has no tax on money you receive as a gift or inheritance from India.
+Form T1135. Generally, Canadian residents check whether the total cost amount of specified foreign property exceeded CAD 100,000 at any time in the year. Personal-use property is excluded. Individuals are exempt from T1135 for the year they first become Canadian residents. Foreign income can still be reportable.
 
-- Form T1135: if the cost of your foreign property (Indian bank deposits, shares, mutual funds, a rented flat) is over CAD 100,000 at any time in the year, you must file it. Your own home in India used personally is excluded.
+Income after arrival. Separate existing savings from interest, rental income and gains while resident. Check the Canadian return and any available foreign tax credit even if the money stays in India.
 
-- Worldwide income: NRE interest, Indian rent and gains on Indian property are taxable in Canada for residents, with foreign tax credit for Indian tax.
+Check which Indian assets count for T1135 (https://www.durgeshchavda.com/insights/t1135-for-indian-assets-canada/)
 
-- Banks report international transfers of CAD 10,000 or more to FINTRAC. That is routine; just keep the paper trail.
-FAST-DS check before 31 December 2026: if you were resident in India in any year while holding a foreign account, shares or RSUs, and they were not in Schedule FA, see FAST-DS for NRIs abroad.
+## What documents does the bank need for a transfer to Canada?
 
-## Steps to send money from India
+- Ask for the bank’s checklist for your account and transfer purpose. Confirm whether it needs originals or accepts digital copies.
 
-- Pay or settle Indian tax on the money (TDS on rent, interest or property sale).
-- Move it to your NRO account if it is not there already.
-- Get the CA certificate (Form 146) and file Form 145 online.
-- Give your bank the forms, the source documents and its remittance request. It sends the money to your account abroad.
-Related: repatriating money from an NRO account, NRE vs NRO vs FCNR, TDS on property sale by NRIs and the free transfer checker.
-Also see: Money India to Europe · Money India to Australia · Money India to UK.
-NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+- Match each credit to the records in the table. For a property sale, reconcile the sale price, tax withheld and net bank credit.
+
+- Check the tax forms separately. Form 146 is the accountant’s certificate for Part C of Form 145. For a payment within Rule 220, check whether it is taxable, the tax-year total and any Assessing Officer certificate. A non-taxable payment may need Part D or fall under a Rule 220(3) exception. A bank can separately ask for source and tax records.
+
+- Keep the remittance advice and receiving statement with the source records.
+Book a 20-minute transfer call (https://topmate.io/cadurgesh_chavda/741484)
+
+Related: repatriating money from an NRO account (https://www.durgeshchavda.com/insights/nri-repatriation-nro-account/), NRE vs NRO vs FCNR (https://www.durgeshchavda.com/insights/nre-vs-nro-vs-fcnr-account/), TDS on property sale by NRIs (https://www.durgeshchavda.com/insights/tds-on-property-sale-by-nri/) and the free transfer checker (https://www.durgeshchavda.com/tools/nri-money-transfer-checker/).
+Also see: Money India to Europe (https://www.durgeshchavda.com/insights/transfer-money-india-to-europe/) · Money India to Australia (https://www.durgeshchavda.com/insights/transfer-money-india-to-australia/) · Money India to UK (https://www.durgeshchavda.com/insights/transfer-money-india-to-uk/).
 
 ## Sources
 
-- RBI: Master Direction on remittance of assets (USD 1 million limit)
-- CRA: Form T1135, Foreign Income Verification Statement
-- FINTRAC (Financial Transactions and Reports Analysis Centre of Canada)
-Parents sending you money? Gift from parents in India: limits and tax.
-Inherited assets in India? How to transfer an inheritance abroad.
-Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+- CRA guidance on gifts and inheritances (https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/amounts-that-taxed.html)
+- RBI account comparison and repatriation rules (https://www.rbi.org.in/commonman/english/scripts/FAQs.aspx?Id=3)
+- Income Tax Department guide to Form 145, Parts A to D (https://www.incometax.gov.in/iec/foportal/newformpage/forms/form145-UM)
+- CRA guidance on Form T1135 for new residents (https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/questions-answers-about-form-t1135.html)
+- RBI guidance on LRS gifts and limits (https://rbi.org.in/commonman/English/Scripts/FAQs.aspx?Id=1834)
+- RBI: Master Direction on remittance of assets (USD 1 million limit) (https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=10197)
+- CRA: Form T1135, Foreign Income Verification Statement (https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1135.html)
+- FINTRAC (Financial Transactions and Reports Analysis Centre of Canada) (https://fintrac-canafe.canada.ca/)Parents sending you money? Gift from parents in India: limits and tax (https://www.durgeshchavda.com/insights/gift-from-parents-in-india-to-nri-child/).
+Inherited assets in India? How to transfer an inheritance abroad (https://www.durgeshchavda.com/insights/transfer-inheritance-from-india-abroad/).
+
 
 ## Frequently asked questions
-Is there tax on sending money from India to Canada?
-Not on the transfer itself. Money already taxed in India can be sent from an NRO account up to US$1 million a financial year with Form 145 and usually Form 146, and from NRE or FCNR accounts without a limit; residents under the LRS pay TCS of 20% above ₹10 lakh a year, adjustable against tax. Canada doesn't tax you on bringing your own savings, a gift or an inheritance into the country. Income and gains earned on Indian assets are taxable if you are Canadian resident, and foreign property costing over C$100,000 goes on Form T1135.
 
-Is money from India taxable in Canada?
-A gift or inheritance is not taxable in Canada. Income from India, such as NRE interest, rent and capital gains, is taxable for Canadian residents, with credit for Indian tax.
+### Is there tax on sending money from India to Canada?
+There is no single tax-free transfer limit. Moving your own savings generally creates no new Indian income, but the underlying interest, rent or sale gain may be taxable. Indian savings arriving in Canada are different from income earned while Canadian resident. Canada generally does not tax the receipt of a genuine gift or inheritance. Income earned on it can be taxable. Check T1135 separately.
 
-Do I need to file T1135 for Indian accounts?
-Yes, if the total cost of your specified foreign property, including Indian deposits and investments, exceeds CAD 100,000 at any time in the year.
+### Is money from India taxable in Canada?
+Indian savings arriving in Canada are different from income earned while Canadian resident. Canada generally does not tax the receipt of a genuine gift or inheritance. Income earned on it can be taxable. Check T1135 separately.
 
-How much can I repatriate from India to Canada?
-Up to USD 1 million per financial year from NRO balances, property sale proceeds and inheritance, after Indian tax, with Forms 145 and 146.
+### Is a gift letter enough for a Canadian down payment from India?
+A lender may also request evidence of the donor’s source of funds and the transfer into Canada. Confirm the required statement period, letter format and cleared-funds deadline before sending money.
 
-Is NRE interest taxable in Canada?
-Yes, for Canadian residents. It is tax-free only in India.
+### Do I have to wait 90 days after a transfer from India?
+Ask your mortgage lender whether it needs a period of account history, a minimum holding period or both. Keep the transfer records even if the deposit has been in the account for several months.
 
-Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+### Do I need to file T1135 for Indian accounts?
+Generally, Canadian residents check whether the total cost amount of specified foreign property exceeded CAD 100,000 at any time in the year. Personal-use property is excluded. Individuals are exempt from T1135 for the year they first become Canadian residents. Foreign income can still be reportable.
 
-Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
-About the author
-CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
-Full profile · LinkedIn · WhatsApp
+### How much can I repatriate from India to Canada?
+Eligible NRO balances and other eligible assets share a USD 1 million limit per financial year (April to March) under the remittance of assets route. Current income such as rent can follow a separate route after tax checks. NRE and FCNR(B) funds are freely repatriable.
+
+### Is NRE interest taxable in Canada?
+Canadian residents generally report Indian bank interest even where it qualifies for an Indian exemption.
+
+### Do all NRO transfers require Form 146?
+No. Form 146 is the accountant’s certificate for Part C of Form 145. For a payment within Rule 220, check whether it is taxable, the tax-year total and any Assessing Officer certificate. A non-taxable payment may need Part D or fall under a Rule 220(3) exception. A bank can separately ask for source and tax records.
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/transfer-money-india-to-australia/
