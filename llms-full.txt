@@ -34142,3 +34142,98 @@ The department says an earlier section 197 certificate issued for projected rece
 
 ### Who can help an NRI seller prepare Form 128?
 Durgesh Chavda can review the proposed payment schedule, ownership shares, gain calculation and supporting records. The tax department decides the rate and timing.
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/
+------------------------------------------------------------------------
+Insight
+
+# What is an LUT in GST for export of services?
+
+LUT stands for Letter of Undertaking. An eligible GST-registered exporter can file it in Form GST RFD-11 to export services without paying IGST upfront. A foreign invoice alone does not establish export status.
+
+File an LUT (https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/#lut) · Check export status (https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/#conditions) · Match a payout (https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/#payout) · Review a refund (https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/#refund) · Ask Durgesh (https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/#ask-form)
+
+## When do I file an LUT?
+
+For the LUT route, check eligibility and furnish Form GST RFD-11 before the first export it will cover in that financial year. On the GST portal, open Services → User Services → Furnish Letter of Undertaking (LUT). Select the financial year, complete the declarations and signing steps, and save the acknowledgement with the application reference number (ARN). Check that the GSTIN and year match your invoice.
+
+If the first invoice went out before you filed, retain the actual dates and review that period separately. If you cannot use an LUT, check whether a bond or another permitted route applies. See the GST portal’s LUT instructions (https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking_for_Export_of_Goods_or_Services.htm).
+
+## What makes a service an export?
+
+Check all five conditions in section 2(6) of the IGST Act, 2017 (https://www.indiacode.nic.in/indiacode/handle/123456789/2251?col=123456789%2F1362&view_type=search). Qualifying exports are zero-rated under section 16.
+
+- The supplier is in India.
+- The recipient is outside India.
+- The place of supply under the applicable rule is outside India.
+- The supplier receives payment in convertible foreign exchange or in Indian rupees where the RBI permits it.
+- The supplier and recipient are not merely establishments of the same person. A separate subsidiary and a branch raise different questions. See CBIC Circular 161/17/2021-GST (https://cbic-gst.gov.in/pdf/Circular-No-161-14-2021-GST.pdf).
+My foreign customer paid through a platform and I received rupees. Does that count? Ask the bank or provider for the original payment currency, who paid, who converted it and which settlement route was used. Check the agreement to identify the customer. A platform may collect money on someone else’s behalf. A domestic transfer with no supporting information leaves the payment condition unresolved.
+
+## Why is my bank credit lower than my export invoices?
+
+Start with the customer payments in the settlement report. Match them to the invoices before deducting fees. Check for refunds, withheld balances and payments carried into the next settlement. For example, Stripe’s automatic payout report (https://support.stripe.com/questions/find-what-transactions-were-included-in-or-impacted-a-payout-amount) separates transaction amounts, fees and the final amount.
+
+Suppose an Ahmedabad software studio invoices a foreign customer twice and both invoices are paid in full. The provider deducts one fee and converts the balance at an illustrative ₹84 per US dollar.
+
+- Record — Amount
+
+- Invoices A and B — US$1,000 + US$500
+
+- Customer payments in the batch — US$1,500
+
+- Provider fee — −US$45
+
+- Balance converted — US$1,455 × ₹84
+
+- Expected bank credit — ₹1,22,220
+
+- Actual bank credit — ₹1,21,800
+
+- Difference to investigate — ₹420
+
+The US$45 fee is already accounted for. Check the ₹420 against the bank advice, actual conversion rate, other charges and settlement date. If the provider shows only a partial customer payment, track the unpaid balance instead. This illustration reconciles cash. Determine GST invoice value, the applicable exchange rate and refund eligibility separately.
+
+બે બિલની એક જ રકમ બેંકમાં જમા થઈ છે? બંને બિલ સામે ગ્રાહકે કેટલી ચુકવણી કરી તે તપાસો. પછી પ્લેટફોર્મની ફી અને વિનિમય દરનો હિસાબ મેળવો. બાકી તફાવતને પુરાવા વગર ફી ગણશો નહીં.
+
+For a monthly check, keep one row per invoice and settlement allocation. Include invoice date and currency, customer payment, payout reference, fees, refunds, exchange rate, bank credit and unresolved balance. Where one deposit covers several invoices, record the bank total once and check that the allocations add up.
+
+For a recurring mismatch, see GST advisory for exporters (https://www.durgeshchavda.com/gst-tax-advisory/) or choose a consultation with Durgesh Chavda (https://www.durgeshchavda.com/consult/#call). A short description is enough for the first enquiry.
+
+## What evidence supports an export refund?
+
+For a claim for eligible unutilised input tax credit on services exported without payment of IGST, check the refund category, relevant date and filing deadline before preparing RFD-01. Reconcile the invoices, returns and realised payments. The GST refund manual (https://tutorial.gst.gov.in/userguide/refund/Refund_of_ITC_paid_on_Exports_of_Goods_and_Services.htm) describes Statement 3 and bank realisation certificate (BRC) or foreign inward remittance certificate (FIRC) details for services. Use the current portal utility and validate the statement.
+
+Keep the provider’s payout report alongside the bank evidence. If the payer, currency or amount differs, document the reason and ask the bank which confirmation it can issue. A settlement spreadsheet alone cannot establish entitlement to a refund.
+
+## Do you need to restart a saved GST refund application?
+
+For the 1 December 2026 RFD-01 transition (https://cgstcustvmzone.gov.in/enhancements-in-refund-application-form-gst-rfd-01/), a filed application with a generated ARN continued as filed. For a draft, saved draft or submitted application without an ARN at that changeover, the guidance required a fresh application in the revised format. Check your status and keep the refund ARN separately from the LUT acknowledgement.
+
+## What changed for intermediaries?
+
+The GST Council’s March 2026 update (https://www.gstcouncil.gov.in/sites/default/files/2026-04/newsletter-march-2026.pdf) records the removal of section 13(8)(b) from 30 March 2026. Review the service and any other specific place-of-supply rule before using the general rule. See foreign commission and intermediary services (https://www.durgeshchavda.com/insights/gst-intermediary-services-export-2026/) for a separate analysis.
+
+## What should I check with my bank?
+
+Confirm the payment route, evidence of realisation, reporting requirements and the deadline applicable to your transaction. The RBI’s 2026 export and import update (https://www.rbi.org.in/SCRIPTS/BS_PressReleaseDisplay.aspx?prid=64009) identifies 1 October 2026 as the effective date of the new regulations. If the bank asks for an export declaration, see the EDF guide for service exporters (https://www.durgeshchavda.com/insights/edf-export-of-services-freelancers/).
+
+Related business questions · Indian subsidiary records (https://www.durgeshchavda.com/indian-subsidiary-compliance/) · India team setup (https://www.durgeshchavda.com/insights/set-up-gcc-in-india/) · Trading goods between countries (https://www.durgeshchavda.com/insights/merchanting-trade-amazon-us-from-india/)
+
+## Frequently asked questions
+
+### What is the full form of LUT in export?
+LUT means Letter of Undertaking. Eligible registered exporters use Form GST RFD-11 for the financial year to make qualifying exports without paying IGST upfront.
+
+### Can an INR credit qualify as payment for an export of services?
+It can, subject to the payment route and the other export conditions. Establish whether foreign currency was received and converted, or whether the RBI permits the rupee settlement used. A bank entry alone cannot establish this.
+
+### What if one payment covers several invoices?
+Match each invoice to its share of the settlement using the transaction report. Record fees, refunds and any balance still due separately. Follow the current GST portal instructions for reporting the supporting bank references.
+
+### Does an LUT automatically give me a GST refund?
+No. Check eligibility for unutilised input tax credit, the claim period, supporting receipts and the applicable time limit. A refund application is separate from the LUT.
+
+### Can intermediary services qualify as exports?
+Potentially. Check the applicable place-of-supply rule for the transaction date, who receives the service and all five conditions in section 2(6) of the IGST Act.
