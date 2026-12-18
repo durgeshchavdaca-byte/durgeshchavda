@@ -3811,103 +3811,107 @@ URL: https://www.durgeshchavda.com/insights/nri-selling-inherited-property-india
 ------------------------------------------------------------------------
 NRI tax · Property
 
-# NRI selling inherited property in India: what you pay and how to take the money out
+# NRI selling inherited property in India when the old purchase deed is missing
 
-India has no inheritance tax, so receiving a parent's flat or land under a will or by succession is not taxed. Selling it is. For an NRI the sale is taxed as a capital gain, the buyer deducts TDS on the price, and taking the money abroad needs the right paperwork. Here is how each step works.
+If you inherited a home in India, start with the previous owner’s purchase date and cost. The value on the day you inherited it does not automatically become your cost. A missing deed is a reason to trace the purchase before agreeing to a payment schedule.
 
-By CA Durgesh Chavda·Last reviewed 6 December 2026·5 min read
+By CA Durgesh Chavda · Updated 18 December 2026 · 5 min read
 
-Book a 20-min call
-hello@durgeshchavda.com
+Before accepting an advance, ask the buyer to list each seller’s share, proposed payment dates and tax deduction. If you need a lower deduction, check the application process before the first payment or credit.
 
-⏳ Selling property in India? Cut the TDS before you sign (22 days left). A lower-deduction certificate (Form 128) limits TDS to the tax on your actual gain instead of the full sale price. Apply before the sale: it can take a few weeks.Book a 20-min property sale callWhatsApp a questionNRI property sale service
-Calculate it: see the TDS on your sale, the tax you actually owe and the excess, with the NRI property sale TDS calculator.
-Key takeaways
-- India has no inheritance tax; tax arises when the inherited property is sold.
-- Cost and holding period of the previous owner carry over; NRIs pay 12.5% on long-term gains without indexation.
-- The buyer deducts TDS on the price unless you get a Form 128 certificate; proceeds can be remitted up to USD 1 million a year from NRO.
+Find the deed · 2001 example · Buyer TDS · Send money abroad
 
-Next read: NRI property sale service · TDS on property sale by NRI
+## What did you inherit, and when was it bought?
 
-## Inheriting: no tax, but get the paperwork in order
+Receiving a house under a will or by inheritance is generally excluded from Indian income tax. The sale is a separate event. This guide covers a non-resident individual selling a family home held as a capital asset in India in tax year 2026–27. Agricultural land, business stock and disputed ownership need a separate review.
 
-- No tax on receipt: property received by will or inheritance is not income in India.
+- Trace ownership. Put the purchase deed, death certificate and will or succession papers in date order. If a parent also inherited the house, go back another generation to trace the original purchase.
 
-- Title documents: probate or a succession certificate where needed, a legal heir certificate, mutation in the municipal and land records, and a release deed if other heirs give up their share. Buyers and their banks ask for these.
+- Confirm shares. If a sibling gave up a share or bought another heir out, record that separately. Ask a property lawyer to verify title, each seller’s authority and any power of attorney before signing from abroad.
 
-- PAN: you need a PAN to sell and to claim back excess TDS.
+- Separate price from tax cost. For a realistic asking price, compare recent sales of similar homes nearby and consider an independent local valuation. For the Indian gain, trace the historic purchase and any qualifying improvements.
 
-Work out your own numbers
-NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+## How to trace an old purchase deed in Gujarat
 
-- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
-- NRO interest: how much of the 31.2% TDS comes back as a refund
-- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
-- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
-Get the NRI pack Instant download · on Topmate · All toolkits
-★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+Look for the registration office, document number and year on a family copy or an old mortgage file. Check the certified document copy service under Online Applications on Gujarat iORA (https://iora.gujarat.gov.in/). If the year is missing online, ask the original Sub-Registrar’s office how to search its older records. A missing search result alone does not prove that the cost is unknown.
 
-## How the capital gain is worked out
+જૂનો ખરીદ દસ્તાવેજ મળતો નથી? દસ્તાવેજ નંબર, નોંધણીનું વર્ષ અને સબ-રજિસ્ટ્રાર કચેરીનું નામ શોધો. જૂની નકલ ઑનલાઇન ન મળે તો સંબંધિત કચેરીમાં પ્રમાણિત નકલ માટે પૂછપરછ કરો.
 
-Item | Rule for inherited property | 
+Only have a local bill or a record in a parent’s name? Use it to match the address and property identifiers to the deed. A bill alone cannot establish title or what the family paid.
 
-Cost | The cost to the previous owner (for example your parent), plus improvements. For property bought before 1 April 2001, the fair market value on 1 April 2001 can be used instead | 
+- Anand. For land recorded in a village register, check the district’s e-Dhara guidance (https://anand.nic.in/service/land-records/) for the record of rights and succession mutation. If the entry names several heirs, compare the names with the succession papers.
 
-Holding period | Includes the previous owner's holding. If the total is more than 24 months, the gain is long-term | 
+- Vadodara (Baroda). Use the census number on an old bill in the municipal property tax search (https://vmc.gov.in/vmssonlineservices.aspx). Compare the address and flat number with the registered description.
 
-Long-term rate for NRIs | 12.5% plus surcharge and cess, without indexation. The option to pay 20% with indexation on property bought before 23 July 2024 is available only to resident individuals and HUFs | 
+- Jamnagar. The municipal search (https://mcjamnagar.com/OnlineServices/PayPropertyTax.aspx?v=1) accepts old and new assessment numbers. Keep both if the family’s receipt and the buyer’s paperwork use different numbers.
+For a home in Rajkot (https://www.durgeshchavda.com/nri-tax-consultant-gujarat/#rajkot) or Ahmedabad (https://www.durgeshchavda.com/nri-tax-consultant-gujarat/#ahmedabad), see the local bill and property record checks before your visit.
 
-Short-term | Rare for inherited property; taxed at slab rates | 
+## Which value counts if a parent bought the home before 1 April 2001?
 
-Example: your father bought a flat for Rs 18 lakh in 2008. You inherit it and, as an NRI, sell it for Rs 1.2 crore. The long-term gain is Rs 1.02 crore and the tax at 12.5% is about Rs 12.75 lakh before surcharge and cess. Check your own numbers with the property capital gains calculator.
+For a straightforward inheritance, start with the previous owner’s cost. If that owner acquired the home before 1 April 2001, you can choose their actual cost or the fair market value on 1 April 2001. For land or buildings, that market value is capped at the stamp duty value on that date wherever available. Keep the historical valuation and the evidence for the cap together.
 
-## Reducing the tax
+Example for two equal heirs
 
-- Buy or build a house in India within the time limits and the gain invested is exempt, subject to the conditions and caps.
+A parent bought a home in 1995 for ₹4 lakh. A valuation puts it at ₹18 lakh on 1 April 2001. The available stamp duty value that day was ₹15 lakh. The heirs can use ₹15 lakh under the valuation option. The ₹18 lakh valuation exceeds the cap.
 
-- Capital gains bonds (NHAI, REC and similar) within six months of the sale, up to Rs 50 lakh.
+Assume both choose that option and ₹75 lakh is the accepted sale consideration. With no other adjustments, the gain before relief is ₹75 lakh − ₹15 lakh = ₹60 lakh. Each heir’s share is ₹37.5 lakh of proceeds less ₹7.5 lakh of cost, or ₹30 lakh of gain. The buyer’s TDS is a separate calculation.
 
-- Treaty: gains on Indian property are usually taxable in India under tax treaties; your country of residence may also tax the gain and give credit for the Indian tax.
+If the original cost genuinely cannot be established, section 90(11) looks to fair market value when the previous owner acquired the property. Document the search and check how the pre-2001 option applies. For a home purchased in 2008, for example, the 1 April 2001 option is unavailable.
 
-## TDS when an NRI sells
+Check the stamp duty value at sale separately. Keep invoices for qualifying capital additions and evidence of transfer expenses. For the pre-2001 example, consider qualifying improvements from 1 April 2001 onwards and avoid counting an expense twice.
 
-The buyer must deduct TDS on the sale price, not just the gain, at the long-term rate plus surcharge and cess, unless you get a lower deduction certificate in Form 128 beforehand. Without one, a large part of the price can be held up until you file a return. See TDS on property sale by NRI.
+## How much of the gain is taxable?
 
-## Taking the money abroad
+Include the relevant previous owner’s holding period. Over 24 months generally makes the home a long-term asset. For a non-resident individual the usual long-term rate on the taxable gain is 12.5% without indexation, plus applicable surcharge and cess. Short-term gains on this kind of home generally follow the applicable slab rates.
 
-- Sale proceeds go to your NRO account.
+Buying another home in India? Section 82 can give relief on a qualifying long-term residential house sale. The usual purchase window runs from one year before to two years after transfer. Construction generally has a three-year window after transfer. Check eligibility, limits and any Capital Gains Accounts Scheme deposit deadline before filing. Keep each heir’s reinvestment evidence separate.
 
-- You can remit up to USD 1 million per financial year from NRO balances, including inherited assets and sale proceeds, after tax is paid, with a CA certificate and the bank's remittance forms.
+## What should the buyer deduct if one heir lives abroad?
 
-- Keep the will or succession papers, the sale deed and proof of tax paid; the bank will ask. See moving an inheritance from India abroad.
+Check each seller’s tax residence for the year and split the proposed consideration by legal share. A buyer paying a non-resident seller must check section 393(2) before credit or payment. From 1 October 2026, a resident individual or HUF buyer can use Form 141, Schedule E (https://www.durgeshchavda.com/insights/buying-property-from-nri-tds-form-141/) for a qualifying non-resident purchase. Other buyers should check the applicable TAN reporting route.
 
-## File the return
+Form 128 (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/) is an application for a lower or nil deduction certificate. Filing it alone does not change withholding. If approved, check the buyer, amount, validity and rate on the certificate before relying on it. See the NRI seller’s TDS guide (https://www.durgeshchavda.com/insights/tds-on-property-sale-by-nri/).
 
-Report the sale in your Indian return for the year (usually ITR-2), claim the TDS and any exemption, and get the excess refunded. For a sale made in FY 2025-26, the belated return closes on 31 December 2026.
-NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+Once the cost and shares are clear, compare the property gain estimate (https://www.durgeshchavda.com/tools/capital-gains-calculator-property/) with the NRI withholding estimate (https://www.durgeshchavda.com/tools/nri-property-tds-calculator/). Check any assumptions about acquisition date, ownership and the deduction base before using the figures.
 
-## Sources
+## What if the buyer has already deducted tax?
 
-- Income Tax Department: capital gains on property (tax on long-term gains)
-- RBI FAQs: remittance of assets by NRIs (USD 1 million facility)
+Match each payment and TDS certificate to the correct seller’s PAN and tax credit record. Ask the buyer to correct mismatches. Report the gain and eligible relief in the applicable Indian return and claim credit for TDS. Any refund depends on the full tax calculation. Keep the computation for any reporting or foreign tax credit review where you live.
+
+## Can I send the sale proceeds abroad?
+
+Ask your authorised dealer bank to check the inheritance remittance route (https://www.durgeshchavda.com/insights/transfer-inheritance-from-india-abroad/). Under RBI paragraph 3.2, eligible NRIs and PIOs may remit up to USD 1 million per financial year under this facility, subject to evidence and applicable taxes. Tell the bank about amounts already used under the facility that year.
+
+Keep the succession papers, registered sale deed, bank credits and tax records together. Check which part of Form 145 applies (https://www.durgeshchavda.com/insights/nro-to-nre-transfer/#forms), if any. Form 146 is the accountant’s certificate for Part C. A bank may separately ask for supporting documents.
+
+Planning a sale from abroad? Start with the city, approximate purchase year, number of heirs and whether an advance has been paid. See what the NRI property sale review covers (https://www.durgeshchavda.com/nri-property-sale-service/) or ask Durgesh Chavda about a Gujarat property (https://www.durgeshchavda.com/nri-tax-consultant-gujarat/#enquiry). Leave PAN, deed scans and bank details out of the first message.
+
+## Sources and provisions
+
+- Income-tax Act, 2025, sections 2(101), 72, 73(1) table item 1, 82, 90(1) and 90(9)–(11), 92(3)(c), 197, 393(2) and 395(1). See the Income Tax Department’s 2025 Act guidance (https://www.incometax.gov.in/iec/foportal/newdownloads/income-tax-act-2025).
+
+- Income-tax Rules, 2026, rule 213 and Form 128 (https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=728) and Form 141 FAQs on Schedule E (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-faqs).
+
+- RBI Master Direction on Remittance of Assets, paragraphs 3.2 and 5 (https://www.rbi.org.in/Scripts/BS_ViewMasterDirections.aspx?id=10197) and Form 145 manual, Parts A to D (https://www.incometax.gov.in/iec/foportal/newformpage/forms/form145-UM) under rule 220.
+
+- Gujarat Revenue Department services (https://revenuedepartment.gujarat.gov.in/online-services) and the district and municipal links above.
 
 ## Frequently asked questions
-Do NRIs pay tax on inherited property in India?
-Not on inheriting it. India has no inheritance tax. Tax arises when the property is sold, as a capital gain.
 
-What is the cost of inherited property for capital gains?
-The cost to the previous owner plus improvements. For property acquired before 1 April 2001, its fair market value on that date can be used.
+### Do I pay Indian income tax when I inherit a house?
+Receiving the house under a will or by inheritance is generally excluded from Indian income tax. A later sale can produce a taxable gain. Check the rules where you live as well.
 
-Is the gain long-term if I sell soon after inheriting?
-Usually yes. The previous owner's holding period counts, so if the total exceeds 24 months the gain is long-term.
+### Can I use the market value on the date my parent died?
+That date does not normally set the Indian cost. Trace the previous owner’s acquisition. If the cost genuinely cannot be ascertained, section 90(11) refers to market value when that owner acquired the asset. Check the separate option for property acquired before 1 April 2001.
 
-What tax rate applies to an NRI selling inherited property?
-12.5% on the long-term gain plus surcharge and cess, without indexation. The 20%-with-indexation option is only for resident individuals and HUFs.
+### Can I use today’s Gujarat Jantri for a house bought in 1995?
+Today’s Jantri cannot establish the value on 1 April 2001. For the historical valuation option, use evidence from that date and check the stamp duty value for the same property on that date, where available.
 
-Can I send the sale money abroad?
-Yes. Up to USD 1 million per financial year from your NRO account, after tax, with a CA certificate and the bank's remittance forms.
+### My sibling lives in India and I live abroad. Can the buyer apply one TDS rate?
+Check each seller’s Indian tax residence, ownership share and payment separately. A resident co-owner’s treatment does not automatically extend to a non-resident co-owner.
 
-Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+### Will the bank always need Form 146 to send the money abroad?
+Form 146 is the accountant’s certificate for Part C of Form 145. Ask the bank which route applies to the transfer and what separate evidence it requires for the inheritance, sale and tax paid.
 
 Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
 About the author
