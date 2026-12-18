@@ -9924,7 +9924,7 @@ Key takeaways
 - Eligibility limit up from Rs 300 crore to Rs 2,000 crore; five-year block once accepted.
 - Opt in through Form No. 49; Form No. 48 replaces Form 3CEB.
 
-Next read: India–US transfer pricing for startups · GST on intermediary services: now an export
+Next read: India–US transfer pricing for startups · GST on foreign commission and intermediary services
 Quick answer: under the Income-tax Rules, 2026 (in force from 1 April 2026), an Indian company providing software development, IT-enabled services, knowledge process outsourcing or contract software R&D to its foreign group can opt for a safe harbour margin of 15.5% on operating costs. The eligibility limit rose from ₹300 crore to ₹2,000 crore, and an accepted option covers five tax years. The option is filed in Form No. 49. Need this for your case? ask Durgesh on WhatsApp.
 
 ## What changed
@@ -10251,101 +10251,97 @@ Full profile · LinkedIn · WhatsApp
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/gst-intermediary-services-export-2026/
 ------------------------------------------------------------------------
-GST · Foreign companies · Nov 2026
+GST · Cross-border services · Dec 2026
 
-# Indian sales-support teams of foreign companies: your fees can now be a GST-free export
+# Is commission from a foreign company taxable under GST?
 
-For years, an Indian company that found customers, supported sales or sourced suppliers for a foreign group was treated as an “intermediary”. Its fees from abroad were taxed in India at 18%, with no export benefit. The Finance Act, 2026 removed that rule from 30 March 2026. Here is who gains, what has to be in place, and the new reverse charge on the other side.
+An Indian agent’s service can qualify as a zero-rated export if it meets all five conditions below. To check your commission, identify who hired you, what you delivered and which office received the service. A payment from abroad alone does not establish an export.
 
-By CA Durgesh Chavda·Last reviewed 22 November 2026·6 min read
+By CA Durgesh Chavda · Updated 18 December 2026 · 5 min read
 
-Check your GST position
-hello@durgeshchavda.com
+Which way does the commission flow?
 
-Key takeaways
-- Intermediary services follow the recipient's location from 30 March 2026.
-- Indian sales-support, marketing and sourcing fees from a foreign company can be zero-rated exports, if section 2(6) is met.
-- Paying a foreign agent or broker now attracts IGST under reverse charge.
+- I earn a fee for leads or sales (https://www.durgeshchavda.com/insights/gst-intermediary-services-export-2026/#who)
 
-Next read: GST on export of services & LUT · Setting up a GCC in India
-Quick answer: the Finance Act, 2026 omitted section 13(8)(b) of the IGST Act, the rule that placed intermediary services in India. From 30 March 2026, intermediary services follow the general rule: the place of supply is where the recipient is. An Indian company that arranges or supports sales for a foreign company can now treat its fees as an export of services, zero-rated under a letter of undertaking, if all the export conditions are met. The flip side: an Indian business that pays a foreign agent or broker now pays IGST on it under reverse charge. Need this for your case? ask Durgesh on WhatsApp.
+- I want to invoice a foreign company under an LUT (https://www.durgeshchavda.com/insights/gst-intermediary-services-export-2026/#conditions)
 
-## Who this affects
+- I pay an overseas agent or broker (https://www.durgeshchavda.com/insights/gst-intermediary-services-export-2026/#reverse-charge)
 
-Arrangement | Before 30 March 2026 | From 30 March 2026 | 
+- I have a GST notice or need an invoice review (https://www.durgeshchavda.com/insights/gst-intermediary-services-export-2026/#steps)
 
-Indian subsidiary doing sales support or marketing for its foreign parent, paid a fee or commission | Often treated as an intermediary: 18% GST, no refund | Can be an export if all conditions below are met | 
+## I generate leads for an overseas company. Am I an intermediary?
 
-Indian sourcing or procurement office finding suppliers for a foreign buyer | Same | Same: can be an export | 
+Look at what you promised to do for the fee. Under section 2(13) of the IGST Act, an intermediary arranges a supply between two other parties. A business delivering its own service directly to its customer can fall outside that definition.
 
-Indian agent or broker earning commission from a foreign principal | Same | Same: can be an export | 
+Example 1. Research fee. A UK business pays an Indian team ₹80,000 for a market report and a list of potential buyers. The team delivers the research and has no role in arranging a sale. Those facts point to an independent research service.
 
-Indian business paying a foreign agent, booking agent or broker | No Indian GST | Import of services: IGST under reverse charge | 
+Example 2. Sales commission. The UK business contracts directly with a buyer. An Indian agent introduces the two, helps negotiate the order and earns 4% of a ₹20 lakh sale. The ₹80,000 fee is the same, but here the agent helps arrange someone else’s supply. That points to an intermediary service.
 
-The GST Council recommended the change at its 56th meeting on 3 September 2025. Because the Finance Act gives no separate start date for this section, it took effect on the date of Presidential assent, 30 March 2026.
+What changed on 30 March 2026? Section 157 of the Finance Act, 2026 removed section 13(8)(b) of the IGST Act. For cross-border intermediary services, the general rule in section 13(2) now usually places the service where the recipient is located. Check for a more specific rule first. If the recipient’s location is unavailable in the ordinary course of business, the general rule falls back to the supplier’s location.
 
-Have a question about your own case? Get clear answers and next steps from Durgesh in a 20-minute call, in your time zone.Book a 20-min call
+## Can I invoice the foreign company without charging IGST?
 
-## The export conditions still apply
+Check all five conditions in section 2(6) for the service you supply. The buyer of the goods and the customer for your agency service may be different people.
 
-Removing the intermediary rule only settles where the supply takes place. To be an export, every condition in section 2(6) of the IGST Act must still be met:
+- You supply the service from India.
 
-- The supplier is in India.
+- The recipient of your service is outside India. If the company has several offices, check which establishment is most directly concerned with receiving it.
 
-- The recipient is outside India.
+- The place of supply under the applicable rule is outside India.
 
-- The place of supply is outside India.
+- You receive payment in convertible foreign exchange or in Indian rupees where the RBI permits it.
 
-- Payment is received in convertible foreign exchange (or in rupees where the RBI allows it).
+- The supplier and recipient are not merely establishments of the same person. An Indian branch and its own overseas head office fail this test. An Indian subsidiary and its foreign parent are separate legal entities.
+If the service qualifies as an export, section 16 provides for zero-rating. An eligible registered exporter can use a valid Letter of Undertaking (LUT) (https://www.durgeshchavda.com/insights/gst-on-export-of-services-lut/) to supply without paying IGST, subject to the applicable conditions. Keep the contract, invoice, payout statement and bank credit together. Reconcile any platform fee deducted from the payout.
 
-- The supplier and the recipient are not merely establishments of the same person.
+## Do I owe GST when I pay a foreign agent?
 
-The last point catches branches. An Indian subsidiary is a separate company from its foreign parent, so it can export to it. A foreign company’s own branch or liaison office in India serving its head office is treated as the same person, so its services to the head office are not an export.
+Check the service you bought separately from the goods you sold. Under section 2(11), an import of services requires a supplier outside India, a recipient in India and a place of supply in India. For a taxable import covered by entry 1 of Notification 10/2017–Integrated Tax (Rate), the Indian recipient pays IGST under reverse charge. Check the scope of that entry and any applicable exemption before calculating tax.
 
-## What to do now
+- Finding buyers abroad. An overseas agent arranges orders for an exporter based in India. If the Indian office receives the service and section 13(2) applies, the place of supply is India. Check reverse charge even when the goods themselves are exported.
 
-- File or renew the letter of undertaking (LUT) so the Indian entity can invoice its foreign group or principal without charging IGST.
+- Leasing an office abroad. A Dubai estate agent helps the Indian business lease a specific office in Dubai. For a service directly tied to that property, section 13(4) places the supply in Dubai. The Indian place-of-supply condition for an import fails.
 
-- Review the intercompany or agency agreement. Make sure it describes what is actually done, who the recipient is, and how and in what currency the fee is paid.
+## What should I have ready for a GST review?
 
-- Look at accumulated input tax credit. Zero-rated exporters can claim a refund of unused credit.
+Choose one transaction. Note the service dates, the countries of the supplier and recipient, the work done, who signed the customer contract and who paid the fee. Have the agreement, invoice and payment record ready for a private review.
 
-- Check the other direction. If your Indian business pays foreign agents, brokers or booking platforms, set up reverse charge on those payments, and check whether you can take the credit.
+For a notice covering work before 30 March 2026, separate those supplies from later ones. The old rule generally used the supplier’s location for intermediary services. Check whether you were arranging a supply at the time. For a contract spanning the change, flag the service, invoice and payment dates for review.
 
-- Keep older years separate. The change takes effect from 30 March 2026 and the Finance Act does not apply it to earlier periods, so show-cause notices for earlier years still need to be defended under the old rule.
+See what a GST review covers (https://www.durgeshchavda.com/gst-tax-advisory/) or book a 20-minute call (https://topmate.io/cadurgesh_chavda/741484). For an initial question, use a short anonymous example without customer names or tax IDs.
 
-- Revisit transfer pricing. If the Indian entity charges its parent cost plus a margin, see transfer pricing for Indian subsidiaries.
+## Official sources
 
-Related: GST on export of services and the LUT · setting up a global capability centre · India tax for foreign companies.
-
-## Sources
-
-- Grant Thornton Bharat: GST on intermediary services, legislative reset through Finance Act, 2026 (4 April 2026)
-- GST Council: meetings and recommendations
-Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+- IGST Act, 2017, sections 2(6), 2(11), 2(13), 2(14), 5(3), 13 and 16. Finance Act, 2026, section 157.
+- GST Council, March 2026 newsletter on the amendment and commencement (https://www.gstcouncil.gov.in/sites/default/files/2026-04/newsletter-march-2026.pdf)
+- CBIC Circular 159/15/2021-GST, paragraphs 3 and 4 on intermediary status (https://gstcouncil.gov.in/sites/default/files/2024-06/circular_20no._20159_14_2021_gst.pdf)
+- Notification 10/2017–Integrated Tax (Rate), entry 1, GST Council reference copy through April 2019. Check later amendments for the supply date. (https://www.gstcouncil.gov.in/sites/default/files/2024-02/10-reverse_charge-igst-01.04.2019.pdf)
+- GST portal guide to filing an LUT (https://tutorial.gst.gov.in/userguide/refund/Furnishing_of_Letter_of_Undertaking_for_Export_of_Goods_or_Services.htm)
 
 ## Frequently asked questions
-Are intermediary services an export under GST now?
-They can be. The Finance Act, 2026 omitted section 13(8)(b) of the IGST Act from 30 March 2026, so the place of supply of intermediary services is now the recipient's location. Where the recipient is outside India and all the conditions of section 2(6) are met, the service is an export and can be zero-rated.
 
-From when does the change in GST on intermediary services apply?
-From 30 March 2026, the date the Finance Act, 2026 received Presidential assent. The section making the change has no separate commencement date.
+### Is commission received from a foreign company an export of services?
+It can qualify if all five conditions in section 2(6) are met. Identify the recipient of the agency service and its location, then check the place of supply, payment terms and relationship between the parties.
 
-Can an Indian subsidiary's sales-support fee from its foreign parent be an export?
-Yes, if all the export conditions are met: the subsidiary is in India, the parent is outside India, the place of supply is outside India, payment is in convertible foreign exchange, and they are not establishments of the same person. A subsidiary is a separate company, so the last condition is usually met.
+### Is lead generation always an intermediary service?
+No. Supplying your own research report can be an independent service. Introducing buyers and negotiating orders for another supplier can be intermediary work. Check the contract and what happened in practice.
 
-Is a branch office's service to its foreign head office an export?
-No. A branch or liaison office and its head office are establishments of the same person, so services between them do not meet the export conditions.
+### When did the GST rule for intermediary services change?
+On 30 March 2026, section 157 of the Finance Act, 2026 removed section 13(8)(b) of the IGST Act. The recipient’s location generally applies under section 13(2), subject to the specific place-of-supply rules and the fallback for an unknown recipient location.
 
-Do I pay GST on commission paid to a foreign agent?
-Since 30 March 2026, yes, in most cases. The place of supply is now the recipient's location in India, so it is an import of services and the Indian business pays IGST under reverse charge.
+### Can an Indian subsidiary export sales support to its parent?
+Yes, if all export conditions are met. A subsidiary is legally separate from its parent. A branch supplying services to its own overseas head office fails the separate-person condition.
 
-What happens to GST notices on intermediary services for earlier years?
-The omission takes effect from 30 March 2026 and the Finance Act does not apply it to earlier periods, so notices for earlier years are decided under the old rule and need a proper defence.
+### Does filing an LUT make my commission an export?
+No. An eligible registered exporter can use an LUT to supply qualifying exports without payment of IGST. The service must independently meet the export conditions.
 
-Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+### Is reverse charge automatic on commission paid to a foreign agent?
+No. Check whether the service is imported into India, whether it is taxable and whether the reverse charge notification covers it. A service directly linked to a specific property abroad can have a place of supply outside India.
 
-Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+### What if my GST notice covers an earlier period?
+Separate supplies before 30 March 2026 and review the law for that period. Preserve the contract and evidence of the actual work. The later amendment alone does not resolve an earlier notice.
+
+Please note: this guide is general information. Please get advice on your specific facts before acting.
 About the author
 CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
 Full profile · LinkedIn · WhatsApp
