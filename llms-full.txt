@@ -4105,7 +4105,7 @@ NRI tax · NRO interest
 
 Indian banks deduct tax at 31.2% on interest from NRO savings and fixed deposits of NRIs, whatever the amount. That is the top rate. An NRI whose only Indian income is modest interest usually owes much less, and often nothing. The difference comes back only if you file an Indian income tax return.
 
-By CA Durgesh Chavda·Last reviewed 5 December 2026·5 min read
+By CA Durgesh Chavda·Updated 18 December 2026·5 min read
 
 Book a 20-min NRI tax call
 hello@durgeshchavda.com
@@ -4157,6 +4157,27 @@ NRIs do not get the section 87A rebate that makes income up to Rs 12 lakh tax-fr
 - The refund is paid to an Indian bank account that is pre-validated on the portal (an NRO account works).
 
 Deadline: for FY 2025-26, the belated return can be filed until 31 December 2026. After that, an updated return (ITR-U) cannot be used to claim a refund. See belated ITR filing.
+
+## Already filed but your NRO TDS refund has not arrived?
+
+Open e-File > Income Tax Returns > View Filed Returns on the income-tax portal. Select the assessment year and open View Details. The return status and refund status tell you which step to take.
+
+
+What the portal shows / What to check next
+
+- Verified, awaiting processing — Check the Worklist and e-Proceedings for anything awaiting your response. If the return is still pending and you need a status update, use the CPC-ITR processing category in the portal grievance service.
+
+- Processed, but no bank credit — Open the processing intimation and check the amount determined and the separate refund status. If the refund shows as issued but no credit appears, check your nominated account and raise a refund grievance if the discrepancy persists.
+
+- Refund partly or fully adjusted — Compare the section 245 notice with the older demand and any payment you made. Check an adjustment or a demand already paid (https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/#set-off) before requesting a reissue.
+
+- Refund failed — Check the reason shown, correct the issue, then use Services > Refund Reissue with a validated bank account.
+
+- Refund confirmation requested — Open the request in your Worklist and compare the claim with the return and tax-credit records before responding. Follow the deadline in the communication.
+
+If the portal shows a different amount, a demand adjustment or a confirmation request you are unsure how to answer, get help reviewing the intimation or response (https://www.durgeshchavda.com/tax-notice-representation-india/). Have the assessment year, filing acknowledgement and any portal communication ready for the review. Keep your password and one-time codes private.
+
+Income Tax Department guides: check refund status (https://www.incometax.gov.in/iec/foportal/help/refund_status_user_manual), request refund reissue (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/refund-reissue-UM), submit a grievance (https://www.incometax.gov.in/iec/foportal/help/how-to-raise-grievances-UM), and respond to refund confirmation (https://www.incometax.gov.in/iec/foportal/e-Campaigns/e-mail/detail/8510).
 
 ## Paying less TDS in future
 
@@ -12935,93 +12956,110 @@ Full profile · LinkedIn · WhatsApp
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/
 ------------------------------------------------------------------------
-Income tax · Notices · Nov 2026
+Income tax · Notices · Dec 2026
 
-# Got an income tax email after filing? Here is what it means
+# Why does my 143(1) intimation show a refund but my bank received less?
 
-Returns for FY 2025-26 are being processed now, and the processing centre sends several kinds of emails that look alike but need very different responses. Some need nothing, some must be answered within 15 or 30 days, and one can quietly take your refund away. Here is how to tell them apart.
+A section 143(1) intimation shows how the return was processed. If you received less than the refund shown, check whether the department used part of it against an older demand. A failed bank credit needs a different response.
 
-By CA Durgesh Chavda·Last reviewed 20 November 2026·5 min read
+By CA Durgesh Chavda · Updated 18 December 2026 · 5 min read
 
-Get your intimation checked
-hello@durgeshchavda.com
+What does the portal show?
 
-Key takeaways
-- 143(1)(a) proposed adjustment: respond within 30 days.
-- 139(9) defective return: cure within 15 days or the return is invalid.
-- Wrong demand: rectify under section 154 or appeal within 30 days.
+- Section 245 notice or refund adjusted (https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/#set-off)
 
-Next read: Notice on a high-risk refund claim? · ITR-U time limit and extra tax (2026)
-Quick answer: an intimation under section 143(1) is the result of processing your return: no change, a refund or a demand. A proposed adjustment under 143(1)(a) arrives before processing and must be answered within 30 days. A defective return notice under 139(9) must be cured within 15 days or the return is treated as never filed. A demand should be accepted or disputed on the portal within 30 days, or the department may adjust it against your refunds and charge 1% a month interest. Need this for your case? ask Durgesh on WhatsApp.
+- An old demand I paid or disputed (https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/#why)
 
-## The five emails and what to do
+- 143(1), 143(1)(a) or a defective return (https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/#types)
 
-Email | What it means | Deadline | What to do | 
+- TDS missing from my NRI tax return (https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/#nri)
 
-143(1)(a) proposed adjustment | The system wants to change an item (for example income in AIS not in your return, or a deduction it cannot match) | 30 days | Agree or disagree on the e-proceedings tab with reasons; silence means the change is made | 
+- I need to correct a mistake or challenge a demand (https://www.durgeshchavda.com/insights/income-tax-intimation-143-1-demand-what-to-do/#fix)
+This guide uses the Income-tax Act, 1961 section numbers for AY 2026–27 (income earned in FY 2025–26) and earlier years. Check both the assessment year on the refund and the year of the demand.
 
-143(1) intimation, no demand | Return processed as filed, or with a refund | None | Check the refund amount and bank account; keep the intimation | 
+## Has my refund been adjusted under section 245?
 
-143(1) intimation with demand | Processing found tax payable, often a TDS mismatch, interest difference or disallowed claim | 30 days to respond | If wrong, file rectification under section 154 or appeal; if right, pay it | 
+Sign in directly at the income tax portal (https://www.incometax.gov.in/iec/foportal/). Open e-File → Income Tax Returns → View Filed Returns → View Details for the refund year. Compare the processed amount with the refund status and the bank credit.
 
-139(9) defective return | Return incomplete or inconsistent (for example tax payable shown but not paid, or audit report missing) | 15 days | Respond with a corrected return; otherwise the return is invalid | 
+- Proposed set-off. A written intimation under section 245(1) tells you that the department proposes to use a refund against an amount still payable. Check the demand and the response date in that communication. A proposal alone does not confirm a deduction.
 
-Section 245 set-off | The department proposes to adjust an old demand against your refund | As stated, usually 30 days | Object if the old demand is wrong or already paid | 
+- Partly or fully adjusted. Find the amount actually applied to the earlier year. Match that amount against the original demand and any previous payments.
 
-Got an intimation or demand? Share it and get the right response, rectification or appeal plan in 15 minutes.Book a 20-min call
+- Refund failed. Check the reason shown and correct it. A refund reissue request is for a failed payment. It does not challenge a tax demand.
+Example. Your AY 2026–27 intimation shows a ₹48,000 refund. The portal confirms that ₹18,000 was applied against an AY 2023–24 demand. That leaves ₹30,000 to reconcile with your bank. If the ₹18,000 was already paid, trace that payment and the adjustment separately.
 
-## Most common reasons for a demand
+## What if the demand is already paid or wrong?
 
-- TDS not matching Form 26AS, often because the deductor filed late or used the wrong PAN.
+Open Pending Actions → Response to Outstanding Demand. Download the latest section 245 notice and any earlier notices. For an older notice, the download filter uses the financial year of issue. Match the demand reference and assessment year to the original order.
 
-- Interest and dividends in AIS missed in the return.
+Before accepting a demand, check the entire amount. The portal warns that once you submit a response accepting the demand as correct, you cannot later disagree through that option.
 
-- Old regime deductions disallowed because the return or Form 10-IEA was late.
+- Correct and already paid. If the payment belongs to this demand and the challan has a Challan Identification Number (CIN), use the already-paid option. Keep the payment type, amount, bank BSR code, serial number, payment date and challan PDF ready.
 
-- Relief under section 89 or foreign tax credit claimed without filing Form 10E or Form 67 on time.
+- Partly or wholly wrong. Use the disagreement option that fits the facts. Give the reason for each disputed amount, support it with records and check the undisputed balance separately. Save the transaction ID and response.
 
-- Arithmetic of interest under sections 234A, 234B and 234C calculated differently.
+- Appeal or rectification pending. Keep the acknowledgement and any stay order. Check what that order actually covers. Do not assume the pending request pauses recovery or other deadlines.
 
-## Rectification or appeal?
+- Adjusted before the old demand was removed. Compare the later order with the demand balance and refund history. If the amounts still do not reconcile, raise a grievance with the relevant processing centre or assessing officer. Include both years and the payment and adjustment references through the secure portal.
 
-- Rectification (section 154): for mistakes apparent from the record, such as a TDS credit that is in Form 26AS but not allowed. Filed online, no fee.
+## Which notice did I receive?
 
-- Revised return: if the mistake was yours, revise the FY 2025-26 return (fee-free until 31 December 2026).
+- Section 143(1). Compare the figures you filed with the processed figures. If there is a demand, find the payment date. Section 220(1) generally allows 30 days from service of a demand notice, but a shorter period can apply.
 
-- Appeal: if the dispute is about interpretation, appeal to the Commissioner (Appeals) within 30 days of the intimation.
+- Section 143(1)(a). This is a proposed adjustment to the return. Review the affected item in e-Proceedings. The statutory response period is 30 days from issue of the intimation.
 
-## For NRIs
+- Section 139(9). Check the defect and the time allowed to correct it, generally 15 days from receipt. Request more time promptly if needed and check whether it was granted.
 
-NRIs often get demands because the bank deducted TDS under the wrong PAN status or because a property buyer’s TDS is not reflected. Ask the deductor to correct its TDS return, then file rectification. Do not leave an NRI demand unanswered: it is adjusted against future refunds.
+- Refund confirmation. If asked to confirm the claim in your Worklist, compare the return with the supporting records. See the refund confirmation guide (https://www.durgeshchavda.com/insights/income-tax-notice-high-risk-refund-claim/).
 
-Related: notice on a high-risk refund claim, updated return time limits, tax notice representation.
+## My bank or property buyer deducted TDS. Where is the credit?
 
-## Sources
+Compare the TDS certificate, Form 26AS and the credit claimed in the return for the same year. If the bank, tenant or buyer reported the wrong PAN or amount, ask the deductor to correct its TDS statement. If the correct credit appears in Form 26AS but was missed during processing, check whether rectification is available. For interest on deposits, see NRO refund status checks (https://www.durgeshchavda.com/insights/tds-on-nro-interest-refund/#refund-pending).
 
-- Income Tax Department: e-filing portal (e-proceedings and rectification)
-- CAclubindia: income tax notice for AIS mismatch and how to reply
-- India Code: Income-tax Act, 1961
-Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+## Do I need rectification, a revised return or an appeal?
+
+Section 154 rectification addresses an apparent mistake in the record. An error in your own return may need a revised return if eligible and still within time. An updated return (ITR-U) (https://www.durgeshchavda.com/insights/itr-u-updated-return-time-limit/) cannot create or increase a refund.
+
+For an appealable dispute, check the appeal period separately. It is generally 30 days from service of the demand notice or order as applicable. A grievance or a demand response does not file an appeal for you.
+
+Request a tax notice review (https://www.durgeshchavda.com/tax-notice-representation-india/) or book a 20-minute call (https://topmate.io/cadurgesh_chavda/741484). Start with the section, assessment years, response deadline and whether the adjustment is proposed or completed. Leave out your PAN, login details, bank information and document copies.
+
+## Income Tax Department guidance
+
+- Outstanding demands and section 245 notices, section 3.1 (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/response-outstanding-demand-UM)
+- Refund status, including partial and full adjustments (https://www.incometax.gov.in/iec/foportal/help/refund_status_user_manual)
+- Refund reissue after a failed payment (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/refund-reissue-UM)
+- Defective returns and proposed adjustments (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/prima%20facie%20adjustment-UM)
+- Tax credit mismatches (https://www.incometax.gov.in/iec/foportal/help/e-filing-manage-tax-credit-mismatch-faq)
+- Rectification requests (https://www.incometax.gov.in/iec/foportal/help/perform-rectification-faq)
+- Revised and updated returns (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-returns)
+- Appeal timing, Form 35 (https://www.incometax.gov.in/iec/foportal/help/statutory-forms/popular-form/form35-faq?mobile-app=1)
+- Submitting a grievance (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/submit-grievance-UM)
 
 ## Frequently asked questions
-What is a 143(1) intimation?
-It is the result of the automated processing of your income tax return by the Centralised Processing Centre. It shows whether the return was accepted as filed, with a refund, or with a demand after adjustments.
 
-How many days do I have to respond to a 143(1)(a) proposed adjustment?
-30 days from the intimation. If you do not respond, the adjustment is made when the return is processed.
+### Is a 143(1) intimation a demand for payment?
+Only if the processed result shows tax payable. It may instead show a refund or no balance. Compare the filed and processed amounts.
 
-What happens if I do not respond to a defective return notice under 139(9)?
-The return is treated as invalid, as if it was never filed, unless the defect is cured within 15 days or any extended time allowed.
+### Where can I download a section 245 notice?
+Sign in to the income tax portal and open Pending Actions → Response to Outstanding Demand. Earlier notices can be retrieved by the financial year in which they were issued.
 
-How do I correct a wrong demand in a 143(1) intimation?
-If it is a mistake apparent from the record, such as a TDS credit not allowed, file a rectification request under section 154 online. If it is a dispute on interpretation, file an appeal within 30 days.
+### Does every section 245 notice give me 30 days?
+Read the deadline in your own communication. The payment period for a demand and the response period for a proposed set-off are separate.
 
-Can the income tax department adjust my refund against an old demand?
-Yes, under section 245, after giving you an intimation. Object with evidence if the old demand is wrong or already paid.
+### What if I paid the same demand last year?
+Match the year, reference and challan before paying again. If the demand is correct and the challan has a CIN, the portal provides an already-paid response.
 
-Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+### Can I disagree with only part of an outstanding demand?
+Yes. Identify the disputed amount and reasons, then check the balance separately. Keep a copy of your response and transaction ID.
 
-Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
+### Can I request refund reissue after a section 245 adjustment?
+Reissue addresses failed refund payments. For an adjustment, reconcile the demand and the amount applied to it. Check separately whether any remaining bank payment failed.
+
+### What should an NRI check if TDS is missing?
+Match the tax certificate to Form 26AS and the filed return. If the bank, tenant or buyer reported the wrong details, ask that deductor to correct the statement.
+
+General information only. Review the actual notice and applicable dates.
 About the author
 CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
 Full profile · LinkedIn · WhatsApp
