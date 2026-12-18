@@ -3645,72 +3645,51 @@ URL: https://www.durgeshchavda.com/tools/nri-property-tds-calculator/
 ------------------------------------------------------------------------
 Free tool
 
-# NRI property sale TDS calculator: see what the buyer will deduct
+# NRI property TDS calculator for an Indian property sale
 
-When an NRI sells property in India, the buyer must deduct TDS, and in practice it is worked out on the whole sale price, not your gain. Enter the price and your cost to see the TDS, the tax you really owe and the excess that gets stuck.
+How much might reach your bank after the buyer deducts tax? Try the ₹1 crore example or enter one seller’s share and the matching cost. Use an approved rate only for payments the certificate covers.
 
-Calculate your TDS ↓
-Book a 20-min call
-hello@durgeshchavda.com
+Comparing two buyers? Run each payment separately. A certificate for one buyer may leave the other payment outside its scope. See the ₹80 lakh joint purchase example (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/#buyers).
 
-Excel version: Want property-sale TDS, NRO TDS refund and NRI slab calculators in one Excel file? Get the NRI pack
+## Which rate should I use?
 
-## TDS rates on property sold by an NRI (2026-27)
+The illustration assumes a non-resident individual selling land or a building held as a capital asset. The long-term example uses 12.5% for a holding over 24 months. At 0%, 10% or 15% assumed surcharge on the tax, adding 4% cess gives 13%, 14.30% or 14.95% respectively. The short-term example uses a 30% withholding assumption. The selectable scenarios do not cover every surcharge band.
 
-Sale price | Long-term (over 24 months) | Short-term (24 months or less) | 
+Check the applicable rate, tax base, seller status and any relief independently. The optional field uses the all-in percentage exactly as entered. Leave it empty if you have only a pending application. Zero models nil deduction.
 
-Up to Rs 50 lakh | 13.00% (12.5% + 4% cess) | 31.20% | 
+## What would I receive on a ₹1 crore sale?
 
-Rs 50 lakh to Rs 1 crore | 14.30% (with 10% surcharge) | 34.32% | 
+At the illustrative 14.30% rate on ₹1 crore, the buyer withholds ₹14.30 lakh, leaving ₹85.70 lakh before other costs. A ₹40 lakh cost gives a simple gain of ₹60 lakh. At that same rate the gain calculation gives ₹8.58 lakh. Whether any of the ₹5.72 lakh difference is refundable depends on the full return.
 
-Rs 1 crore to Rs 2 crore | 14.95% (with 15% surcharge) | 35.88% | 
+For comparison, suppose an approval covers the full ₹1 crore at an all-in 3%. That would leave ₹97 lakh at payment, or ₹11.30 lakh more cash upfront. The 3% is hypothetical. If approval covers only part of the price, separate that amount before comparing.
 
-Above Rs 2 crore | 14.95% (surcharge capped at 15%) | 39.00% (25% surcharge) | 
+## What should I check before an advance?
 
-Long-term gains on property are taxed at 12.5% without indexation for transfers from 23 July 2024. The option of 20% with indexation is for resident individuals and HUFs only, not NRIs.
+Check the earlier of payment or credit (https://www.durgeshchavda.com/insights/tds-on-property-sale-by-nri/#advance). A seller can apply for lower or nil deduction in Form 128 (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/). Check each payer, validity dates and unused limit before relying on the approval.
 
-Work out your own numbers
-NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+From 1 October 2026, a resident individual or Hindu undivided family buying from a non-resident can use PAN for Form 141, Schedule E (https://www.durgeshchavda.com/insights/buying-property-from-nri-tds-form-141/) without obtaining a TAN for this transaction. For earlier payments or other buyer types, check the applicable TAN and statement requirements separately.
 
-- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
-- NRO interest: how much of the 31.2% TDS comes back as a refund
-- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
-- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
-Get the NRI pack Instant download · on Topmate · All toolkits
-★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+For inherited property, check the previous owner’s records (https://www.durgeshchavda.com/insights/nri-selling-inherited-property-india/) before choosing a holding period or cost. For a separate estimate see the capital gains calculator (https://www.durgeshchavda.com/tools/capital-gains-calculator-property/).
 
-## Why the TDS is so high
+Ask Durgesh Chavda about a joint purchase or certificate (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/#ask-form). Mention the property city, number of buyers and sellers, and next payment date. Leave out PANs, bank details, certificate numbers and documents.
 
-The buyer cannot know your cost, so unless you hand over a lower deduction certificate the buyer deducts on the full price. On a Rs 1.2 crore sale with a Rs 45 lakh cost, that is about Rs 17.9 lakh of TDS against tax of about Rs 10.7 lakh on the Rs 75 lakh gain.
+General illustrations updated 19 December 2026. The rate examples use the Finance Act, 2026, First Schedule, Part II.
 
-## How to reduce it
-
-- Apply for a lower deduction certificate in Form 128 (earlier Form 13) on the income tax portal before the sale, with the purchase deed, sale agreement and cost workings. See the Form 128 guide.
-
-- Give the certificate to the buyer, who then deducts at the rate it states.
-
-- File your return for the year to claim any excess back, and to claim reinvestment exemptions.
-
-The buyer needs a TAN to deduct and deposit TDS on a purchase from an NRI and must issue you the TDS certificate. More detail: TDS on property sale by NRI, selling inherited property, and the capital gains calculator.
-NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
+Official references · Section 393(2), table entry 17 (https://wm.incometaxindia.gov.in/w/section-393-5) · Rule 213, especially (7) to (9) (https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=158) · Form 128 and earlier certificates (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-forms) · Schedule E fields (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form%20141%20schedule%20e%20challan-cum-statement%20of%20deduction%20of%20tax%20under%20section%20393-%20um?mobile-app=1) · Form 141 FAQs for joint buyers (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-faqs)
 
 ## Frequently asked questions
-What is the TDS rate when an NRI sells property in India?
-For property held over 24 months, 12.5% plus surcharge and 4% cess: 13% up to Rs 50 lakh, 14.3% from Rs 50 lakh to Rs 1 crore, and 14.95% above Rs 1 crore. For property held 24 months or less, 30% plus surcharge and cess.
 
-Is TDS on NRI property sale deducted on the full sale price?
-In practice yes, unless the seller gives the buyer a lower deduction certificate. The certificate sets TDS based on the estimated tax on the gain.
+### How much TDS is deducted on a ₹1 crore sale by an NRI?
+With a 12.5% base, 10% surcharge on that tax and 4% cess, the example gives ₹14.30 lakh on the full price. The price alone cannot establish the applicable rate.
 
-How do I reduce TDS on selling property as an NRI?
-Apply for a lower deduction certificate in Form 128 on the income tax portal before the sale and give it to the buyer. Any remaining excess can be claimed back by filing your return.
+### What should joint owners enter?
+Use the proceeds and matching eligible costs for one seller. For a certificate comparison, isolate the payment covered for the specific buyer and seller. Check the actual shares before splitting amounts.
 
-Does the buyer need a TAN to buy property from an NRI?
-The buyer deducts and deposits TDS as a payment to a non-resident and issues the TDS certificate; check the current filing route on the income tax portal before the sale.
+### Can I use the gain as the amount for TDS?
+The gain shown here is a simple illustration. It does not authorise the buyer to change the withholding base. Verify the applicable provision and any certificate or determination first.
 
-Can NRIs claim indexation on property sold in 2026?
-No. NRIs pay 12.5% without indexation on long-term gains. The 20%-with-indexation option for property bought before 23 July 2024 is available only to resident individuals and HUFs.
-
-Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+### Does a lower rate mean a tax saving?
+It changes the cash withheld at payment. The final liability or refund depends on the annual return, tax credits, other income and applicable relief.
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/india-oman-cepa-business-guide/
@@ -34119,3 +34098,79 @@ Yes, if you are a US citizen or resident. The gain is reported on Form 8949 and 
 
 ### Do UK residents pay capital gains tax on Indian property?
 Yes. UK residents are taxed on worldwide gains at 18% or 24% after the annual exempt amount, with foreign tax credit relief for Indian tax on the same gain, reported through Self Assessment.
+
+------------------------------------------------------------------------
+URL: https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/
+------------------------------------------------------------------------
+Insight
+
+# Lower TDS certificate for NRI property sales with joint buyers
+
+If two people are buying your property, check who will pay you and whose payments the certificate covers. A lower rate approved for one buyer does not automatically extend to the other.
+
+Before the next payment · Check both buyers (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/#buyers) · Gather the records (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/#docs) · Compare cash after TDS (https://www.durgeshchavda.com/tools/nri-property-tds-calculator/) · Ask Durgesh (https://www.durgeshchavda.com/insights/lower-tds-certificate-form-128/#ask-form)
+
+## What does Form 128 do?
+
+Form 128 is the seller’s application for lower or nil tax deduction under section 395(1) of the Income-tax Act, 2025. It replaces the former Form 13 for this purpose. The Assessing Officer considers estimated total income for the year. If approved, the certificate specifies how much the buyer can pay at the authorised rate and for what period.
+
+## Two buyers on the deed, one buyer on the certificate
+
+Suppose a couple buys a Vadodara (Baroda) flat for ₹80 lakh from one NRI seller. Their agreed shares and payments match. One spouse pays 60% (₹48 lakh) and the other pays 40% (₹32 lakh). Both are responsible for deducting on their shares.
+
+If the approval names only the first buyer for ₹48 lakh, the other ₹32 lakh needs its own coverage check. Under rule 213(7) and (8), match the deductor, payment, remaining amount and dates. If the second buyer is missing, ask the issuing officer what correction or further approval is needed before that buyer uses a reduced rate.
+
+બે ખરીદદારો હોય તો શું તપાસવું? વેચાણ દસ્તાવેજમાં બંનેનાં નામ હોય તો પણ એક ખરીદદાર માટે મંજૂર થયેલો ઓછો ટીડીએસ દર બીજાને આપમેળે લાગુ પડતો નથી. ચુકવણી પહેલાં પ્રમાણપત્રમાં નામ, રકમ અને માન્યતાની તારીખો તપાસો.
+
+Schedule E asks for all buyers and their shares, adding up to 100%. Each deductor files and deposits separately for their own share. Listing both spouses in that schedule does not change the certificate. If only one spouse pays, check the agreement, loan disbursement and actual payment obligations before assigning shares.
+
+From 1 October 2026, a resident individual or Hindu undivided family buying from a non-resident can use PAN for Form 141, Schedule E (https://www.durgeshchavda.com/insights/buying-property-from-nri-tds-form-141/) without obtaining a TAN for this transaction. For earlier payments or other buyer types, check the applicable TAN and statement requirements separately.
+
+## When should the seller start?
+
+Start as soon as the proposed buyer and payment schedule are known. An advance can trigger TDS before registration (https://www.durgeshchavda.com/insights/tds-on-property-sale-by-nri/#advance). If the buyer has already paid or credited a sum, record it separately and review what was deducted then. A later approval cannot be assumed to cover that earlier event.
+
+Compare a full-price withholding estimate with your estimated gain (https://www.durgeshchavda.com/tools/capital-gains-calculator-property/). Acquisition costs, losses and eligible reinvestment may affect the annual calculation. No particular rate or processing time is guaranteed.
+
+## How to apply for lower TDS
+
+- List each seller, payer, agreed amount and payment date. Where a buyer changes after an application, flag the change to the officer. The exception in rule 213(9) for more than 100 expected deductors whose details are unavailable does not cover this two-buyer example.
+
+- Use the Form 128 facility on TRACES or the income tax e-filing portal where available. Reconcile the estimated taxable income and tax for the year with the proposed sale and taxes already paid.
+
+- Keep the acknowledgement, respond to requests for evidence and check the issued certificate with each buyer. A pending application does not authorise a lower rate.
+
+## What records help with the application?
+
+- Draft agreement, ownership shares, expected instalments, lender disbursements and any earlier advances.
+
+- Purchase deed, eligible improvement and transfer expenses, and evidence for any exemption claimed. For an inherited home, check the Gujarat property records and ownership checklist (https://www.durgeshchavda.com/insights/nri-selling-inherited-property-india/#gujarat) alongside the earlier owner’s acquisition records.
+
+- Residency facts, income estimates, recent returns, tax credits, prior certificates and details of each deductor. Use a secure channel for evidence.
+
+## How much of the approval is left?
+
+If a certificate covers up to ₹48 lakh and ₹10 lakh has already been paid under it, ₹38 lakh of that limit remains. Before another instalment, check the expiry date and whether the officer cancelled or replaced the certificate. Review any amount above the limit separately.
+
+After payment, match the TDS record to the correct seller and reconcile the credit in the return (https://www.durgeshchavda.com/insights/nri-income-tax-return/). For rental receipts see the separate NRI landlord guide (https://www.durgeshchavda.com/insights/tds-on-rent-paid-to-nri-landlord/).
+
+Durgesh Chavda’s NRI property sale review (https://www.durgeshchavda.com/nri-property-sale-service/) covers the sale timeline and supporting records. For help with local documents, see online NRI tax consultations for Gujarat (https://www.durgeshchavda.com/nri-tax-consultant-gujarat/#enquiry).
+
+Official references · Section 393(2), table entry 17 (https://wm.incometaxindia.gov.in/w/section-393-5) · Rule 213, especially (7) to (9) (https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=158) · Form 128 and earlier certificates (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/income-tax-forms) · Schedule E fields (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form%20141%20schedule%20e%20challan-cum-statement%20of%20deduction%20of%20tax%20under%20section%20393-%20um?mobile-app=1) · Form 141 FAQs for joint buyers (https://www.incometax.gov.in/iec/foportal/help/all-topics/e-filing-services/form-141-faqs)
+
+## Frequently asked questions
+
+### Who applies for a lower TDS certificate on an NRI property sale?
+The seller applies in Form 128 under section 395(1). The Assessing Officer decides whether a lower or nil rate is justified. The buyer checks the issued certificate before using the rate.
+
+### Do two buyers need two lower TDS certificates?
+Check coverage for each deductor and payment. Read the approval for each payer even if both names appear on the deed. If a buyer is missing from the approval, confirm coverage with the issuing officer before using the rate for that payment.
+
+### Can a buyer use the lower rate while Form 128 is pending?
+An application receipt gives no authority to deduct less. Check the applicable withholding at the earlier of credit or payment, including an advance.
+
+### Is a Form 13 certificate still valid in 2026–27?
+The department says an earlier section 197 certificate issued for projected receipts in tax year 2026–27 can remain valid. Check its dates, deductor, payment, unused limit and cancellation status.
+
+### Who can help an NRI seller prepare Form 128?
+Durgesh Chavda can review the proposed payment schedule, ownership shares, gain calculation and supporting records. The tax department decides the rate and timing.
