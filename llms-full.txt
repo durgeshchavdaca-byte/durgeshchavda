@@ -415,14 +415,13 @@ NRIs in the UK · Indian CA
 
 Most UK-based Indians need an Indian chartered accountant for a few specific jobs: moving money out of an NRO account, filing an Indian return, claiming back excess TDS, selling property, or sorting out foreign assets from years when they were still resident in India. Here is what each involves, what it needs from you, and the deadlines that matter this winter.
 
-By CA Durgesh Chavda·Last reviewed 8 December 2026·4 min read
+By CA Durgesh Chavda·Updated 18 December 2026·4 min read
 
 Book a 20-min call
 hello@durgeshchavda.com
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (22 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
 Key takeaways
-- Moving NRO money: Form 145 for every transfer, plus a Form 146 CA certificate above Rs 5 lakh a year; up to USD 1 million a year after tax.
+- Moving NRO money: check the source, bank requirements and Rule 220 before arranging Forms 145 or 146.
 - NRE interest is exempt in India but generally taxable in the UK; treaty rates on NRO interest need an HMRC certificate of residence and Form 41.
 - 31 December 2026: FAST-DS and belated returns. 31 January 2027: UK Self Assessment. 31 March 2027: revised Indian returns.
 
@@ -432,7 +431,7 @@ Next read: NRI Tax & Investment Services · NRI money transfer help
 
 You want to | What is involved | Read more | 
 
-Move money from NRO to NRE or to the UK | Form 145 (formerly 15CA) every time. A CA certificate in Form 146 (formerly 15CB) is needed above Rs 5 lakh in a financial year. The limit is USD 1 million per financial year, once tax is paid. | NRO to NRE transfer · India to UK transfers | 
+Move money from NRO to NRE or to the UK | Check the source of funds and applicable RBI route. Under Rule 220, the ₹5 lakh test concerns covered taxable payments. Form 146 supports Part C of Form 145. | NRO to NRE transfer · India to UK transfers |
 
 Get back excess TDS on NRO interest | Banks deduct 30% plus surcharge and cess by default. The India-UK treaty rate needs an HMRC certificate of residence and Form 41; otherwise, file a return to claim the refund. | TDS on NRO interest refund | 
 
@@ -475,10 +474,10 @@ NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes,
 
 ## Frequently asked questions
 Do I need an Indian CA if I live in the UK?
-For specific jobs, yes. These include Form 146 certificates for NRO transfers above Rs 5 lakh a year, Indian tax returns, TDS refunds, property sales, FAST-DS for foreign assets from resident years, and the Indian filings for a UK company owned from India.
+For specific jobs, yes. These include NRO transfer reviews and checks on whether Form 146 is required, Indian tax returns, TDS refunds, property sales, FAST-DS for foreign assets from resident years, and the Indian filings for a UK company owned from India.
 
 Do I need Form 145 or Form 146 to move money from NRO to NRE?
-Form 145 (formerly 15CA) is filed for every transfer. A CA certificate in Form 146 (formerly 15CB) is generally needed when the amount is above Rs 5 lakh in a financial year, though some banks ask for it even below that. The overall limit is USD 1 million per financial year, after tax.
+Check whether Rule 220 covers the payment. Taxability, the relevant annual aggregate and any qualifying exception determine which part of Form 145 applies. Form 146 supports Part C. Your bank may separately request source and tax records.
 
 Is NRE interest taxable in the UK?
 NRE interest is exempt in India while you are an NRI, but it is generally taxable in the UK if you are UK resident, and it goes on your Self Assessment return.
@@ -15479,124 +15478,96 @@ URL: https://www.durgeshchavda.com/insights/nro-to-nre-transfer/
 ------------------------------------------------------------------------
 NRI · Money transfer · 2026
 
-# NRO to NRE transfer: how much, which forms, and what the bank needs
+# NRO to NRE transfer without a CA certificate?
 
-Money in an NRO account is not freely repatriable. To move it to your NRE account (or abroad) you need to show it is tax-paid, file a form with the tax department and, above a threshold, get a CA certificate. Here is how it works in 2026, after Forms 15CA and 15CB were renamed Forms 145 and 146.
+Sometimes. Ask your bank how it classifies the money before ordering a certificate. The ₹5 lakh test applies to specified taxable payments. Moving your own savings, receiving an inheritance and earning interest raise different questions, even if all three appear in one NRO statement.
 
-By CA Durgesh Chavda·Last reviewed 19 November 2026·4 min read
+What is holding up the transfer?
 
-Move your NRO money
-hello@durgeshchavda.com
+- The bank asked for Form 145 or 146 (https://www.durgeshchavda.com/insights/nro-to-nre-transfer/#forms)
 
-⏳ 31 December 2026: FAST-DS and the belated return for FY 2025-26 both close (22 days left). Foreign assets missed while you lived in India, or excess TDS to claim back: after 31 December the cheap routes end. Check FAST-DS in 2 minutes.Book a 20-min NRI tax callWhatsApp a questionNRI tax pack (Excel)
-Key takeaways
-- Up to USD 1 million a year from NRO, after tax.
-- Form 145 always; Form 146 CA certificate above Rs 5 lakh a year.
-- Limit is per person per financial year, across all banks.
+- My transfer is below ₹5 lakh (https://www.durgeshchavda.com/insights/nro-to-nre-transfer/#example)
 
-Next read: Indian CA for NRIs in the UK · TDS on NRO interest: getting the 31.2% back
-Quick answer: you can move up to USD 1 million per financial year (April to March) from NRO to NRE or abroad, once tax on the money has been paid. You file Form 145 (formerly 15CA) online. For amounts above ₹5 lakh in a financial year, a chartered accountant’s certificate in Form 146 (formerly 15CB) is generally needed too; below that, Form 145 alone is usually enough, though some banks still ask for the certificate. Current income such as rent, interest, dividends and pension can be repatriated after tax. Need this for your case? ask Durgesh on WhatsApp.
+- I need proof for savings, inheritance or a property sale (https://www.durgeshchavda.com/insights/nro-to-nre-transfer/#steps)
 
-## What you can move
+- I already moved money this financial year (https://www.durgeshchavda.com/insights/nro-to-nre-transfer/#limits)
 
-Money in NRO from | Can it go to NRE or abroad? | Watch out for | 
+## Which part of Form 145 applies?
+From 1 April 2026, Form 145 replaced Form 15CA and Form 146 replaced Form 15CB. Form 145 is the remitter’s declaration. Form 146 is the accountant’s certificate used for Part C.
 
-Rent, interest, dividends, pension (current income) | Yes, after tax | TDS should already have been deducted; proof of tax needed | 
+First identify the payment. Rule 220 covers specified payments to non-residents and foreign companies. For a transfer between your own accounts, ask the authorised dealer what underlying transaction it is reviewing and whether it needs a tax filing, a source declaration or both.
 
-Sale of property or shares | Yes, within USD 1 million a year | Capital gains tax paid; sale deed and TDS certificate | 
+- Part A. For a covered taxable payment, use the amount or aggregate of such payments in the tax year. Up to and including ₹5 lakh, Part A applies.
 
-Inheritance, gift from a relative, return of your own money (for example a chit fund or loan repaid to you) | Yes, within USD 1 million a year | Documents showing the source; generally not taxable if it is your own capital coming back | 
+- Part B. Above ₹5 lakh, use this route for a covered taxable payment backed by the relevant Assessing Officer certificate or order.
 
-Savings from when you were resident | Yes, within USD 1 million a year | Show that the income was taxed when earned | 
+- Part C. Above ₹5 lakh, where Part B does not apply to a covered taxable payment, the accountant files Form 146 first. The remitter uses its acknowledgement for Part C.
 
-Moving money from NRO to NRE or abroad? Get the forms, documents and tax position for your case in 15 minutes.Book a 20-min call
-Work out your own numbers
-NRI Tax Starter Pack 2026-27 (Excel calculators + checklists). Five calculators and checklists for NRIs with income, deposits or property in India.
+- Part D or an exception. For a covered payment that is not chargeable to Indian tax, check Rule 220(3). A qualifying exception removes the information requirement under this rule. Otherwise Part D applies.
 
-- Residential status for FY 2026-27 (182, 120 and 60-day rules) and tax at NRI slab rates
-- NRO interest: how much of the 31.2% TDS comes back as a refund
-- Property sale: TDS on the full price vs the actual tax, and what a lower-deduction certificate (Form 128) saves
-- Checklists: 31 December deadlines, moving money out (Form 15CA/CB), selling property
-Get the NRI pack Instant download · on Topmate · All toolkits
-★ 13 ratings and 28+ bookings on Topmate (Dec 2026)
+## Can a ₹3 lakh payment cross the threshold?
+Suppose a remitter has already made ₹2.5 lakh of taxable payments that count under Rule 220 this tax year. Another ₹3 lakh of the same kind brings the total to ₹5.5 lakh. Check Part B or C. For ₹3 lakh of old savings moving between the same person’s accounts, first establish whether the payment falls under the rule at all.
 
-## Forms 145 and 146: which you need
+## What documents will the bank need?
+Start with the NRO statement. For each credit you intend to move, record the date, amount, source and supporting document. Ask the bank which of the following records it accepts.
 
-Situation | Form 145 (formerly 15CA) | Form 146 (formerly 15CB) CA certificate | 
+- Old salary or savings. Trace the balance back to the original salary credits, deposit records or statements before the account was redesignated. Keep relevant tax returns available.
 
-Total in the financial year up to ₹5 lakh | Yes (short part) | Usually not, though some banks ask for it | 
+- Inheritance. Match the estate payment to the credit. Gather the death certificate, bank settlement advice and applicable will or succession evidence. Separate later interest from the amount inherited.
 
-Above ₹5 lakh | Yes | Yes, unless you have a tax officer’s certificate for the payment | 
+- Rent, pension, dividends or interest. Keep the income statement and tax deduction or payment records. Reconcile any missing credit before claiming an NRO interest tax refund (https://www.durgeshchavda.com/insights/tds-on-nro-interest-refund/).
 
-Amount not taxable at all (for example your own capital returned) | Yes, declaring it not taxable | Often asked for by banks to confirm the nature of the funds | 
+- Property sale. Match the deed and buyer credits to the withholding certificate and capital gains calculation. For inherited property (https://www.durgeshchavda.com/insights/nri-selling-inherited-property-india/), retain the ownership history as well.
 
-## Step by step
+- Loan or chit fund repayment. Obtain a breakdown of principal, interest and any other amount. The description on a single bank credit rarely supplies that detail.
 
-- Collect proof of source: sale deed, rent agreement, interest certificates, gift deed, will or succession papers, or records of the chit fund or loan.
+## How much can I transfer to NRE?
+RBI allows eligible NRO balances to move to NRE under the USD 1 million per financial year facility for NRIs and PIOs. The year runs from April to March. Include other eligible assets already remitted under that facility. For example, USD 700,000 already used leaves USD 300,000 of the ordinary limit, subject to the bank’s checks.
 
-- Check the tax: TDS certificates or tax paid; file your Indian return if the income needed one.
+RBI separately allows remittance of current income abroad and permits eligible current income as an NRE credit. Confirm the route before counting a mixed NRO balance. If the same asset remittance goes in instalments, use the same authorised dealer. See repatriating funds overseas (https://www.durgeshchavda.com/insights/nri-repatriation-nro-account/) and how NRO, NRE and FCNR accounts differ (https://www.durgeshchavda.com/insights/nre-vs-nro-vs-fcnr-account/).
 
-- CA certificate (Form 146) if above ₹5 lakh, or if your bank insists.
+## Why might the bank still ask for documents?
+Tax deduction on the original income does not settle every bank check. HDFC Bank’s online transfer process asks for the source and supporting documents. ICICI Bank’s outward remittance FAQ distinguishes purposes. An overseas deposit and a transfer to an NRE account in India can have different checklists.
 
-- File Form 145 on the income tax portal and note the acknowledgement number.
+Ask the bank before arranging a certificate“I want to transfer my own funds from NRO to NRE. The source is [savings, inheritance or other source]. Which documents do you require for this credit? If you need Form 145, which part applies, and do you also need Form 146?”
 
-- Submit to your bank: its transfer request form, Forms 145 and 146, PAN and the source documents.
+## When should I get a transfer reviewed?
+Consider a review if the statement mixes income with capital, a prior transfer affects your limit, or the bank’s request conflicts with the source documents. A review can identify the tax records and any separate certification required. See what a transfer review covers (https://www.durgeshchavda.com/nri-money-transfer-service/) or book a 20-minute NRI tax call (https://topmate.io/cadurgesh_chavda/741484).
 
-## When you need a CA for an NRO to NRE transfer
-For small amounts, your bank and Form 145 are often enough. You need a chartered accountant when:
+## Official rules and bank instructions
 
-- the amount crosses ₹5 lakh in the financial year, so the bank asks for a certificate in Form 146;
-- the money comes from a property sale, inheritance or gift, and the bank wants proof that tax was paid;
-- tax was deducted at a high rate and you want the excess back through your return;
-- you plan several transfers and want to stay within the USD 1 million yearly limit.
-We prepare Form 146, check the tax position and give your bank everything it needs in one go.
-Moving money from NRO to NRE or abroad? Get Form 146 and the paperwork right in one 20-minute call.Book a 20-min call
+- RBI account comparison (https://rbi.org.in/commonman/english/Scripts/FAQs.aspx?Id=3) and Master Direction on Remittance of Assets, paragraphs 3.2 and 5 (https://rbi.org.in/SCRIPTs/BS_ViewMasterDirections.aspx?id=10197)
 
-## Common mistakes
+- Income-tax Rules, 2026, Rule 220(1) to (3) (https://www.incometax.gov.in/iec/foportal/sites/default/files/2026-03/En-Notified-IT-Rules-2026-20-03-2026.pdf#page=163) and Income Tax Department Form 145 manual (https://www.incometax.gov.in/iec/foportal/newformpage/forms/form145-UM)
 
-- Splitting one large amount into many transfers below ₹5 lakh. Banks look at the total for the year.
-
-- Leaving the NRO money taxable but unreported. Interest on NRO is taxable in India, unlike NRE interest.
-
-- Assuming the limit is per account. It is per person, per financial year, across all banks.
-
-Related: NRI repatriation from an NRO account, NRE vs NRO vs FCNR, our NRI money transfer service.
-NRI Desk on WhatsApp. Deadline reminders and NRI tax, FEMA and RBI rule changes, explained in one message. Free to join. What you get Join the NRI Desk community
-
-## Sources
-
-- RBI: Master Direction, Deposits and Accounts (NRO repatriation)
-- Income Tax Department: Forms 145 and 146 (formerly 15CA/15CB)
-Still unsure what applies to you? Tell Durgesh your situation and get clear next steps. Slots shown in your time zone.Book a 20-min call
+- HDFC Bank NRO to NRE process (https://www.hdfc.bank.in/xpressway/insta-services/nro-to-nre-fund-transfer) and ICICI Bank outward remittance FAQs (https://www.icici.bank.in/personal-banking/accounts/outward-remittance/outward-remittance-faqs)
 
 ## Frequently asked questions
-Can I transfer money from NRO to NRE account?
-Yes. An NRI can transfer up to USD 1 million per financial year from NRO to NRE or abroad, once tax on the money has been paid. Form 145 is filed online and, for amounts above Rs 5 lakh in a year, a CA certificate in Form 146 is generally needed.
 
-Is Form 15CB needed for NRO to NRE transfer below 5 lakh?
-Generally not. For remittances up to Rs 5 lakh in a financial year, the short part of Form 145 (formerly 15CA) is usually enough without a CA certificate (Form 146, formerly 15CB), though some banks still ask for one.
+Can I transfer money from my NRO to my own NRE account?
+Yes, subject to eligibility, the applicable RBI limit and bank verification. Ask the bank to confirm the route for the source of each credit and the evidence of tax compliance it requires.
 
-What is the limit for NRO to NRE transfer?
-USD 1 million per financial year (April to March), per person, across all banks, for NRO balances such as sale proceeds, inheritance and savings, subject to tax. Current income such as rent and interest is repatriable after tax.
+Do I need Form 15CB or Form 146 below ₹5 lakh?
+A single transfer below ₹5 lakh does not settle the question. For taxable payments covered by Rule 220, Part A of Form 145 applies up to ₹5 lakh in aggregate for the tax year. Check earlier payments, taxability and the bank’s documentation requirements.
 
-Is money returned from a chit fund taxable for an NRI?
-The return of your own contributions is capital and is generally not taxable. Any extra amount received, such as a dividend or discount from the chit, can be taxable income and should be reported.
+Is Form 146 compulsory above ₹5 lakh?
+No. For covered taxable payments above the threshold, Part B uses a qualifying Assessing Officer certificate or order. Part C uses the accountant’s Form 146. For a non-taxable payment, check Part D and Rule 220(3) separately.
 
-How long does an NRO to NRE transfer take?
-Usually one to three working days once the bank has Form 145, Form 146 where needed and supporting documents. Delays mostly come from missing proof of the source of funds.
+Does every NRO transfer need Form 145?
+No. Establish whether the rule covers the payment. Certain non-chargeable remittances fall under Rule 220(3). The bank may still ask for statements, a declaration or proof of tax paid.
 
-Can I transfer from NRO to NRE online?
-Many banks let you start the transfer in net banking and upload Form 145 and the CA certificate, while some still ask for a signed request at the branch. Check your bank's process before you start.
+Can I transfer inherited savings from NRO to NRE?
+Eligible inherited balances may qualify under the RBI remittance of assets facility. Trace the payment to the estate and separate the inherited principal from interest or sale proceeds. Ask the bank which succession documents it accepts.
 
-Is an NRO to NRE transfer taxable?
-The transfer itself is not taxed. What matters is that tax on the money in the NRO account, such as interest, rent or capital gains, has been paid or deducted, which is why banks ask for Form 145 and, above Rs 5 lakh, a CA certificate in Form 146.
+Is the USD 1 million limit separate for each bank?
+No. Count earlier use of the same facility during April to March across banks and eligible assets. RBI requires instalments of the same remittance to go through the same authorised dealer.
 
-Your question not answered here? Send it on WhatsApp: you get a reply within one working day.
+Can I make an NRO to NRE transfer online?
+Some banks offer online transfers for eligible accounts and sources. Ask for the checklist for your transfer channel before arranging a certificate. A branch may need to review credits that the online service cannot classify.
 
-Please note: this guide is general information based on the rules as they stood on the review date above. Regulations and RBI/CBDT procedures change often — please get advice on your specific facts before acting.
-About the author
-CA Durgesh Chavda is a Chartered Accountant (ICAI) and Virtual CFO who advises founders, fund managers and NRIs on US incorporation, India-US flips and reverse flips, FEMA/RBI, NRI taxation and fundraising. As Finance Head of Stimuler he led a USD 3.75M Pre-Series A end-to-end. He is Founder & Managing Partner of Bharat Quantum Prospera, with offices in Ahmedabad and Dubai.
-Full profile · LinkedIn · WhatsApp
+General information only. Review the facts of your transfer before acting.
+By Durgesh Chavda · Updated 18 December 2026
+
 
 ------------------------------------------------------------------------
 URL: https://www.durgeshchavda.com/insights/demat-shares-foreign-shareholder-indian-company/
