@@ -611,3 +611,15 @@ picture{display:block}
   .phero .byline{font-size:.72rem;gap:6px;margin-top:14px}
   .page-g{padding-top:22px}
 }
+/* Keep the contact panel and its first links reachable on short screens. */
+#td-root #td-panel{
+  box-sizing:border-box;
+  max-height:calc(100vh - 94px);
+  max-height:calc(100dvh - 94px - env(safe-area-inset-top, 0px));
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scroll-padding-block:8px;
+}
+#td-panel .td-opt:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#td-panel .td-x{width:40px;height:40px;right:4px;top:4px}
+#td-root #td-panel h3{padding-right:32px}

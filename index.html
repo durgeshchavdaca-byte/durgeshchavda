@@ -575,7 +575,20 @@ select.fi{appearance:auto;cursor:pointer}
   #fx-tooltip{right:16px;bottom:88px}
 }
 
-.hero-foreign{margin:18px 0 0;max-width:620px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper);font-size:15px;line-height:1.55;color:var(--ink)}.hero-foreign a{text-decoration:underline;text-underline-offset:3px}</style>
+.hero-foreign{margin:18px 0 0;max-width:620px;padding:12px 16px;border:1px solid var(--line);border-radius:14px;background:var(--paper);font-size:15px;line-height:1.55;color:var(--ink)}.hero-foreign a{text-decoration:underline;text-underline-offset:3px}
+/* Keep the contact panel and its first links reachable on short screens. */
+#td-root #td-panel{
+  box-sizing:border-box;
+  max-height:calc(100vh - 94px);
+  max-height:calc(100dvh - 94px - env(safe-area-inset-top, 0px));
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  scroll-padding-block:8px;
+}
+#td-panel .td-opt:focus-visible{outline:2px solid currentColor;outline-offset:2px}
+#td-panel .td-x{width:40px;height:40px;right:4px;top:4px}
+#td-root #td-panel h3{padding-right:32px}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
