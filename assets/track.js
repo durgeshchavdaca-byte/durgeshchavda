@@ -176,3 +176,21 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run); else run();
 })();
+
+// The contact panel precedes its toggle in the DOM. Keep its links reachable
+// on keyboard open and return focus when dismissing from within the panel.
+(function () {
+  var toggle = document.getElementById('td-btn');
+  var panel = document.getElementById('td-panel');
+  var close = panel && panel.querySelector('.td-x');
+  if (!toggle || !close) return;
+  toggle.addEventListener('click', function (event) {
+    if (toggle.getAttribute('aria-expanded') !== 'true') return;
+    panel.scrollTop = 0;
+    if (event.detail === 0) close.focus({preventScroll: true});
+  });
+  close.addEventListener('click', function () { toggle.focus({preventScroll: true}); });
+  panel.addEventListener('keydown', function (event) {
+    if (event.key === 'Escape') toggle.focus({preventScroll: true});
+  });
+})();
