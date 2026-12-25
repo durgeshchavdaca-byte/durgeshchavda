@@ -87,7 +87,9 @@ section{position:relative}
 .nav.dark .cta{background:#fff;color:var(--ink)}
 .nav.dark .menu-btn{background:#262626;color:#fff}
 .mnav{position:fixed;top:74px;left:16px;right:16px;z-index:59;background:#fff;border:1px solid var(--line);border-radius:22px;padding:10px;box-shadow:0 24px 50px -20px rgba(0,0,0,.3);display:grid;gap:2px;opacity:0;transform:translateY(-8px) scale(.98);pointer-events:none;transition:opacity .25s,transform .3s var(--ease)}
-.mnav.open{opacity:1;transform:none;pointer-events:auto}
+/* Keep the last links reachable on short screens and closed menus out of the tab order. */
+.mnav{visibility:hidden;box-sizing:border-box;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px - env(safe-area-inset-bottom,0px));overflow-y:auto;overscroll-behavior:contain;grid-auto-rows:max-content}
+.mnav.open{visibility:visible;opacity:1;transform:none;pointer-events:auto}
 .mnav a{padding:13px 16px;border-radius:14px;font-weight:500}
 .mnav a:hover{background:var(--chip)}
 
