@@ -157,7 +157,7 @@
   if (days < 1) return;
   function run() {
     var host = document.querySelector('.phero .hero-ctas') || document.querySelector('.phero .lead');
-    if (!host || document.getElementById('dl-box')) return;
+    if (!host || document.querySelector('#dl-box, .dl-box')) return;
     var d = document.createElement('div');
     d.id = 'dl-box';
     d.setAttribute('style', 'margin:18px 0 4px;padding:16px 18px;border:2px solid #111;border-radius:14px;background:#fff7d6;max-width:640px;box-shadow:4px 4px 0 #111');
