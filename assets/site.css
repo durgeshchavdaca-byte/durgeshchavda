@@ -625,3 +625,9 @@ picture{display:block}
 #td-panel .td-opt:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 #td-panel .td-x{width:40px;height:40px;right:4px;top:4px}
 #td-root #td-panel h3{padding-right:32px}
+/* Keep long property calculator results inside narrow screens. */
+@media (max-width:600px){
+  #cgc .rows{grid-template-columns:minmax(0,1fr)}
+  #cgc .rows div{flex-direction:column;gap:2px}
+  #cgc .rows div b,#cgc .big{white-space:normal;overflow-wrap:anywhere}
+}
